@@ -30,10 +30,10 @@
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormSV));
-            DevExpress.XtraCharts.XYDiagram xyDiagram2 = new DevExpress.XtraCharts.XYDiagram();
-            DevExpress.XtraCharts.Series series3 = new DevExpress.XtraCharts.Series();
-            DevExpress.XtraCharts.Series series4 = new DevExpress.XtraCharts.Series();
-            DevExpress.XtraCharts.LineSeriesView lineSeriesView2 = new DevExpress.XtraCharts.LineSeriesView();
+            DevExpress.XtraCharts.XYDiagram xyDiagram1 = new DevExpress.XtraCharts.XYDiagram();
+            DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
+            DevExpress.XtraCharts.Series series2 = new DevExpress.XtraCharts.Series();
+            DevExpress.XtraCharts.LineSeriesView lineSeriesView1 = new DevExpress.XtraCharts.LineSeriesView();
             navigationFram2 = new DevExpress.XtraBars.Navigation.NavigationFrame();
             pageTrangChu = new DevExpress.XtraBars.Navigation.NavigationPage();
             simpleButton3 = new DevExpress.XtraEditors.SimpleButton();
@@ -181,10 +181,10 @@
             groupControl1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)chartControl2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)xyDiagram2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)series3).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)series4).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)lineSeriesView2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)xyDiagram1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)series1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)series2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)lineSeriesView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)calendarControl1.CalendarTimeProperties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)groupControl4).BeginInit();
             groupControl4.SuspendLayout();
@@ -608,20 +608,20 @@
             // 
             // chartControl2
             // 
-            xyDiagram2.AxisX.VisibleInPanesSerializable = "-1";
-            xyDiagram2.AxisY.VisibleInPanesSerializable = "-1";
-            chartControl2.Diagram = xyDiagram2;
+            xyDiagram1.AxisX.VisibleInPanesSerializable = "-1";
+            xyDiagram1.AxisY.VisibleInPanesSerializable = "-1";
+            chartControl2.Diagram = xyDiagram1;
             chartControl2.Location = new System.Drawing.Point(631, 570);
             chartControl2.Name = "chartControl2";
-            series3.Name = "Series 1";
-            series3.SeriesID = 4;
-            series4.Name = "Series 2";
-            series4.SeriesID = 5;
-            series4.View = lineSeriesView2;
+            series1.Name = "Series 1";
+            series1.SeriesID = 4;
+            series2.Name = "Series 2";
+            series2.SeriesID = 5;
+            series2.View = lineSeriesView1;
             chartControl2.SeriesSerializable = new DevExpress.XtraCharts.Series[]
     {
-    series3,
-    series4
+    series1,
+    series2
     };
             chartControl2.Size = new System.Drawing.Size(641, 384);
             chartControl2.TabIndex = 13;
@@ -1618,10 +1618,10 @@
             groupControl1.ResumeLayout(false);
             groupControl1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureEdit1.Properties).EndInit();
-            ((System.ComponentModel.ISupportInitialize)xyDiagram2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)series3).EndInit();
-            ((System.ComponentModel.ISupportInitialize)lineSeriesView2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)series4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)xyDiagram1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)series1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)lineSeriesView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)series2).EndInit();
             ((System.ComponentModel.ISupportInitialize)chartControl2).EndInit();
             ((System.ComponentModel.ISupportInitialize)calendarControl1.CalendarTimeProperties).EndInit();
             ((System.ComponentModel.ISupportInitialize)groupControl4).EndInit();
