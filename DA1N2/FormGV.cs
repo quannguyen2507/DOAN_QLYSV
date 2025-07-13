@@ -632,7 +632,7 @@ namespace DA1N2
         }
         private void simpleButton6_Click(object sender, EventArgs e)
         {
-            pheDuyetCuaBro FormPD=new pheDuyetCuaBro();
+            pheDuyetCuaBro FormPD = new pheDuyetCuaBro();
             FormPD.ShowDialog();
         }
         private void checkQuyenQT_EditValueChanged(object sender, EventArgs e)
@@ -886,7 +886,5 @@ namespace DA1N2
         {
 
         }
-
-        
     }
 }

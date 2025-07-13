@@ -33,6 +33,9 @@
             DevExpress.Sparkline.LineSparklineView lineSparklineView1 = new DevExpress.Sparkline.LineSparklineView();
             DevExpress.XtraGrid.GridLevelNode gridLevelNode1 = new DevExpress.XtraGrid.GridLevelNode();
             DevExpress.XtraGrid.GridLevelNode gridLevelNode2 = new DevExpress.XtraGrid.GridLevelNode();
+            DevExpress.XtraScheduler.TimeRuler timeRuler1 = new DevExpress.XtraScheduler.TimeRuler();
+            DevExpress.XtraScheduler.TimeRuler timeRuler2 = new DevExpress.XtraScheduler.TimeRuler();
+            DevExpress.XtraScheduler.TimeRuler timeRuler3 = new DevExpress.XtraScheduler.TimeRuler();
             accordionControl1 = new DevExpress.XtraBars.Navigation.AccordionControl();
             accordionControlSeparator1 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             elementTrangChu = new DevExpress.XtraBars.Navigation.AccordionControlElement();
@@ -150,7 +153,6 @@
             labelControl29 = new DevExpress.XtraEditors.LabelControl();
             lblHomeName = new DevExpress.XtraEditors.LabelControl();
             labelControl31 = new DevExpress.XtraEditors.LabelControl();
-            avaHome = new CircularPictureBox();
             pageThongTin = new DevExpress.XtraBars.Navigation.NavigationPage();
             gridControl6 = new DevExpress.XtraGrid.GridControl();
             gridView6 = new DevExpress.XtraGrid.Views.Grid.GridView();
@@ -214,7 +216,6 @@
             lblDetailNgaySinh = new DevExpress.XtraEditors.LabelControl();
             labelControl5 = new DevExpress.XtraEditors.LabelControl();
             lblDetailName = new DevExpress.XtraEditors.LabelControl();
-            avaInHomme = new CircularPictureBox();
             labelControl3 = new DevExpress.XtraEditors.LabelControl();
             pageUpdateThongTin = new DevExpress.XtraBars.Navigation.NavigationPage();
             labelControl1 = new DevExpress.XtraEditors.LabelControl();
@@ -377,6 +378,8 @@
             labelControl23 = new DevExpress.XtraEditors.LabelControl();
             behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(components);
             timer1 = new System.Windows.Forms.Timer(components);
+            schedulerControl1 = new DevExpress.XtraScheduler.SchedulerControl();
+            schedulerDataStorage1 = new DevExpress.XtraScheduler.SchedulerDataStorage(components);
             ((System.ComponentModel.ISupportInitialize)accordionControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)fluentDesignFormControl1).BeginInit();
             fluentDesignFormControl1.SuspendLayout();
@@ -401,7 +404,6 @@
             ((System.ComponentModel.ISupportInitialize)sparklineEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)webView2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureEdit1.Properties).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)avaHome).BeginInit();
             pageThongTin.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)gridControl6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView6).BeginInit();
@@ -415,7 +417,6 @@
             ((System.ComponentModel.ISupportInitialize)gridView2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)avaInHomme).BeginInit();
             pageUpdateThongTin.SuspendLayout();
             pageDSLopHP.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)checkedComboBoxEdit1.Properties).BeginInit();
@@ -442,7 +443,10 @@
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).BeginInit();
+            pageLichDay.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)schedulerControl1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)schedulerDataStorage1).BeginInit();
             SuspendLayout();
             // 
             // accordionControl1
@@ -919,7 +923,6 @@
             pageTrangChu.Controls.Add(labelControl29);
             pageTrangChu.Controls.Add(lblHomeName);
             pageTrangChu.Controls.Add(labelControl31);
-            pageTrangChu.Controls.Add(avaHome);
             pageTrangChu.Name = "pageTrangChu";
             pageTrangChu.Size = new System.Drawing.Size(1842, 915);
             // 
@@ -1678,16 +1681,6 @@
             labelControl31.TabIndex = 13;
             labelControl31.Text = "Thông tin chung giảng viên";
             // 
-            // avaHome
-            // 
-            avaHome.BackColor = System.Drawing.Color.Silver;
-            avaHome.Location = new System.Drawing.Point(3, 20);
-            avaHome.Name = "avaHome";
-            avaHome.Size = new System.Drawing.Size(167, 171);
-            avaHome.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            avaHome.TabIndex = 1;
-            avaHome.TabStop = false;
-            // 
             // pageThongTin
             // 
             pageThongTin.Caption = "Trang thông tin";
@@ -1719,7 +1712,6 @@
             pageThongTin.Controls.Add(lblDetailNgaySinh);
             pageThongTin.Controls.Add(labelControl5);
             pageThongTin.Controls.Add(lblDetailName);
-            pageThongTin.Controls.Add(avaInHomme);
             pageThongTin.Controls.Add(labelControl3);
             pageThongTin.Name = "pageThongTin";
             pageThongTin.Size = new System.Drawing.Size(1842, 915);
@@ -2579,16 +2571,6 @@
             lblDetailName.Size = new System.Drawing.Size(73, 17);
             lblDetailName.TabIndex = 3;
             lblDetailName.Text = "Họ và tên: ";
-            // 
-            // avaInHomme
-            // 
-            avaInHomme.BackColor = System.Drawing.Color.Silver;
-            avaInHomme.Location = new System.Drawing.Point(390, 0);
-            avaInHomme.Name = "avaInHomme";
-            avaInHomme.Size = new System.Drawing.Size(167, 171);
-            avaInHomme.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            avaInHomme.TabIndex = 0;
-            avaInHomme.TabStop = false;
             // 
             // labelControl3
             // 
@@ -4114,6 +4096,7 @@
             // pageLichDay
             // 
             pageLichDay.Caption = "Lịch dạy học";
+            pageLichDay.Controls.Add(schedulerControl1);
             pageLichDay.Name = "pageLichDay";
             pageLichDay.Size = new System.Drawing.Size(1842, 915);
             // 
@@ -4197,6 +4180,44 @@
             // 
             timer1.Tick += timer1_Tick;
             // 
+            // schedulerControl1
+            // 
+            schedulerControl1.ActiveViewType = DevExpress.XtraScheduler.SchedulerViewType.FullWeek;
+            schedulerControl1.DataStorage = schedulerDataStorage1;
+            schedulerControl1.Location = new System.Drawing.Point(3, 5);
+            schedulerControl1.MenuManager = fluentFormDefaultManager1;
+            schedulerControl1.Name = "schedulerControl1";
+            schedulerControl1.Size = new System.Drawing.Size(1595, 907);
+            schedulerControl1.Start = new System.DateTime(2025, 7, 7, 0, 0, 0, 0);
+            schedulerControl1.TabIndex = 0;
+            schedulerControl1.Text = "schedulerControl1";
+            schedulerControl1.Views.DayView.TimeRulers.Add(timeRuler1);
+            schedulerControl1.Views.FullWeekView.Enabled = true;
+            schedulerControl1.Views.FullWeekView.TimeRulers.Add(timeRuler2);
+            schedulerControl1.Views.WorkWeekView.TimeRulers.Add(timeRuler3);
+            schedulerControl1.Views.YearView.UseOptimizedScrolling = false;
+            // 
+            // schedulerDataStorage1
+            // 
+            // 
+            // 
+            // 
+            schedulerDataStorage1.AppointmentDependencies.AutoReload = false;
+            // 
+            // 
+            // 
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(0, "None", "&None", System.Drawing.SystemColors.Window);
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(1, "Important", "&Important", System.Drawing.Color.FromArgb(255, 194, 190));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(2, "Business", "&Business", System.Drawing.Color.FromArgb(168, 213, 255));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(3, "Personal", "&Personal", System.Drawing.Color.FromArgb(193, 244, 156));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(4, "Vacation", "&Vacation", System.Drawing.Color.FromArgb(243, 228, 199));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(5, "Must Attend", "Must &Attend", System.Drawing.Color.FromArgb(244, 206, 147));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(6, "Travel Required", "&Travel Required", System.Drawing.Color.FromArgb(199, 244, 255));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(7, "Needs Preparation", "&Needs Preparation", System.Drawing.Color.FromArgb(207, 219, 152));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(8, "Birthday", "&Birthday", System.Drawing.Color.FromArgb(224, 207, 233));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(9, "Anniversary", "&Anniversary", System.Drawing.Color.FromArgb(141, 233, 223));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(10, "Phone Call", "Phone &Call", System.Drawing.Color.FromArgb(255, 247, 165));
+            // 
             // FormGV
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
@@ -4247,7 +4268,6 @@
             ((System.ComponentModel.ISupportInitialize)sparklineEdit1.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)webView2).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureEdit1.Properties).EndInit();
-            ((System.ComponentModel.ISupportInitialize)avaHome).EndInit();
             pageThongTin.ResumeLayout(false);
             pageThongTin.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)gridControl6).EndInit();
@@ -4262,7 +4282,6 @@
             ((System.ComponentModel.ISupportInitialize)gridView2).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl1).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)avaInHomme).EndInit();
             pageUpdateThongTin.ResumeLayout(false);
             pageUpdateThongTin.PerformLayout();
             pageDSLopHP.ResumeLayout(false);
@@ -4294,7 +4313,10 @@
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl7).EndInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).EndInit();
+            pageLichDay.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)schedulerControl1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)schedulerDataStorage1).EndInit();
             ResumeLayout(false);
             PerformLayout();
 
@@ -4645,6 +4667,8 @@
         private DevExpress.XtraEditors.LabelControl labelControl83;
         private DevExpress.XtraEditors.SimpleButton simpleButton21;
         private DevExpress.XtraEditors.SimpleButton simpleButton20;
+        private DevExpress.XtraScheduler.SchedulerControl schedulerControl1;
+        private DevExpress.XtraScheduler.SchedulerDataStorage schedulerDataStorage1;
     }
 }
 
