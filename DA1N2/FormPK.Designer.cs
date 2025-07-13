@@ -67,7 +67,7 @@
             // labelControl1
             // 
             labelControl1.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            labelControl1.Appearance.Font = new System.Drawing.Font("Tahoma", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl1.Appearance.Font = new System.Drawing.Font("Times New Roman", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             labelControl1.Appearance.Options.UseFont = true;
             labelControl1.Appearance.Options.UseTextOptions = true;
             labelControl1.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
@@ -270,9 +270,11 @@
             // 
             // labelControl11
             // 
+            labelControl11.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl11.Appearance.Options.UseFont = true;
             labelControl11.Location = new System.Drawing.Point(463, 222);
             labelControl11.Name = "labelControl11";
-            labelControl11.Size = new System.Drawing.Size(31, 16);
+            labelControl11.Size = new System.Drawing.Size(36, 17);
             labelControl11.TabIndex = 24;
             labelControl11.Text = "Ảnh: ";
             // 
