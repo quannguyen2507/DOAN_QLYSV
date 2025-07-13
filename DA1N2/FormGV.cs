@@ -127,6 +127,7 @@ namespace DA1N2
             elementTTLHphong.Tag = pageLH;
             elemenGopY.Tag = pageGopY;
             elementHopThu.Tag = PageHopThuPhanHoi;
+            elementQLDiem.Tag = pageQLDiem;
             if (await IsNetworkAvailable())
             {
                 barButtonItem2.ImageOptions.Image = Properties.Resources.bolocalization_16x16;
