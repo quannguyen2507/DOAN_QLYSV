@@ -311,299 +311,300 @@
             // 
             // labelControl30
             // 
-            labelControl30.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl30.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl30.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl30.Appearance.Options.UseFont = true;
             labelControl30.Appearance.Options.UseForeColor = true;
             labelControl30.Location = new System.Drawing.Point(209, 316);
             labelControl30.Name = "labelControl30";
-            labelControl30.Size = new System.Drawing.Size(186, 16);
+            labelControl30.Size = new System.Drawing.Size(186, 17);
             labelControl30.TabIndex = 36;
             labelControl30.Text = "Bậc đào tạo: Cử nhân thạc sĩ";
             // 
             // labelControl29
             // 
-            labelControl29.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl29.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl29.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl29.Appearance.Options.UseFont = true;
             labelControl29.Appearance.Options.UseForeColor = true;
             labelControl29.Location = new System.Drawing.Point(994, 207);
             labelControl29.Name = "labelControl29";
-            labelControl29.Size = new System.Drawing.Size(140, 16);
+            labelControl29.Size = new System.Drawing.Size(132, 17);
             labelControl29.TabIndex = 35;
             labelControl29.Text = "Ngày cấp: 15/6/2021";
             // 
             // labelControl28
             // 
-            labelControl28.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl28.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl28.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl28.Appearance.Options.UseFont = true;
             labelControl28.Appearance.Options.UseForeColor = true;
             labelControl28.Location = new System.Drawing.Point(780, 207);
             labelControl28.Name = "labelControl28";
-            labelControl28.Size = new System.Drawing.Size(109, 16);
+            labelControl28.Size = new System.Drawing.Size(115, 17);
             labelControl28.TabIndex = 34;
             labelControl28.Text = "Nơi cấp: Nghệ An";
             // 
             // labelControl27
             // 
-            labelControl27.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl27.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl27.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl27.Appearance.Options.UseFont = true;
             labelControl27.Appearance.Options.UseForeColor = true;
             labelControl27.Location = new System.Drawing.Point(555, 316);
             labelControl27.Name = "labelControl27";
-            labelControl27.Size = new System.Drawing.Size(362, 16);
+            labelControl27.Size = new System.Drawing.Size(379, 17);
             labelControl27.TabIndex = 33;
             labelControl27.Text = "Địa chỉ tạm trú: 31C3 Lương Định Của , Đống Đa , Hà Nội\r\n";
             // 
             // labelControl26
             // 
-            labelControl26.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl26.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl26.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl26.Appearance.Options.UseFont = true;
             labelControl26.Appearance.Options.UseForeColor = true;
             labelControl26.Location = new System.Drawing.Point(555, 279);
             labelControl26.Name = "labelControl26";
-            labelControl26.Size = new System.Drawing.Size(364, 16);
+            labelControl26.Size = new System.Drawing.Size(381, 17);
             labelControl26.TabIndex = 32;
             labelControl26.Text = "Địa chỉ thường trú: Khối 4 , Xã Quỳnh Lưu , Tỉnh Nghệ An\r\n";
             // 
             // labelControl25
             // 
-            labelControl25.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl25.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl25.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl25.Appearance.Options.UseFont = true;
             labelControl25.Appearance.Options.UseForeColor = true;
             labelControl25.Location = new System.Drawing.Point(552, 141);
             labelControl25.Name = "labelControl25";
-            labelControl25.Size = new System.Drawing.Size(103, 16);
+            labelControl25.Size = new System.Drawing.Size(110, 17);
             labelControl25.TabIndex = 31;
             labelControl25.Text = "Tôn giáo: Không\r\n";
             // 
             // labelControl24
             // 
-            labelControl24.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl24.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl24.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl24.Appearance.Options.UseFont = true;
             labelControl24.Appearance.Options.UseForeColor = true;
             labelControl24.Location = new System.Drawing.Point(209, 111);
             labelControl24.Name = "labelControl24";
-            labelControl24.Size = new System.Drawing.Size(162, 16);
+            labelControl24.Size = new System.Drawing.Size(168, 17);
             labelControl24.TabIndex = 30;
             labelControl24.Text = "Chức vụ trong lớp: Bí thư\r\n";
             // 
             // labelControl23
             // 
-            labelControl23.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl23.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl23.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl23.Appearance.Options.UseFont = true;
             labelControl23.Appearance.Options.UseForeColor = true;
             labelControl23.Location = new System.Drawing.Point(553, 356);
             labelControl23.Name = "labelControl23";
-            labelControl23.Size = new System.Drawing.Size(177, 16);
+            labelControl23.Size = new System.Drawing.Size(168, 17);
             labelControl23.TabIndex = 29;
             labelControl23.Text = "Ngày vào đoàn: 26/3/2019\r\n";
             // 
             // labelControl22
             // 
-            labelControl22.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl22.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl22.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl22.Appearance.Options.UseFont = true;
             labelControl22.Appearance.Options.UseForeColor = true;
             labelControl22.Location = new System.Drawing.Point(555, 111);
             labelControl22.Name = "labelControl22";
-            labelControl22.Size = new System.Drawing.Size(86, 16);
+            labelControl22.Size = new System.Drawing.Size(91, 17);
             labelControl22.TabIndex = 28;
             labelControl22.Text = "Dân tộc: Kinh\r\n";
             // 
             // labelControl20
             // 
-            labelControl20.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl20.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl20.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl20.Appearance.Options.UseFont = true;
             labelControl20.Appearance.Options.UseForeColor = true;
             labelControl20.Location = new System.Drawing.Point(209, 356);
             labelControl20.Name = "labelControl20";
-            labelControl20.Size = new System.Drawing.Size(67, 16);
+            labelControl20.Size = new System.Drawing.Size(72, 17);
             labelControl20.TabIndex = 27;
             labelControl20.Text = "Niên khóa:";
             // 
             // labelControl19
             // 
-            labelControl19.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl19.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl19.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl19.Appearance.Options.UseFont = true;
             labelControl19.Appearance.Options.UseForeColor = true;
             labelControl19.Location = new System.Drawing.Point(209, 279);
             labelControl19.Name = "labelControl19";
-            labelControl19.Size = new System.Drawing.Size(103, 16);
+            labelControl19.Size = new System.Drawing.Size(105, 17);
             labelControl19.TabIndex = 26;
             labelControl19.Text = "Hệ đào tạo: Lậu";
             // 
             // labelControl18
             // 
-            labelControl18.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl18.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl18.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl18.Appearance.Options.UseFont = true;
             labelControl18.Appearance.Options.UseForeColor = true;
             labelControl18.Location = new System.Drawing.Point(209, 242);
             labelControl18.Name = "labelControl18";
-            labelControl18.Size = new System.Drawing.Size(64, 16);
+            labelControl18.Size = new System.Drawing.Size(67, 17);
             labelControl18.TabIndex = 25;
             labelControl18.Text = "Khóa học:";
             // 
             // labelControl15
             // 
-            labelControl15.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl15.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl15.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl15.Appearance.Options.UseFont = true;
             labelControl15.Appearance.Options.UseForeColor = true;
             labelControl15.Location = new System.Drawing.Point(209, 393);
             labelControl15.Name = "labelControl15";
-            labelControl15.Size = new System.Drawing.Size(161, 16);
+            labelControl15.Size = new System.Drawing.Size(171, 17);
             labelControl15.TabIndex = 23;
             labelControl15.Text = "Email: quandz@gmail.com";
             // 
             // labelControl14
             // 
-            labelControl14.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl14.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl14.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl14.Appearance.Options.UseFont = true;
             labelControl14.Appearance.Options.UseForeColor = true;
             labelControl14.Location = new System.Drawing.Point(552, 393);
             labelControl14.Name = "labelControl14";
-            labelControl14.Size = new System.Drawing.Size(192, 16);
+            labelControl14.Size = new System.Drawing.Size(190, 17);
             labelControl14.TabIndex = 22;
             labelControl14.Text = "Số điện thoại: +84999989999\r\n";
             // 
             // labelControl10
             // 
-            labelControl10.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl10.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl10.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl10.Appearance.Options.UseFont = true;
             labelControl10.Appearance.Options.UseForeColor = true;
             labelControl10.Location = new System.Drawing.Point(209, 141);
             labelControl10.Name = "labelControl10";
-            labelControl10.Size = new System.Drawing.Size(172, 16);
+            labelControl10.Size = new System.Drawing.Size(177, 17);
             labelControl10.TabIndex = 21;
             labelControl10.Text = "Khoa: Công nghệ thông tin";
             // 
             // labLOP
             // 
-            labLOP.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labLOP.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labLOP.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labLOP.Appearance.Options.UseFont = true;
             labLOP.Appearance.Options.UseForeColor = true;
             labLOP.Location = new System.Drawing.Point(209, 80);
             labLOP.Name = "labLOP";
-            labLOP.Size = new System.Drawing.Size(55, 16);
+            labLOP.Size = new System.Drawing.Size(58, 17);
             labLOP.TabIndex = 20;
             labLOP.Text = "Lớp học:";
             // 
             // labelControl8
             // 
-            labelControl8.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl8.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl8.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl8.Appearance.Options.UseFont = true;
             labelControl8.Appearance.Options.UseForeColor = true;
             labelControl8.Location = new System.Drawing.Point(209, 175);
             labelControl8.Name = "labelControl8";
-            labelControl8.Size = new System.Drawing.Size(238, 16);
+            labelControl8.Size = new System.Drawing.Size(245, 17);
             labelControl8.TabIndex = 19;
             labelControl8.Text = "Chuyên ngành: Anh trai của ChatGPT\r\n";
             // 
             // labMN
             // 
-            labMN.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labMN.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labMN.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labMN.Appearance.Options.UseFont = true;
             labMN.Appearance.Options.UseForeColor = true;
             labMN.Location = new System.Drawing.Point(209, 207);
             labMN.Name = "labMN";
-            labMN.Size = new System.Drawing.Size(68, 16);
+            labMN.Size = new System.Drawing.Size(70, 17);
             labMN.TabIndex = 18;
             labMN.Text = "Mã ngành: \r\n";
             // 
             // labelControl6
             // 
-            labelControl6.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl6.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl6.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labelControl6.Appearance.Options.UseFont = true;
             labelControl6.Appearance.Options.UseForeColor = true;
             labelControl6.Location = new System.Drawing.Point(553, 207);
             labelControl6.Name = "labelControl6";
-            labelControl6.Size = new System.Drawing.Size(102, 16);
+            labelControl6.Size = new System.Drawing.Size(121, 17);
             labelControl6.TabIndex = 17;
             labelControl6.Text = "Số CCCD/CMND:";
             // 
             // labQQ
             // 
-            labQQ.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labQQ.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labQQ.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labQQ.Appearance.Options.UseFont = true;
             labQQ.Appearance.Options.UseForeColor = true;
             labQQ.Location = new System.Drawing.Point(552, 242);
             labQQ.Name = "labQQ";
-            labQQ.Size = new System.Drawing.Size(66, 16);
+            labQQ.Size = new System.Drawing.Size(68, 17);
             labQQ.TabIndex = 16;
             labQQ.Text = "Quê quán:";
             // 
             // labNS
             // 
-            labNS.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labNS.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labNS.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labNS.Appearance.Options.UseFont = true;
             labNS.Appearance.Options.UseForeColor = true;
             labNS.Location = new System.Drawing.Point(555, 175);
             labNS.Name = "labNS";
-            labNS.Size = new System.Drawing.Size(67, 16);
+            labNS.Size = new System.Drawing.Size(69, 17);
             labNS.TabIndex = 15;
             labNS.Text = "Ngày sinh:";
             // 
             // labGT
             // 
-            labGT.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labGT.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labGT.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labGT.Appearance.Options.UseFont = true;
             labGT.Appearance.Options.UseForeColor = true;
             labGT.Location = new System.Drawing.Point(555, 80);
             labGT.Name = "labGT";
-            labGT.Size = new System.Drawing.Size(56, 16);
+            labGT.Size = new System.Drawing.Size(61, 17);
             labGT.TabIndex = 14;
             labGT.Text = "Giới tính:";
             // 
             // labHT
             // 
-            labHT.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labHT.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labHT.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labHT.Appearance.Options.UseFont = true;
             labHT.Appearance.Options.UseForeColor = true;
             labHT.Location = new System.Drawing.Point(555, 47);
             labHT.Name = "labHT";
-            labHT.Size = new System.Drawing.Size(68, 16);
+            labHT.Size = new System.Drawing.Size(69, 17);
             labHT.TabIndex = 13;
             labHT.Text = "Họ và tên:";
             // 
             // labMSV
             // 
-            labMSV.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labMSV.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labMSV.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             labMSV.Appearance.Options.UseFont = true;
             labMSV.Appearance.Options.UseForeColor = true;
             labMSV.Location = new System.Drawing.Point(209, 47);
             labMSV.Name = "labMSV";
-            labMSV.Size = new System.Drawing.Size(111, 16);
+            labMSV.Size = new System.Drawing.Size(117, 17);
             labMSV.TabIndex = 12;
             labMSV.Text = "Mã sinh viên(ID):";
             // 
             // label5
             // 
             label5.AutoSize = true;
+            label5.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             label5.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             label5.Location = new System.Drawing.Point(655, 80);
             label5.Name = "label5";
-            label5.Size = new System.Drawing.Size(0, 16);
+            label5.Size = new System.Drawing.Size(0, 17);
             label5.TabIndex = 4;
             // 
             // chartControl2
@@ -633,7 +634,7 @@
             calendarControl1.Name = "calendarControl1";
             calendarControl1.ShowFooter = false;
             calendarControl1.ShowTodayButton = false;
-            calendarControl1.Size = new System.Drawing.Size(271, 246);
+            calendarControl1.Size = new System.Drawing.Size(285, 246);
             calendarControl1.TabIndex = 10;
             // 
             // groupControl4
@@ -666,7 +667,9 @@
             // 
             // gridColumn1
             // 
-            gridColumn1.AppearanceHeader.BackColor = System.Drawing.Color.FromArgb(0, 192, 192);
+            gridColumn1.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn1.AppearanceCell.Options.UseFont = true;
+            gridColumn1.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn1.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn1.AppearanceHeader.Options.UseBackColor = true;
             gridColumn1.AppearanceHeader.Options.UseFont = true;
@@ -683,15 +686,18 @@
             // 
             // gridColumn2
             // 
+            gridColumn2.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn2.AppearanceCell.Options.UseFont = true;
             gridColumn2.AppearanceCell.Options.UseTextOptions = true;
             gridColumn2.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             gridColumn2.AppearanceCell.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            gridColumn2.AppearanceHeader.BackColor = System.Drawing.Color.FromArgb(0, 192, 192);
+            gridColumn2.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn2.AppearanceHeader.ForeColor = System.Drawing.Color.White;
             gridColumn2.AppearanceHeader.Options.UseBackColor = true;
             gridColumn2.AppearanceHeader.Options.UseForeColor = true;
             gridColumn2.AppearanceHeader.Options.UseTextOptions = true;
             gridColumn2.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn2.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             gridColumn2.Caption = "Số tín chỉ";
             gridColumn2.FieldName = "STC";
             gridColumn2.MinWidth = 25;
@@ -726,31 +732,31 @@
             // 
             // labelControl21
             // 
-            labelControl21.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl21.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl21.Appearance.Options.UseFont = true;
             labelControl21.Location = new System.Drawing.Point(13, 82);
             labelControl21.Name = "labelControl21";
-            labelControl21.Size = new System.Drawing.Size(198, 16);
+            labelControl21.Size = new System.Drawing.Size(195, 17);
             labelControl21.TabIndex = 2;
             labelControl21.Text = "Số tín chỉ chưa hoàn thành: 10";
             // 
             // labelControl17
             // 
-            labelControl17.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl17.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl17.Appearance.Options.UseFont = true;
             labelControl17.Location = new System.Drawing.Point(13, 59);
             labelControl17.Name = "labelControl17";
-            labelControl17.Size = new System.Drawing.Size(190, 16);
+            labelControl17.Size = new System.Drawing.Size(187, 17);
             labelControl17.TabIndex = 1;
             labelControl17.Text = "Số tín chỉ đã hoàn thành: 120";
             // 
             // labelControl16
             // 
-            labelControl16.Appearance.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl16.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl16.Appearance.Options.UseFont = true;
             labelControl16.Location = new System.Drawing.Point(13, 34);
             labelControl16.Name = "labelControl16";
-            labelControl16.Size = new System.Drawing.Size(150, 18);
+            labelControl16.Size = new System.Drawing.Size(134, 17);
             labelControl16.TabIndex = 0;
             labelControl16.Text = "Tổng số tín chỉ : 130";
             // 
@@ -786,25 +792,31 @@
             // 
             // labelControl1
             // 
+            labelControl1.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            labelControl1.Appearance.Options.UseFont = true;
             labelControl1.Location = new System.Drawing.Point(32, 195);
             labelControl1.Name = "labelControl1";
-            labelControl1.Size = new System.Drawing.Size(171, 32);
+            labelControl1.Size = new System.Drawing.Size(190, 34);
             labelControl1.TabIndex = 3;
             labelControl1.Text = "Tiết 9-10: Cơ sở dữ liệu\r\n                 Phòng: HA.8 P203\r\n";
             // 
             // labelControl13
             // 
+            labelControl13.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl13.Appearance.Options.UseFont = true;
             labelControl13.Location = new System.Drawing.Point(32, 138);
             labelControl13.Name = "labelControl13";
-            labelControl13.Size = new System.Drawing.Size(171, 32);
+            labelControl13.Size = new System.Drawing.Size(190, 34);
             labelControl13.TabIndex = 2;
             labelControl13.Text = "Tiết 9-10: Cơ sở dữ liệu\r\n                 Phòng: HA.8 P203\r\n";
             // 
             // labelControl12
             // 
+            labelControl12.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl12.Appearance.Options.UseFont = true;
             labelControl12.Location = new System.Drawing.Point(34, 75);
             labelControl12.Name = "labelControl12";
-            labelControl12.Size = new System.Drawing.Size(159, 32);
+            labelControl12.Size = new System.Drawing.Size(178, 34);
             labelControl12.TabIndex = 1;
             labelControl12.Text = "Tiết 1-3: Đồ án 1\r\n              Phòng: HA.9 P408\r\n";
             // 
@@ -1413,7 +1425,6 @@
             // accordionControlElement2
             // 
             accordionControlElement2.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] { acElementThongTinSV, acElementUpdateTT, acElementThongBaoNhacNho });
-            accordionControlElement2.Expanded = true;
             accordionControlElement2.Name = "accordionControlElement2";
             accordionControlElement2.Text = "Thông tin chung";
             // 
