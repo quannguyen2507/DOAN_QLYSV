@@ -600,8 +600,40 @@ namespace DA1N2
                 }
             }
         }
+        private void simpleButton2_Click(object sender, EventArgs e)
+        {
+            //navigationFrame2.SelectedPage = pageDSLopHP;
+            accordionControl1.SelectedElement = elementDSLopHP;
+            accordionControl1.OptionsMinimizing.State = DevExpress.XtraBars.Navigation.AccordionControlState.Minimized;
+        }
 
-
+        private void simpleButton3_Click(object sender, EventArgs e)
+        {
+            //navigationFrame2.SelectedPage = pageDSLopCoVan;
+            accordionControl1.SelectedElement = elementDSLopCV;
+            accordionControl1.OptionsMinimizing.State = DevExpress.XtraBars.Navigation.AccordionControlState.Minimized;
+            if (!phienLV.DanhSachLopDanhNghia.Any())
+            {
+                MessageBox.Show("Bạn không có thông tin lớp cố vấn!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+        }
+        private void simpleButton4_Click(object sender, EventArgs e)
+        {
+            //navigationFrame2.SelectedPage = pageLichDay;
+            accordionControl1.SelectedElement = elementLichDay;
+            accordionControl1.OptionsMinimizing.State = DevExpress.XtraBars.Navigation.AccordionControlState.Minimized;
+        }
+        private void simpleButton5_Click(object sender, EventArgs e)
+        {
+            //navigationFrame2.SelectedPage = PageHopThuPhanHoi;
+            accordionControl1.SelectedElement = elementHopThu;
+            accordionControl1.OptionsMinimizing.State = DevExpress.XtraBars.Navigation.AccordionControlState.Minimized;
+        }
+        private void simpleButton6_Click(object sender, EventArgs e)
+        {
+            pheDuyetCuaBro FormPD=new pheDuyetCuaBro();
+            FormPD.ShowDialog();
+        }
         private void checkQuyenQT_EditValueChanged(object sender, EventArgs e)
         {
             if (checkQuyenQT.Checked)
@@ -853,5 +885,7 @@ namespace DA1N2
         {
 
         }
+
+        
     }
 }

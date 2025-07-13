@@ -30,9 +30,9 @@
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormGV));
-            DevExpress.Sparkline.LineSparklineView lineSparklineView1 = new DevExpress.Sparkline.LineSparklineView();
+            DevExpress.Sparkline.LineSparklineView lineSparklineView2 = new DevExpress.Sparkline.LineSparklineView();
+            DevExpress.XtraGrid.GridLevelNode gridLevelNode3 = new DevExpress.XtraGrid.GridLevelNode();
             DevExpress.XtraGrid.GridLevelNode gridLevelNode1 = new DevExpress.XtraGrid.GridLevelNode();
-            DevExpress.XtraGrid.GridLevelNode gridLevelNode2 = new DevExpress.XtraGrid.GridLevelNode();
             accordionControl1 = new DevExpress.XtraBars.Navigation.AccordionControl();
             accordionControlSeparator1 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             elementTrangChu = new DevExpress.XtraBars.Navigation.AccordionControlElement();
@@ -83,6 +83,11 @@
             pageSetupDialog1 = new System.Windows.Forms.PageSetupDialog();
             navigationFrame2 = new DevExpress.XtraBars.Navigation.NavigationFrame();
             pageTrangChu = new DevExpress.XtraBars.Navigation.NavigationPage();
+            simpleButton19 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton18 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton17 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton16 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton15 = new DevExpress.XtraEditors.SimpleButton();
             lblHomeKhoa = new DevExpress.XtraEditors.LabelControl();
             simpleButton6 = new DevExpress.XtraEditors.SimpleButton();
             simpleButton5 = new DevExpress.XtraEditors.SimpleButton();
@@ -215,6 +220,14 @@
             labelControl1 = new DevExpress.XtraEditors.LabelControl();
             pageUpdateHoSo = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageDSLopHP = new DevExpress.XtraBars.Navigation.NavigationPage();
+            simpleButton13 = new DevExpress.XtraEditors.SimpleButton();
+            checkedComboBoxEdit1 = new DevExpress.XtraEditors.CheckedComboBoxEdit();
+            radioButton2 = new System.Windows.Forms.RadioButton();
+            radioButton1 = new System.Windows.Forms.RadioButton();
+            labelControl78 = new DevExpress.XtraEditors.LabelControl();
+            labelControl77 = new DevExpress.XtraEditors.LabelControl();
+            labelControl76 = new DevExpress.XtraEditors.LabelControl();
+            textEdit1 = new DevExpress.XtraEditors.TextEdit();
             labelControl75 = new DevExpress.XtraEditors.LabelControl();
             dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             labelControl74 = new DevExpress.XtraEditors.LabelControl();
@@ -244,6 +257,13 @@
             checkEdit1 = new DevExpress.XtraEditors.CheckEdit();
             labelControl59 = new DevExpress.XtraEditors.LabelControl();
             pageDSLopCoVan = new DevExpress.XtraBars.Navigation.NavigationPage();
+            simpleButton14 = new DevExpress.XtraEditors.SimpleButton();
+            checkedComboBoxEdit2 = new DevExpress.XtraEditors.CheckedComboBoxEdit();
+            radioButton3 = new System.Windows.Forms.RadioButton();
+            radioButton4 = new System.Windows.Forms.RadioButton();
+            labelControl79 = new DevExpress.XtraEditors.LabelControl();
+            labelControl80 = new DevExpress.XtraEditors.LabelControl();
+            textEdit2 = new DevExpress.XtraEditors.TextEdit();
             groupControl5 = new DevExpress.XtraEditors.GroupControl();
             lblCTTrangThai = new DevExpress.XtraEditors.LabelControl();
             gridControl8 = new DevExpress.XtraGrid.GridControl();
@@ -310,22 +330,6 @@
             pageTuongTac = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageTraCuu = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageQLDiem = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageDanhGia = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageLichDay = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageQLDeCuong = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageYCThayDoiLich = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageNCKH = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageCuocThiHD = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageCLB = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageThiDuaKhenThuong = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageDuAnKhac = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageLH = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageGopY = new DevExpress.XtraBars.Navigation.NavigationPage();
-            PageHopThuPhanHoi = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageTrangThaiHoSo = new DevExpress.XtraBars.Navigation.NavigationPage();
-            labelControl23 = new DevExpress.XtraEditors.LabelControl();
-            behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(components);
-            timer1 = new System.Windows.Forms.Timer(components);
             gridControl7 = new DevExpress.XtraGrid.GridControl();
             bandedGridView2 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridView();
             gridBand3 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
@@ -347,6 +351,22 @@
             bandedGridColumn11 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn12 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn13 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
+            pageDanhGia = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageLichDay = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageQLDeCuong = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageYCThayDoiLich = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageNCKH = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageCuocThiHD = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageCLB = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageThiDuaKhenThuong = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageDuAnKhac = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageLH = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageGopY = new DevExpress.XtraBars.Navigation.NavigationPage();
+            PageHopThuPhanHoi = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageTrangThaiHoSo = new DevExpress.XtraBars.Navigation.NavigationPage();
+            labelControl23 = new DevExpress.XtraEditors.LabelControl();
+            behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(components);
+            timer1 = new System.Windows.Forms.Timer(components);
             ((System.ComponentModel.ISupportInitialize)accordionControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)fluentDesignFormControl1).BeginInit();
             fluentDesignFormControl1.SuspendLayout();
@@ -388,6 +408,8 @@
             ((System.ComponentModel.ISupportInitialize)avaInHomme).BeginInit();
             pageUpdateThongTin.SuspendLayout();
             pageDSLopHP.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)checkedComboBoxEdit1.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)textEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridDSLHP).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView9).BeginInit();
             ((System.ComponentModel.ISupportInitialize)repositoryItemCheckEdit1).BeginInit();
@@ -395,6 +417,8 @@
             ((System.ComponentModel.ISupportInitialize)cbbLHP.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)checkEdit1.Properties).BeginInit();
             pageDSLopCoVan.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)checkedComboBoxEdit2.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)textEdit2.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)groupControl5).BeginInit();
             groupControl5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)gridControl8).BeginInit();
@@ -405,9 +429,9 @@
             ((System.ComponentModel.ISupportInitialize)cbbSLCV.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)checkQuyenQT.Properties).BeginInit();
             pageQLDiem.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
             SuspendLayout();
             // 
             // accordionControl1
@@ -851,6 +875,11 @@
             // pageTrangChu
             // 
             pageTrangChu.Caption = "Trang chủ";
+            pageTrangChu.Controls.Add(simpleButton19);
+            pageTrangChu.Controls.Add(simpleButton18);
+            pageTrangChu.Controls.Add(simpleButton17);
+            pageTrangChu.Controls.Add(simpleButton16);
+            pageTrangChu.Controls.Add(simpleButton15);
             pageTrangChu.Controls.Add(lblHomeKhoa);
             pageTrangChu.Controls.Add(simpleButton6);
             pageTrangChu.Controls.Add(simpleButton5);
@@ -883,6 +912,66 @@
             pageTrangChu.Name = "pageTrangChu";
             pageTrangChu.Size = new System.Drawing.Size(1842, 915);
             // 
+            // simpleButton19
+            // 
+            simpleButton19.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            simpleButton19.Appearance.Options.UseFont = true;
+            simpleButton19.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton19.ImageOptions.Image");
+            simpleButton19.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
+            simpleButton19.Location = new System.Drawing.Point(1000, 483);
+            simpleButton19.Name = "simpleButton19";
+            simpleButton19.Size = new System.Drawing.Size(165, 72);
+            simpleButton19.TabIndex = 58;
+            simpleButton19.Text = "Thông tin liên hệ\r\nphòng ban\r\n";
+            // 
+            // simpleButton18
+            // 
+            simpleButton18.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            simpleButton18.Appearance.Options.UseFont = true;
+            simpleButton18.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton18.ImageOptions.Image");
+            simpleButton18.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
+            simpleButton18.Location = new System.Drawing.Point(767, 483);
+            simpleButton18.Name = "simpleButton18";
+            simpleButton18.Size = new System.Drawing.Size(150, 72);
+            simpleButton18.TabIndex = 57;
+            simpleButton18.Text = "Các hoạt động CLB";
+            // 
+            // simpleButton17
+            // 
+            simpleButton17.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            simpleButton17.Appearance.Options.UseFont = true;
+            simpleButton17.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton17.ImageOptions.Image");
+            simpleButton17.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
+            simpleButton17.Location = new System.Drawing.Point(534, 483);
+            simpleButton17.Name = "simpleButton17";
+            simpleButton17.Size = new System.Drawing.Size(150, 72);
+            simpleButton17.TabIndex = 56;
+            simpleButton17.Text = "Các dự án của tôi";
+            // 
+            // simpleButton16
+            // 
+            simpleButton16.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            simpleButton16.Appearance.Options.UseFont = true;
+            simpleButton16.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton16.ImageOptions.Image");
+            simpleButton16.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
+            simpleButton16.Location = new System.Drawing.Point(301, 483);
+            simpleButton16.Name = "simpleButton16";
+            simpleButton16.Size = new System.Drawing.Size(150, 72);
+            simpleButton16.TabIndex = 55;
+            simpleButton16.Text = "QL bài giảng, tài liệu\r\nđề  cương\r\n";
+            // 
+            // simpleButton15
+            // 
+            simpleButton15.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            simpleButton15.Appearance.Options.UseFont = true;
+            simpleButton15.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton15.ImageOptions.Image");
+            simpleButton15.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
+            simpleButton15.Location = new System.Drawing.Point(54, 483);
+            simpleButton15.Name = "simpleButton15";
+            simpleButton15.Size = new System.Drawing.Size(164, 72);
+            simpleButton15.TabIndex = 54;
+            simpleButton15.Text = "Quản lý điểm sinh viên\r\n";
+            // 
             // lblHomeKhoa
             // 
             lblHomeKhoa.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
@@ -901,9 +990,10 @@
             simpleButton6.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
             simpleButton6.Location = new System.Drawing.Point(1000, 388);
             simpleButton6.Name = "simpleButton6";
-            simpleButton6.Size = new System.Drawing.Size(165, 67);
+            simpleButton6.Size = new System.Drawing.Size(165, 72);
             simpleButton6.TabIndex = 52;
             simpleButton6.Text = "Phê duyệt Y/C kiến nghị";
+            simpleButton6.Click += simpleButton6_Click;
             // 
             // simpleButton5
             // 
@@ -911,11 +1001,12 @@
             simpleButton5.Appearance.Options.UseFont = true;
             simpleButton5.ImageOptions.Image = Properties.Resources.mail_32x32;
             simpleButton5.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            simpleButton5.Location = new System.Drawing.Point(766, 388);
+            simpleButton5.Location = new System.Drawing.Point(767, 388);
             simpleButton5.Name = "simpleButton5";
-            simpleButton5.Size = new System.Drawing.Size(150, 67);
+            simpleButton5.Size = new System.Drawing.Size(150, 72);
             simpleButton5.TabIndex = 51;
             simpleButton5.Text = "Hộp thư cá nhân";
+            simpleButton5.Click += simpleButton5_Click;
             // 
             // simpleButton4
             // 
@@ -923,11 +1014,12 @@
             simpleButton4.Appearance.Options.UseFont = true;
             simpleButton4.ImageOptions.Image = Properties.Resources.horizontalgridlinesmajorminor_32x32;
             simpleButton4.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            simpleButton4.Location = new System.Drawing.Point(517, 388);
+            simpleButton4.Location = new System.Drawing.Point(534, 388);
             simpleButton4.Name = "simpleButton4";
-            simpleButton4.Size = new System.Drawing.Size(150, 67);
+            simpleButton4.Size = new System.Drawing.Size(150, 72);
             simpleButton4.TabIndex = 50;
             simpleButton4.Text = "Lịch giảng dạy";
+            simpleButton4.Click += simpleButton4_Click;
             // 
             // simpleButton3
             // 
@@ -935,11 +1027,12 @@
             simpleButton3.Appearance.Options.UseFont = true;
             simpleButton3.ImageOptions.Image = Properties.Resources.findcustomers_32x321;
             simpleButton3.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            simpleButton3.Location = new System.Drawing.Point(287, 388);
+            simpleButton3.Location = new System.Drawing.Point(301, 388);
             simpleButton3.Name = "simpleButton3";
-            simpleButton3.Size = new System.Drawing.Size(150, 67);
+            simpleButton3.Size = new System.Drawing.Size(150, 72);
             simpleButton3.TabIndex = 49;
-            simpleButton3.Text = "Tra cứu sinh viên";
+            simpleButton3.Text = "D/S lớp danh nghĩa\r\nQL thông tin sinh viên";
+            simpleButton3.Click += simpleButton3_Click;
             // 
             // simpleButton2
             // 
@@ -949,9 +1042,10 @@
             simpleButton2.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
             simpleButton2.Location = new System.Drawing.Point(54, 388);
             simpleButton2.Name = "simpleButton2";
-            simpleButton2.Size = new System.Drawing.Size(164, 67);
+            simpleButton2.Size = new System.Drawing.Size(164, 72);
             simpleButton2.TabIndex = 48;
-            simpleButton2.Text = "Danh sách lớp học phần";
+            simpleButton2.Text = "Danh sách lớp học phần\r\nĐiểm danh";
+            simpleButton2.Click += simpleButton2_Click;
             // 
             // groupControl3
             // 
@@ -1185,8 +1279,8 @@
             sparklineEdit1.Properties.Appearance.Options.UseBackColor = true;
             sparklineEdit1.Properties.Appearance.Options.UseForeColor = true;
             sparklineEdit1.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            lineSparklineView1.ScaleFactor = 1.25F;
-            sparklineEdit1.Properties.View = lineSparklineView1;
+            lineSparklineView2.ScaleFactor = 1.25F;
+            sparklineEdit1.Properties.View = lineSparklineView2;
             sparklineEdit1.Size = new System.Drawing.Size(1021, 21);
             sparklineEdit1.TabIndex = 24;
             // 
@@ -2137,8 +2231,8 @@
             // 
             // gridControl2
             // 
-            gridLevelNode1.RelationName = "Level1";
-            gridControl2.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode1 });
+            gridLevelNode3.RelationName = "Level1";
+            gridControl2.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode3 });
             gridControl2.Location = new System.Drawing.Point(567, 523);
             gridControl2.MainView = gridView2;
             gridControl2.MenuManager = fluentFormDefaultManager1;
@@ -2248,8 +2342,8 @@
             // 
             // gridControl1
             // 
-            gridLevelNode2.RelationName = "Level1";
-            gridControl1.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode2 });
+            gridLevelNode1.RelationName = "Level1";
+            gridControl1.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode1 });
             gridControl1.Location = new System.Drawing.Point(3, 523);
             gridControl1.MainView = gridView1;
             gridControl1.MenuManager = fluentFormDefaultManager1;
@@ -2521,6 +2615,14 @@
             // pageDSLopHP
             // 
             pageDSLopHP.Caption = "Danh sách lớp học phần";
+            pageDSLopHP.Controls.Add(simpleButton13);
+            pageDSLopHP.Controls.Add(checkedComboBoxEdit1);
+            pageDSLopHP.Controls.Add(radioButton2);
+            pageDSLopHP.Controls.Add(radioButton1);
+            pageDSLopHP.Controls.Add(labelControl78);
+            pageDSLopHP.Controls.Add(labelControl77);
+            pageDSLopHP.Controls.Add(labelControl76);
+            pageDSLopHP.Controls.Add(textEdit1);
             pageDSLopHP.Controls.Add(labelControl75);
             pageDSLopHP.Controls.Add(dateTimePicker1);
             pageDSLopHP.Controls.Add(labelControl74);
@@ -2540,9 +2642,80 @@
             pageDSLopHP.Name = "pageDSLopHP";
             pageDSLopHP.Size = new System.Drawing.Size(1842, 915);
             // 
+            // simpleButton13
+            // 
+            simpleButton13.ImageOptions.Image = Properties.Resources.findcustomers_16x16;
+            simpleButton13.Location = new System.Drawing.Point(371, 831);
+            simpleButton13.Name = "simpleButton13";
+            simpleButton13.Size = new System.Drawing.Size(76, 22);
+            simpleButton13.TabIndex = 37;
+            simpleButton13.Text = "Tra cứu";
+            // 
+            // checkedComboBoxEdit1
+            // 
+            checkedComboBoxEdit1.Location = new System.Drawing.Point(158, 831);
+            checkedComboBoxEdit1.MenuManager = fluentFormDefaultManager1;
+            checkedComboBoxEdit1.Name = "checkedComboBoxEdit1";
+            checkedComboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
+            checkedComboBoxEdit1.Size = new System.Drawing.Size(206, 22);
+            checkedComboBoxEdit1.TabIndex = 36;
+            // 
+            // radioButton2
+            // 
+            radioButton2.AutoSize = true;
+            radioButton2.Location = new System.Drawing.Point(453, 831);
+            radioButton2.Name = "radioButton2";
+            radioButton2.Size = new System.Drawing.Size(172, 20);
+            radioButton2.TabIndex = 35;
+            radioButton2.Text = "Tìm kiếm ở tất cả các lớp";
+            radioButton2.UseVisualStyleBackColor = true;
+            // 
+            // radioButton1
+            // 
+            radioButton1.AutoSize = true;
+            radioButton1.Checked = true;
+            radioButton1.Location = new System.Drawing.Point(453, 805);
+            radioButton1.Name = "radioButton1";
+            radioButton1.Size = new System.Drawing.Size(177, 20);
+            radioButton1.TabIndex = 34;
+            radioButton1.TabStop = true;
+            radioButton1.Text = "Tìm kiếm theo lớp hiện tại";
+            radioButton1.UseVisualStyleBackColor = true;
+            // 
+            // labelControl78
+            // 
+            labelControl78.Location = new System.Drawing.Point(23, 875);
+            labelControl78.Name = "labelControl78";
+            labelControl78.Size = new System.Drawing.Size(0, 16);
+            labelControl78.TabIndex = 33;
+            // 
+            // labelControl77
+            // 
+            labelControl77.Location = new System.Drawing.Point(10, 834);
+            labelControl77.Name = "labelControl77";
+            labelControl77.Size = new System.Drawing.Size(143, 16);
+            labelControl77.TabIndex = 32;
+            labelControl77.Text = "Trường thôn tin tra cứu: ";
+            // 
+            // labelControl76
+            // 
+            labelControl76.Location = new System.Drawing.Point(16, 806);
+            labelControl76.Name = "labelControl76";
+            labelControl76.Size = new System.Drawing.Size(137, 16);
+            labelControl76.TabIndex = 31;
+            labelControl76.Text = "Nhập thông tin tra cứu: ";
+            // 
+            // textEdit1
+            // 
+            textEdit1.Location = new System.Drawing.Point(158, 803);
+            textEdit1.MenuManager = fluentFormDefaultManager1;
+            textEdit1.Name = "textEdit1";
+            textEdit1.Size = new System.Drawing.Size(289, 22);
+            textEdit1.TabIndex = 30;
+            // 
             // labelControl75
             // 
-            labelControl75.Location = new System.Drawing.Point(600, 13);
+            labelControl75.Location = new System.Drawing.Point(600, 9);
             labelControl75.Name = "labelControl75";
             labelControl75.Size = new System.Drawing.Size(62, 16);
             labelControl75.TabIndex = 29;
@@ -2595,7 +2768,7 @@
             gridDSLHP.MenuManager = fluentFormDefaultManager1;
             gridDSLHP.Name = "gridDSLHP";
             gridDSLHP.RepositoryItems.AddRange(new DevExpress.XtraEditors.Repository.RepositoryItem[] { repositoryItemCheckEdit1, repositoryItemCheckEdit2 });
-            gridDSLHP.Size = new System.Drawing.Size(1391, 810);
+            gridDSLHP.Size = new System.Drawing.Size(1391, 707);
             gridDSLHP.TabIndex = 23;
             gridDSLHP.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView9 });
             // 
@@ -2796,6 +2969,13 @@
             // pageDSLopCoVan
             // 
             pageDSLopCoVan.Caption = "Danh sách lớp cố vấn";
+            pageDSLopCoVan.Controls.Add(simpleButton14);
+            pageDSLopCoVan.Controls.Add(checkedComboBoxEdit2);
+            pageDSLopCoVan.Controls.Add(radioButton3);
+            pageDSLopCoVan.Controls.Add(radioButton4);
+            pageDSLopCoVan.Controls.Add(labelControl79);
+            pageDSLopCoVan.Controls.Add(labelControl80);
+            pageDSLopCoVan.Controls.Add(textEdit2);
             pageDSLopCoVan.Controls.Add(groupControl5);
             pageDSLopCoVan.Controls.Add(labelControl28);
             pageDSLopCoVan.Controls.Add(labelControl27);
@@ -2810,6 +2990,70 @@
             pageDSLopCoVan.Controls.Add(labelControl14);
             pageDSLopCoVan.Name = "pageDSLopCoVan";
             pageDSLopCoVan.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // simpleButton14
+            // 
+            simpleButton14.ImageOptions.Image = Properties.Resources.findcustomers_16x16;
+            simpleButton14.Location = new System.Drawing.Point(371, 831);
+            simpleButton14.Name = "simpleButton14";
+            simpleButton14.Size = new System.Drawing.Size(76, 22);
+            simpleButton14.TabIndex = 44;
+            simpleButton14.Text = "Tra cứu";
+            // 
+            // checkedComboBoxEdit2
+            // 
+            checkedComboBoxEdit2.Location = new System.Drawing.Point(158, 831);
+            checkedComboBoxEdit2.MenuManager = fluentFormDefaultManager1;
+            checkedComboBoxEdit2.Name = "checkedComboBoxEdit2";
+            checkedComboBoxEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
+            checkedComboBoxEdit2.Size = new System.Drawing.Size(206, 22);
+            checkedComboBoxEdit2.TabIndex = 43;
+            // 
+            // radioButton3
+            // 
+            radioButton3.AutoSize = true;
+            radioButton3.Location = new System.Drawing.Point(453, 831);
+            radioButton3.Name = "radioButton3";
+            radioButton3.Size = new System.Drawing.Size(172, 20);
+            radioButton3.TabIndex = 42;
+            radioButton3.Text = "Tìm kiếm ở tất cả các lớp";
+            radioButton3.UseVisualStyleBackColor = true;
+            // 
+            // radioButton4
+            // 
+            radioButton4.AutoSize = true;
+            radioButton4.Checked = true;
+            radioButton4.Location = new System.Drawing.Point(453, 805);
+            radioButton4.Name = "radioButton4";
+            radioButton4.Size = new System.Drawing.Size(177, 20);
+            radioButton4.TabIndex = 41;
+            radioButton4.TabStop = true;
+            radioButton4.Text = "Tìm kiếm theo lớp hiện tại";
+            radioButton4.UseVisualStyleBackColor = true;
+            // 
+            // labelControl79
+            // 
+            labelControl79.Location = new System.Drawing.Point(10, 834);
+            labelControl79.Name = "labelControl79";
+            labelControl79.Size = new System.Drawing.Size(143, 16);
+            labelControl79.TabIndex = 40;
+            labelControl79.Text = "Trường thôn tin tra cứu: ";
+            // 
+            // labelControl80
+            // 
+            labelControl80.Location = new System.Drawing.Point(16, 806);
+            labelControl80.Name = "labelControl80";
+            labelControl80.Size = new System.Drawing.Size(137, 16);
+            labelControl80.TabIndex = 39;
+            labelControl80.Text = "Nhập thông tin tra cứu: ";
+            // 
+            // textEdit2
+            // 
+            textEdit2.Location = new System.Drawing.Point(158, 803);
+            textEdit2.MenuManager = fluentFormDefaultManager1;
+            textEdit2.Name = "textEdit2";
+            textEdit2.Size = new System.Drawing.Size(289, 22);
+            textEdit2.TabIndex = 38;
             // 
             // groupControl5
             // 
@@ -3268,7 +3512,7 @@
             gridDSLCV.MainView = gridView7;
             gridDSLCV.MenuManager = fluentFormDefaultManager1;
             gridDSLCV.Name = "gridDSLCV";
-            gridDSLCV.Size = new System.Drawing.Size(1260, 810);
+            gridDSLCV.Size = new System.Drawing.Size(1260, 695);
             gridDSLCV.TabIndex = 8;
             gridDSLCV.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView7 });
             // 
@@ -3427,98 +3671,6 @@
             pageQLDiem.Controls.Add(gridControl7);
             pageQLDiem.Name = "pageQLDiem";
             pageQLDiem.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageDanhGia
-            // 
-            pageDanhGia.Caption = "Trang đánh giá, nhận xét sinh viên";
-            pageDanhGia.Name = "pageDanhGia";
-            pageDanhGia.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageLichDay
-            // 
-            pageLichDay.Caption = "Lịch dạy học";
-            pageLichDay.Name = "pageLichDay";
-            pageLichDay.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageQLDeCuong
-            // 
-            pageQLDeCuong.Caption = "Quản lý đề cương, tài liệu và bài giảng";
-            pageQLDeCuong.Name = "pageQLDeCuong";
-            pageQLDeCuong.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageYCThayDoiLich
-            // 
-            pageYCThayDoiLich.Caption = "Yêu cầu thay đổi lịch";
-            pageYCThayDoiLich.Name = "pageYCThayDoiLich";
-            pageYCThayDoiLich.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageNCKH
-            // 
-            pageNCKH.Caption = "Các dự án Nghiên cứu khoa học";
-            pageNCKH.Name = "pageNCKH";
-            pageNCKH.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageCuocThiHD
-            // 
-            pageCuocThiHD.Caption = "Các cuộc thi, hoạt động của khoa";
-            pageCuocThiHD.Name = "pageCuocThiHD";
-            pageCuocThiHD.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageCLB
-            // 
-            pageCLB.Caption = "Các hoạt động của CLB";
-            pageCLB.Name = "pageCLB";
-            pageCLB.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageThiDuaKhenThuong
-            // 
-            pageThiDuaKhenThuong.Caption = "Thi đua & khen thưởng";
-            pageThiDuaKhenThuong.Name = "pageThiDuaKhenThuong";
-            pageThiDuaKhenThuong.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageDuAnKhac
-            // 
-            pageDuAnKhac.Caption = "Các dự án khác";
-            pageDuAnKhac.Name = "pageDuAnKhac";
-            pageDuAnKhac.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageLH
-            // 
-            pageLH.Caption = "Thông tin liên hệ các phòng ban";
-            pageLH.Name = "pageLH";
-            pageLH.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageGopY
-            // 
-            pageGopY.Caption = "Góp ý, đánh giá";
-            pageGopY.Name = "pageGopY";
-            pageGopY.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // PageHopThuPhanHoi
-            // 
-            PageHopThuPhanHoi.Caption = "Hộp thư-phản hồi";
-            PageHopThuPhanHoi.Name = "PageHopThuPhanHoi";
-            PageHopThuPhanHoi.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageTrangThaiHoSo
-            // 
-            pageTrangThaiHoSo.Caption = "pageTrangThaiHoSo";
-            pageTrangThaiHoSo.Name = "pageTrangThaiHoSo";
-            pageTrangThaiHoSo.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // labelControl23
-            // 
-            labelControl23.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
-            labelControl23.LineLocation = DevExpress.XtraEditors.LineLocation.Bottom;
-            labelControl23.LineVisible = true;
-            labelControl23.Location = new System.Drawing.Point(69, 74);
-            labelControl23.Name = "labelControl23";
-            labelControl23.Size = new System.Drawing.Size(1839, 27);
-            labelControl23.TabIndex = 4;
-            // 
-            // timer1
-            // 
-            timer1.Tick += timer1_Tick;
             // 
             // gridControl7
             // 
@@ -3821,6 +3973,98 @@
             bandedGridColumn13.Visible = true;
             bandedGridColumn13.Width = 157;
             // 
+            // pageDanhGia
+            // 
+            pageDanhGia.Caption = "Trang đánh giá, nhận xét sinh viên";
+            pageDanhGia.Name = "pageDanhGia";
+            pageDanhGia.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageLichDay
+            // 
+            pageLichDay.Caption = "Lịch dạy học";
+            pageLichDay.Name = "pageLichDay";
+            pageLichDay.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageQLDeCuong
+            // 
+            pageQLDeCuong.Caption = "Quản lý đề cương, tài liệu và bài giảng";
+            pageQLDeCuong.Name = "pageQLDeCuong";
+            pageQLDeCuong.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageYCThayDoiLich
+            // 
+            pageYCThayDoiLich.Caption = "Yêu cầu thay đổi lịch";
+            pageYCThayDoiLich.Name = "pageYCThayDoiLich";
+            pageYCThayDoiLich.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageNCKH
+            // 
+            pageNCKH.Caption = "Các dự án Nghiên cứu khoa học";
+            pageNCKH.Name = "pageNCKH";
+            pageNCKH.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageCuocThiHD
+            // 
+            pageCuocThiHD.Caption = "Các cuộc thi, hoạt động của khoa";
+            pageCuocThiHD.Name = "pageCuocThiHD";
+            pageCuocThiHD.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageCLB
+            // 
+            pageCLB.Caption = "Các hoạt động của CLB";
+            pageCLB.Name = "pageCLB";
+            pageCLB.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageThiDuaKhenThuong
+            // 
+            pageThiDuaKhenThuong.Caption = "Thi đua & khen thưởng";
+            pageThiDuaKhenThuong.Name = "pageThiDuaKhenThuong";
+            pageThiDuaKhenThuong.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageDuAnKhac
+            // 
+            pageDuAnKhac.Caption = "Các dự án khác";
+            pageDuAnKhac.Name = "pageDuAnKhac";
+            pageDuAnKhac.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageLH
+            // 
+            pageLH.Caption = "Thông tin liên hệ các phòng ban";
+            pageLH.Name = "pageLH";
+            pageLH.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageGopY
+            // 
+            pageGopY.Caption = "Góp ý, đánh giá";
+            pageGopY.Name = "pageGopY";
+            pageGopY.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // PageHopThuPhanHoi
+            // 
+            PageHopThuPhanHoi.Caption = "Hộp thư-phản hồi";
+            PageHopThuPhanHoi.Name = "PageHopThuPhanHoi";
+            PageHopThuPhanHoi.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageTrangThaiHoSo
+            // 
+            pageTrangThaiHoSo.Caption = "pageTrangThaiHoSo";
+            pageTrangThaiHoSo.Name = "pageTrangThaiHoSo";
+            pageTrangThaiHoSo.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // labelControl23
+            // 
+            labelControl23.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
+            labelControl23.LineLocation = DevExpress.XtraEditors.LineLocation.Bottom;
+            labelControl23.LineVisible = true;
+            labelControl23.Location = new System.Drawing.Point(69, 74);
+            labelControl23.Name = "labelControl23";
+            labelControl23.Size = new System.Drawing.Size(1839, 27);
+            labelControl23.TabIndex = 4;
+            // 
+            // timer1
+            // 
+            timer1.Tick += timer1_Tick;
+            // 
             // FormGV
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
@@ -3891,6 +4135,8 @@
             pageUpdateThongTin.PerformLayout();
             pageDSLopHP.ResumeLayout(false);
             pageDSLopHP.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)checkedComboBoxEdit1.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)textEdit1.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridDSLHP).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridView9).EndInit();
             ((System.ComponentModel.ISupportInitialize)repositoryItemCheckEdit1).EndInit();
@@ -3899,6 +4145,8 @@
             ((System.ComponentModel.ISupportInitialize)checkEdit1.Properties).EndInit();
             pageDSLopCoVan.ResumeLayout(false);
             pageDSLopCoVan.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)checkedComboBoxEdit2.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)textEdit2.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)groupControl5).EndInit();
             groupControl5.ResumeLayout(false);
             groupControl5.PerformLayout();
@@ -3910,9 +4158,9 @@
             ((System.ComponentModel.ISupportInitialize)cbbSLCV.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)checkQuyenQT.Properties).EndInit();
             pageQLDiem.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl7).EndInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
             ResumeLayout(false);
             PerformLayout();
 
@@ -4233,6 +4481,26 @@
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn11;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn12;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn13;
+        private DevExpress.XtraEditors.LabelControl labelControl78;
+        private DevExpress.XtraEditors.LabelControl labelControl77;
+        private DevExpress.XtraEditors.LabelControl labelControl76;
+        private DevExpress.XtraEditors.TextEdit textEdit1;
+        private DevExpress.XtraEditors.SimpleButton simpleButton13;
+        private DevExpress.XtraEditors.CheckedComboBoxEdit checkedComboBoxEdit1;
+        private System.Windows.Forms.RadioButton radioButton2;
+        private System.Windows.Forms.RadioButton radioButton1;
+        private DevExpress.XtraEditors.SimpleButton simpleButton14;
+        private DevExpress.XtraEditors.CheckedComboBoxEdit checkedComboBoxEdit2;
+        private System.Windows.Forms.RadioButton radioButton3;
+        private System.Windows.Forms.RadioButton radioButton4;
+        private DevExpress.XtraEditors.LabelControl labelControl79;
+        private DevExpress.XtraEditors.LabelControl labelControl80;
+        private DevExpress.XtraEditors.TextEdit textEdit2;
+        private DevExpress.XtraEditors.SimpleButton simpleButton15;
+        private DevExpress.XtraEditors.SimpleButton simpleButton19;
+        private DevExpress.XtraEditors.SimpleButton simpleButton18;
+        private DevExpress.XtraEditors.SimpleButton simpleButton17;
+        private DevExpress.XtraEditors.SimpleButton simpleButton16;
     }
 }
 
