@@ -30,9 +30,9 @@
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormGV));
-            DevExpress.Sparkline.LineSparklineView lineSparklineView2 = new DevExpress.Sparkline.LineSparklineView();
-            DevExpress.XtraGrid.GridLevelNode gridLevelNode3 = new DevExpress.XtraGrid.GridLevelNode();
+            DevExpress.Sparkline.LineSparklineView lineSparklineView1 = new DevExpress.Sparkline.LineSparklineView();
             DevExpress.XtraGrid.GridLevelNode gridLevelNode1 = new DevExpress.XtraGrid.GridLevelNode();
+            DevExpress.XtraGrid.GridLevelNode gridLevelNode2 = new DevExpress.XtraGrid.GridLevelNode();
             accordionControl1 = new DevExpress.XtraBars.Navigation.AccordionControl();
             accordionControlSeparator1 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             elementTrangChu = new DevExpress.XtraBars.Navigation.AccordionControlElement();
@@ -332,18 +332,14 @@
             pageQLDiem = new DevExpress.XtraBars.Navigation.NavigationPage();
             gridControl7 = new DevExpress.XtraGrid.GridControl();
             bandedGridView2 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridView();
-            gridBand3 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
             bandedGridColumn3 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn4 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn5 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn6 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
-            gridBand4 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
             bandedGridColumn14 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn15 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
-            gridBand5 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
             bandedGridColumn16 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn17 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
-            gridBand6 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
             bandedGridColumn7 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn8 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn9 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
@@ -367,6 +363,20 @@
             labelControl23 = new DevExpress.XtraEditors.LabelControl();
             behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(components);
             timer1 = new System.Windows.Forms.Timer(components);
+            bandedGridColumn1 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
+            bandedGridColumn2 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
+            gridBand3 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
+            gridBand4 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
+            gridBand5 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
+            gridBand6 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
+            labelControl81 = new DevExpress.XtraEditors.LabelControl();
+            comboBoxEdit1 = new DevExpress.XtraEditors.ComboBoxEdit();
+            labelControl83 = new DevExpress.XtraEditors.LabelControl();
+            labelControl82 = new DevExpress.XtraEditors.LabelControl();
+            labelControl84 = new DevExpress.XtraEditors.LabelControl();
+            labelControl85 = new DevExpress.XtraEditors.LabelControl();
+            simpleButton20 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton21 = new DevExpress.XtraEditors.SimpleButton();
             ((System.ComponentModel.ISupportInitialize)accordionControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)fluentDesignFormControl1).BeginInit();
             fluentDesignFormControl1.SuspendLayout();
@@ -432,6 +442,7 @@
             ((System.ComponentModel.ISupportInitialize)gridControl7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).BeginInit();
             SuspendLayout();
             // 
             // accordionControl1
@@ -1279,8 +1290,8 @@
             sparklineEdit1.Properties.Appearance.Options.UseBackColor = true;
             sparklineEdit1.Properties.Appearance.Options.UseForeColor = true;
             sparklineEdit1.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            lineSparklineView2.ScaleFactor = 1.25F;
-            sparklineEdit1.Properties.View = lineSparklineView2;
+            lineSparklineView1.ScaleFactor = 1.25F;
+            sparklineEdit1.Properties.View = lineSparklineView1;
             sparklineEdit1.Size = new System.Drawing.Size(1021, 21);
             sparklineEdit1.TabIndex = 24;
             // 
@@ -2231,8 +2242,8 @@
             // 
             // gridControl2
             // 
-            gridLevelNode3.RelationName = "Level1";
-            gridControl2.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode3 });
+            gridLevelNode1.RelationName = "Level1";
+            gridControl2.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode1 });
             gridControl2.Location = new System.Drawing.Point(567, 523);
             gridControl2.MainView = gridView2;
             gridControl2.MenuManager = fluentFormDefaultManager1;
@@ -2342,8 +2353,8 @@
             // 
             // gridControl1
             // 
-            gridLevelNode1.RelationName = "Level1";
-            gridControl1.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode1 });
+            gridLevelNode2.RelationName = "Level1";
+            gridControl1.LevelTree.Nodes.AddRange(new DevExpress.XtraGrid.GridLevelNode[] { gridLevelNode2 });
             gridControl1.Location = new System.Drawing.Point(3, 523);
             gridControl1.MainView = gridView1;
             gridControl1.MenuManager = fluentFormDefaultManager1;
@@ -3668,16 +3679,24 @@
             // pageQLDiem
             // 
             pageQLDiem.Caption = "Trang quản lý điểm";
+            pageQLDiem.Controls.Add(simpleButton21);
+            pageQLDiem.Controls.Add(simpleButton20);
+            pageQLDiem.Controls.Add(labelControl85);
+            pageQLDiem.Controls.Add(labelControl84);
+            pageQLDiem.Controls.Add(labelControl82);
+            pageQLDiem.Controls.Add(labelControl83);
+            pageQLDiem.Controls.Add(comboBoxEdit1);
+            pageQLDiem.Controls.Add(labelControl81);
             pageQLDiem.Controls.Add(gridControl7);
             pageQLDiem.Name = "pageQLDiem";
             pageQLDiem.Size = new System.Drawing.Size(1842, 915);
             // 
             // gridControl7
             // 
-            gridControl7.Location = new System.Drawing.Point(3, 254);
+            gridControl7.Location = new System.Drawing.Point(3, 86);
             gridControl7.MainView = bandedGridView2;
             gridControl7.Name = "gridControl7";
-            gridControl7.Size = new System.Drawing.Size(1841, 250);
+            gridControl7.Size = new System.Drawing.Size(1836, 826);
             gridControl7.TabIndex = 4;
             gridControl7.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { bandedGridView2 });
             // 
@@ -3686,22 +3705,10 @@
             bandedGridView2.Appearance.HeaderPanel.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridView2.Appearance.HeaderPanel.Options.UseBackColor = true;
             bandedGridView2.Bands.AddRange(new DevExpress.XtraGrid.Views.BandedGrid.GridBand[] { gridBand3, gridBand4, gridBand5, gridBand6 });
-            bandedGridView2.Columns.AddRange(new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn[] { bandedGridColumn3, bandedGridColumn4, bandedGridColumn5, bandedGridColumn6, bandedGridColumn7, bandedGridColumn8, bandedGridColumn9, bandedGridColumn10, bandedGridColumn11, bandedGridColumn12, bandedGridColumn13, bandedGridColumn14, bandedGridColumn15, bandedGridColumn16, bandedGridColumn17 });
+            bandedGridView2.Columns.AddRange(new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn[] { bandedGridColumn3, bandedGridColumn4, bandedGridColumn5, bandedGridColumn6, bandedGridColumn7, bandedGridColumn8, bandedGridColumn9, bandedGridColumn10, bandedGridColumn11, bandedGridColumn12, bandedGridColumn13, bandedGridColumn14, bandedGridColumn15, bandedGridColumn16, bandedGridColumn17, bandedGridColumn1, bandedGridColumn2 });
             bandedGridView2.GridControl = gridControl7;
             bandedGridView2.Name = "bandedGridView2";
             bandedGridView2.OptionsView.ShowGroupPanel = false;
-            // 
-            // gridBand3
-            // 
-            gridBand3.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
-            gridBand3.AppearanceHeader.Options.UseBackColor = true;
-            gridBand3.Columns.Add(bandedGridColumn3);
-            gridBand3.Columns.Add(bandedGridColumn4);
-            gridBand3.Columns.Add(bandedGridColumn5);
-            gridBand3.Columns.Add(bandedGridColumn6);
-            gridBand3.Name = "gridBand3";
-            gridBand3.VisibleIndex = 0;
-            gridBand3.Width = 692;
             // 
             // bandedGridColumn3
             // 
@@ -3712,11 +3719,11 @@
             bandedGridColumn3.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn3.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn3.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn3.Caption = "Mã môn học";
+            bandedGridColumn3.Caption = "STT";
             bandedGridColumn3.MinWidth = 25;
             bandedGridColumn3.Name = "bandedGridColumn3";
             bandedGridColumn3.Visible = true;
-            bandedGridColumn3.Width = 115;
+            bandedGridColumn3.Width = 44;
             // 
             // bandedGridColumn4
             // 
@@ -3727,11 +3734,11 @@
             bandedGridColumn4.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn4.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn4.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn4.Caption = "Tên môn học";
+            bandedGridColumn4.Caption = "Mã sinh viên";
             bandedGridColumn4.MinWidth = 25;
             bandedGridColumn4.Name = "bandedGridColumn4";
             bandedGridColumn4.Visible = true;
-            bandedGridColumn4.Width = 373;
+            bandedGridColumn4.Width = 105;
             // 
             // bandedGridColumn5
             // 
@@ -3742,11 +3749,11 @@
             bandedGridColumn5.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn5.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn5.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn5.Caption = "Số tín chỉ ";
+            bandedGridColumn5.Caption = "Giới tính";
             bandedGridColumn5.MinWidth = 25;
             bandedGridColumn5.Name = "bandedGridColumn5";
             bandedGridColumn5.Visible = true;
-            bandedGridColumn5.Width = 81;
+            bandedGridColumn5.Width = 69;
             // 
             // bandedGridColumn6
             // 
@@ -3757,26 +3764,11 @@
             bandedGridColumn6.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn6.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn6.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn6.Caption = "Chuyên cần";
+            bandedGridColumn6.Caption = "Ngày sinh";
             bandedGridColumn6.MinWidth = 25;
             bandedGridColumn6.Name = "bandedGridColumn6";
             bandedGridColumn6.Visible = true;
-            bandedGridColumn6.Width = 123;
-            // 
-            // gridBand4
-            // 
-            gridBand4.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
-            gridBand4.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
-            gridBand4.AppearanceHeader.Options.UseBackColor = true;
-            gridBand4.AppearanceHeader.Options.UseFont = true;
-            gridBand4.AppearanceHeader.Options.UseTextOptions = true;
-            gridBand4.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            gridBand4.Caption = "Điểm HS1";
-            gridBand4.Columns.Add(bandedGridColumn14);
-            gridBand4.Columns.Add(bandedGridColumn15);
-            gridBand4.Name = "gridBand4";
-            gridBand4.VisibleIndex = 1;
-            gridBand4.Width = 116;
+            bandedGridColumn6.Width = 108;
             // 
             // bandedGridColumn14
             // 
@@ -3791,7 +3783,7 @@
             bandedGridColumn14.MinWidth = 25;
             bandedGridColumn14.Name = "bandedGridColumn14";
             bandedGridColumn14.Visible = true;
-            bandedGridColumn14.Width = 44;
+            bandedGridColumn14.Width = 43;
             // 
             // bandedGridColumn15
             // 
@@ -3806,22 +3798,7 @@
             bandedGridColumn15.MinWidth = 25;
             bandedGridColumn15.Name = "bandedGridColumn15";
             bandedGridColumn15.Visible = true;
-            bandedGridColumn15.Width = 72;
-            // 
-            // gridBand5
-            // 
-            gridBand5.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
-            gridBand5.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
-            gridBand5.AppearanceHeader.Options.UseBackColor = true;
-            gridBand5.AppearanceHeader.Options.UseFont = true;
-            gridBand5.AppearanceHeader.Options.UseTextOptions = true;
-            gridBand5.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            gridBand5.Caption = "Điểm HS2";
-            gridBand5.Columns.Add(bandedGridColumn16);
-            gridBand5.Columns.Add(bandedGridColumn17);
-            gridBand5.Name = "gridBand5";
-            gridBand5.VisibleIndex = 2;
-            gridBand5.Width = 117;
+            bandedGridColumn15.Width = 43;
             // 
             // bandedGridColumn16
             // 
@@ -3836,7 +3813,7 @@
             bandedGridColumn16.MinWidth = 25;
             bandedGridColumn16.Name = "bandedGridColumn16";
             bandedGridColumn16.Visible = true;
-            bandedGridColumn16.Width = 43;
+            bandedGridColumn16.Width = 44;
             // 
             // bandedGridColumn17
             // 
@@ -3851,22 +3828,7 @@
             bandedGridColumn17.MinWidth = 25;
             bandedGridColumn17.Name = "bandedGridColumn17";
             bandedGridColumn17.Visible = true;
-            bandedGridColumn17.Width = 74;
-            // 
-            // gridBand6
-            // 
-            gridBand6.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
-            gridBand6.AppearanceHeader.Options.UseBackColor = true;
-            gridBand6.Columns.Add(bandedGridColumn7);
-            gridBand6.Columns.Add(bandedGridColumn8);
-            gridBand6.Columns.Add(bandedGridColumn9);
-            gridBand6.Columns.Add(bandedGridColumn10);
-            gridBand6.Columns.Add(bandedGridColumn11);
-            gridBand6.Columns.Add(bandedGridColumn12);
-            gridBand6.Columns.Add(bandedGridColumn13);
-            gridBand6.Name = "gridBand6";
-            gridBand6.VisibleIndex = 3;
-            gridBand6.Width = 886;
+            bandedGridColumn17.Width = 44;
             // 
             // bandedGridColumn7
             // 
@@ -3877,11 +3839,11 @@
             bandedGridColumn7.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn7.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn7.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn7.Caption = "Điểm TBTK";
+            bandedGridColumn7.Caption = "Họ và tên";
             bandedGridColumn7.MinWidth = 25;
             bandedGridColumn7.Name = "bandedGridColumn7";
             bandedGridColumn7.Visible = true;
-            bandedGridColumn7.Width = 125;
+            bandedGridColumn7.Width = 191;
             // 
             // bandedGridColumn8
             // 
@@ -3892,11 +3854,11 @@
             bandedGridColumn8.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn8.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn8.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn8.Caption = "Điểm thi";
+            bandedGridColumn8.Caption = "3";
             bandedGridColumn8.MinWidth = 25;
             bandedGridColumn8.Name = "bandedGridColumn8";
             bandedGridColumn8.Visible = true;
-            bandedGridColumn8.Width = 150;
+            bandedGridColumn8.Width = 43;
             // 
             // bandedGridColumn9
             // 
@@ -3907,11 +3869,11 @@
             bandedGridColumn9.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn9.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn9.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn9.Caption = "Điểm tổng kết";
+            bandedGridColumn9.Caption = "4";
             bandedGridColumn9.MinWidth = 25;
             bandedGridColumn9.Name = "bandedGridColumn9";
             bandedGridColumn9.Visible = true;
-            bandedGridColumn9.Width = 146;
+            bandedGridColumn9.Width = 46;
             // 
             // bandedGridColumn10
             // 
@@ -3922,11 +3884,11 @@
             bandedGridColumn10.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn10.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn10.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn10.Caption = "Thang điểm 4";
+            bandedGridColumn10.Caption = "3";
             bandedGridColumn10.MinWidth = 25;
             bandedGridColumn10.Name = "bandedGridColumn10";
             bandedGridColumn10.Visible = true;
-            bandedGridColumn10.Width = 119;
+            bandedGridColumn10.Width = 44;
             // 
             // bandedGridColumn11
             // 
@@ -3937,11 +3899,11 @@
             bandedGridColumn11.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn11.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn11.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn11.Caption = "Điểm chữ";
+            bandedGridColumn11.Caption = "4";
             bandedGridColumn11.MinWidth = 25;
             bandedGridColumn11.Name = "bandedGridColumn11";
             bandedGridColumn11.Visible = true;
-            bandedGridColumn11.Width = 81;
+            bandedGridColumn11.Width = 47;
             // 
             // bandedGridColumn12
             // 
@@ -3952,11 +3914,11 @@
             bandedGridColumn12.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn12.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn12.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn12.Caption = "Xếp loại";
+            bandedGridColumn12.Caption = "Ghi chú/Nhận xét";
             bandedGridColumn12.MinWidth = 25;
             bandedGridColumn12.Name = "bandedGridColumn12";
             bandedGridColumn12.Visible = true;
-            bandedGridColumn12.Width = 108;
+            bandedGridColumn12.Width = 624;
             // 
             // bandedGridColumn13
             // 
@@ -3967,11 +3929,11 @@
             bandedGridColumn13.AppearanceHeader.Options.UseTextOptions = true;
             bandedGridColumn13.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn13.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            bandedGridColumn13.Caption = "Đạt";
+            bandedGridColumn13.Caption = "Điểm thi";
             bandedGridColumn13.MinWidth = 25;
             bandedGridColumn13.Name = "bandedGridColumn13";
             bandedGridColumn13.Visible = true;
-            bandedGridColumn13.Width = 157;
+            bandedGridColumn13.Width = 90;
             // 
             // pageDanhGia
             // 
@@ -4064,6 +4026,176 @@
             // timer1
             // 
             timer1.Tick += timer1_Tick;
+            // 
+            // bandedGridColumn1
+            // 
+            bandedGridColumn1.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            bandedGridColumn1.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            bandedGridColumn1.AppearanceHeader.ForeColor = System.Drawing.Color.White;
+            bandedGridColumn1.AppearanceHeader.Options.UseBackColor = true;
+            bandedGridColumn1.AppearanceHeader.Options.UseFont = true;
+            bandedGridColumn1.AppearanceHeader.Options.UseForeColor = true;
+            bandedGridColumn1.AppearanceHeader.Options.UseTextOptions = true;
+            bandedGridColumn1.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            bandedGridColumn1.Caption = "TB thường kỳ";
+            bandedGridColumn1.MinWidth = 25;
+            bandedGridColumn1.Name = "bandedGridColumn1";
+            bandedGridColumn1.Visible = true;
+            bandedGridColumn1.Width = 92;
+            // 
+            // bandedGridColumn2
+            // 
+            bandedGridColumn2.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            bandedGridColumn2.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            bandedGridColumn2.AppearanceHeader.ForeColor = System.Drawing.Color.White;
+            bandedGridColumn2.AppearanceHeader.Options.UseBackColor = true;
+            bandedGridColumn2.AppearanceHeader.Options.UseFont = true;
+            bandedGridColumn2.AppearanceHeader.Options.UseForeColor = true;
+            bandedGridColumn2.AppearanceHeader.Options.UseTextOptions = true;
+            bandedGridColumn2.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            bandedGridColumn2.Caption = "TB môn";
+            bandedGridColumn2.MinWidth = 25;
+            bandedGridColumn2.Name = "bandedGridColumn2";
+            bandedGridColumn2.Visible = true;
+            bandedGridColumn2.Width = 134;
+            // 
+            // gridBand3
+            // 
+            gridBand3.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridBand3.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            gridBand3.AppearanceHeader.Options.UseBackColor = true;
+            gridBand3.AppearanceHeader.Options.UseFont = true;
+            gridBand3.AppearanceHeader.Options.UseTextOptions = true;
+            gridBand3.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridBand3.Caption = "Thông tin chung";
+            gridBand3.Columns.Add(bandedGridColumn3);
+            gridBand3.Columns.Add(bandedGridColumn4);
+            gridBand3.Columns.Add(bandedGridColumn7);
+            gridBand3.Columns.Add(bandedGridColumn5);
+            gridBand3.Columns.Add(bandedGridColumn6);
+            gridBand3.Name = "gridBand3";
+            gridBand3.VisibleIndex = 0;
+            gridBand3.Width = 517;
+            // 
+            // gridBand4
+            // 
+            gridBand4.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridBand4.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridBand4.AppearanceHeader.Options.UseBackColor = true;
+            gridBand4.AppearanceHeader.Options.UseFont = true;
+            gridBand4.AppearanceHeader.Options.UseTextOptions = true;
+            gridBand4.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridBand4.Caption = "Điểm HS1";
+            gridBand4.Columns.Add(bandedGridColumn14);
+            gridBand4.Columns.Add(bandedGridColumn15);
+            gridBand4.Columns.Add(bandedGridColumn8);
+            gridBand4.Columns.Add(bandedGridColumn9);
+            gridBand4.Name = "gridBand4";
+            gridBand4.VisibleIndex = 1;
+            gridBand4.Width = 175;
+            // 
+            // gridBand5
+            // 
+            gridBand5.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridBand5.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridBand5.AppearanceHeader.Options.UseBackColor = true;
+            gridBand5.AppearanceHeader.Options.UseFont = true;
+            gridBand5.AppearanceHeader.Options.UseTextOptions = true;
+            gridBand5.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridBand5.Caption = "Điểm HS2";
+            gridBand5.Columns.Add(bandedGridColumn16);
+            gridBand5.Columns.Add(bandedGridColumn17);
+            gridBand5.Columns.Add(bandedGridColumn10);
+            gridBand5.Columns.Add(bandedGridColumn11);
+            gridBand5.Name = "gridBand5";
+            gridBand5.VisibleIndex = 2;
+            gridBand5.Width = 179;
+            // 
+            // gridBand6
+            // 
+            gridBand6.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridBand6.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            gridBand6.AppearanceHeader.ForeColor = System.Drawing.Color.White;
+            gridBand6.AppearanceHeader.Options.UseBackColor = true;
+            gridBand6.AppearanceHeader.Options.UseFont = true;
+            gridBand6.AppearanceHeader.Options.UseForeColor = true;
+            gridBand6.AppearanceHeader.Options.UseTextOptions = true;
+            gridBand6.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridBand6.Caption = "Thông tin khác";
+            gridBand6.Columns.Add(bandedGridColumn1);
+            gridBand6.Columns.Add(bandedGridColumn13);
+            gridBand6.Columns.Add(bandedGridColumn2);
+            gridBand6.Columns.Add(bandedGridColumn12);
+            gridBand6.Name = "gridBand6";
+            gridBand6.VisibleIndex = 3;
+            gridBand6.Width = 940;
+            // 
+            // labelControl81
+            // 
+            labelControl81.Location = new System.Drawing.Point(20, 21);
+            labelControl81.Name = "labelControl81";
+            labelControl81.Size = new System.Drawing.Size(115, 16);
+            labelControl81.TabIndex = 5;
+            labelControl81.Text = "Chọn lớp học phần: ";
+            // 
+            // comboBoxEdit1
+            // 
+            comboBoxEdit1.Location = new System.Drawing.Point(141, 18);
+            comboBoxEdit1.MenuManager = fluentFormDefaultManager1;
+            comboBoxEdit1.Name = "comboBoxEdit1";
+            comboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
+            comboBoxEdit1.Size = new System.Drawing.Size(156, 22);
+            comboBoxEdit1.TabIndex = 7;
+            // 
+            // labelControl83
+            // 
+            labelControl83.Location = new System.Drawing.Point(313, 52);
+            labelControl83.Name = "labelControl83";
+            labelControl83.Size = new System.Drawing.Size(57, 16);
+            labelControl83.TabIndex = 8;
+            labelControl83.Text = "Môn học: ";
+            // 
+            // labelControl82
+            // 
+            labelControl82.Location = new System.Drawing.Point(546, 52);
+            labelControl82.Name = "labelControl82";
+            labelControl82.Size = new System.Drawing.Size(50, 16);
+            labelControl82.TabIndex = 9;
+            labelControl82.Text = "Kỳ học:  ";
+            // 
+            // labelControl84
+            // 
+            labelControl84.Location = new System.Drawing.Point(676, 52);
+            labelControl84.Name = "labelControl84";
+            labelControl84.Size = new System.Drawing.Size(37, 16);
+            labelControl84.TabIndex = 10;
+            labelControl84.Text = "Sĩ số: ";
+            // 
+            // labelControl85
+            // 
+            labelControl85.Location = new System.Drawing.Point(36, 52);
+            labelControl85.Name = "labelControl85";
+            labelControl85.Size = new System.Drawing.Size(37, 16);
+            labelControl85.TabIndex = 11;
+            labelControl85.Text = "Khoa: ";
+            // 
+            // simpleButton20
+            // 
+            simpleButton20.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton20.ImageOptions.Image");
+            simpleButton20.Location = new System.Drawing.Point(1566, 44);
+            simpleButton20.Name = "simpleButton20";
+            simpleButton20.Size = new System.Drawing.Size(114, 36);
+            simpleButton20.TabIndex = 12;
+            simpleButton20.Text = "Import từ file";
+            // 
+            // simpleButton21
+            // 
+            simpleButton21.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton21.ImageOptions.Image");
+            simpleButton21.Location = new System.Drawing.Point(1697, 44);
+            simpleButton21.Name = "simpleButton21";
+            simpleButton21.Size = new System.Drawing.Size(114, 36);
+            simpleButton21.TabIndex = 13;
+            simpleButton21.Text = "Xuất file Xlsx";
             // 
             // FormGV
             // 
@@ -4158,9 +4290,11 @@
             ((System.ComponentModel.ISupportInitialize)cbbSLCV.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)checkQuyenQT.Properties).EndInit();
             pageQLDiem.ResumeLayout(false);
+            pageQLDiem.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)gridControl7).EndInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).EndInit();
             ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).EndInit();
             ResumeLayout(false);
             PerformLayout();
 
@@ -4462,18 +4596,14 @@
         private DevExpress.XtraBars.Navigation.AccordionControlSeparator accordionControlSeparator2;
         private DevExpress.XtraGrid.GridControl gridControl7;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridView bandedGridView2;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand3;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn3;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn4;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn5;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn6;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand4;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn14;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn15;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand5;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn16;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn17;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand6;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn7;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn8;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn9;
@@ -4501,6 +4631,20 @@
         private DevExpress.XtraEditors.SimpleButton simpleButton18;
         private DevExpress.XtraEditors.SimpleButton simpleButton17;
         private DevExpress.XtraEditors.SimpleButton simpleButton16;
+        private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn1;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand3;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand4;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand5;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand6;
+        private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn2;
+        private DevExpress.XtraEditors.LabelControl labelControl81;
+        private DevExpress.XtraEditors.ComboBoxEdit comboBoxEdit1;
+        private DevExpress.XtraEditors.LabelControl labelControl85;
+        private DevExpress.XtraEditors.LabelControl labelControl84;
+        private DevExpress.XtraEditors.LabelControl labelControl82;
+        private DevExpress.XtraEditors.LabelControl labelControl83;
+        private DevExpress.XtraEditors.SimpleButton simpleButton21;
+        private DevExpress.XtraEditors.SimpleButton simpleButton20;
     }
 }
 
