@@ -2669,7 +2669,7 @@
             // simpleButton13
             // 
             simpleButton13.ImageOptions.Image = Properties.Resources.findcustomers_16x16;
-            simpleButton13.Location = new System.Drawing.Point(371, 831);
+            simpleButton13.Location = new System.Drawing.Point(364, 760);
             simpleButton13.Name = "simpleButton13";
             simpleButton13.Size = new System.Drawing.Size(76, 22);
             simpleButton13.TabIndex = 37;
@@ -2677,7 +2677,7 @@
             // 
             // checkedComboBoxEdit1
             // 
-            checkedComboBoxEdit1.Location = new System.Drawing.Point(158, 831);
+            checkedComboBoxEdit1.Location = new System.Drawing.Point(151, 760);
             checkedComboBoxEdit1.MenuManager = fluentFormDefaultManager1;
             checkedComboBoxEdit1.Name = "checkedComboBoxEdit1";
             checkedComboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
@@ -2687,7 +2687,7 @@
             // radioButton2
             // 
             radioButton2.AutoSize = true;
-            radioButton2.Location = new System.Drawing.Point(453, 831);
+            radioButton2.Location = new System.Drawing.Point(446, 760);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new System.Drawing.Size(172, 20);
             radioButton2.TabIndex = 35;
@@ -2698,7 +2698,7 @@
             // 
             radioButton1.AutoSize = true;
             radioButton1.Checked = true;
-            radioButton1.Location = new System.Drawing.Point(453, 805);
+            radioButton1.Location = new System.Drawing.Point(446, 734);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new System.Drawing.Size(177, 20);
             radioButton1.TabIndex = 34;
@@ -2715,7 +2715,7 @@
             // 
             // labelControl77
             // 
-            labelControl77.Location = new System.Drawing.Point(10, 834);
+            labelControl77.Location = new System.Drawing.Point(3, 763);
             labelControl77.Name = "labelControl77";
             labelControl77.Size = new System.Drawing.Size(143, 16);
             labelControl77.TabIndex = 32;
@@ -2723,7 +2723,7 @@
             // 
             // labelControl76
             // 
-            labelControl76.Location = new System.Drawing.Point(16, 806);
+            labelControl76.Location = new System.Drawing.Point(9, 735);
             labelControl76.Name = "labelControl76";
             labelControl76.Size = new System.Drawing.Size(137, 16);
             labelControl76.TabIndex = 31;
@@ -2731,7 +2731,7 @@
             // 
             // textEdit1
             // 
-            textEdit1.Location = new System.Drawing.Point(158, 803);
+            textEdit1.Location = new System.Drawing.Point(151, 732);
             textEdit1.MenuManager = fluentFormDefaultManager1;
             textEdit1.Name = "textEdit1";
             textEdit1.Size = new System.Drawing.Size(289, 22);
@@ -2792,7 +2792,7 @@
             gridDSLHP.MenuManager = fluentFormDefaultManager1;
             gridDSLHP.Name = "gridDSLHP";
             gridDSLHP.RepositoryItems.AddRange(new DevExpress.XtraEditors.Repository.RepositoryItem[] { repositoryItemCheckEdit1, repositoryItemCheckEdit2 });
-            gridDSLHP.Size = new System.Drawing.Size(1391, 707);
+            gridDSLHP.Size = new System.Drawing.Size(1391, 637);
             gridDSLHP.TabIndex = 23;
             gridDSLHP.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView9 });
             // 
@@ -3018,7 +3018,7 @@
             // simpleButton14
             // 
             simpleButton14.ImageOptions.Image = Properties.Resources.findcustomers_16x16;
-            simpleButton14.Location = new System.Drawing.Point(371, 831);
+            simpleButton14.Location = new System.Drawing.Point(364, 760);
             simpleButton14.Name = "simpleButton14";
             simpleButton14.Size = new System.Drawing.Size(76, 22);
             simpleButton14.TabIndex = 44;
@@ -3026,7 +3026,7 @@
             // 
             // checkedComboBoxEdit2
             // 
-            checkedComboBoxEdit2.Location = new System.Drawing.Point(158, 831);
+            checkedComboBoxEdit2.Location = new System.Drawing.Point(151, 760);
             checkedComboBoxEdit2.MenuManager = fluentFormDefaultManager1;
             checkedComboBoxEdit2.Name = "checkedComboBoxEdit2";
             checkedComboBoxEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
@@ -3036,7 +3036,7 @@
             // radioButton3
             // 
             radioButton3.AutoSize = true;
-            radioButton3.Location = new System.Drawing.Point(453, 831);
+            radioButton3.Location = new System.Drawing.Point(446, 760);
             radioButton3.Name = "radioButton3";
             radioButton3.Size = new System.Drawing.Size(172, 20);
             radioButton3.TabIndex = 42;
@@ -3047,7 +3047,7 @@
             // 
             radioButton4.AutoSize = true;
             radioButton4.Checked = true;
-            radioButton4.Location = new System.Drawing.Point(453, 805);
+            radioButton4.Location = new System.Drawing.Point(446, 734);
             radioButton4.Name = "radioButton4";
             radioButton4.Size = new System.Drawing.Size(177, 20);
             radioButton4.TabIndex = 41;
@@ -3057,7 +3057,7 @@
             // 
             // labelControl79
             // 
-            labelControl79.Location = new System.Drawing.Point(10, 834);
+            labelControl79.Location = new System.Drawing.Point(3, 763);
             labelControl79.Name = "labelControl79";
             labelControl79.Size = new System.Drawing.Size(143, 16);
             labelControl79.TabIndex = 40;
@@ -3065,7 +3065,7 @@
             // 
             // labelControl80
             // 
-            labelControl80.Location = new System.Drawing.Point(16, 806);
+            labelControl80.Location = new System.Drawing.Point(9, 735);
             labelControl80.Name = "labelControl80";
             labelControl80.Size = new System.Drawing.Size(137, 16);
             labelControl80.TabIndex = 39;
@@ -3073,7 +3073,7 @@
             // 
             // textEdit2
             // 
-            textEdit2.Location = new System.Drawing.Point(158, 803);
+            textEdit2.Location = new System.Drawing.Point(151, 732);
             textEdit2.MenuManager = fluentFormDefaultManager1;
             textEdit2.Name = "textEdit2";
             textEdit2.Size = new System.Drawing.Size(289, 22);
@@ -3536,7 +3536,7 @@
             gridDSLCV.MainView = gridView7;
             gridDSLCV.MenuManager = fluentFormDefaultManager1;
             gridDSLCV.Name = "gridDSLCV";
-            gridDSLCV.Size = new System.Drawing.Size(1260, 695);
+            gridDSLCV.Size = new System.Drawing.Size(1260, 626);
             gridDSLCV.TabIndex = 8;
             gridDSLCV.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView7 });
             // 
