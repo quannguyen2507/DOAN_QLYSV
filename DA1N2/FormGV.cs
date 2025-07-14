@@ -1,6 +1,7 @@
 ﻿using DA1N2;
 using DevExpress.CodeParser;
 using DevExpress.DataProcessing.InMemoryDataProcessor;
+using DevExpress.Utils;
 using DevExpress.Xpo.DB.Helpers;
 using DevExpress.XtraBars;
 using DevExpress.XtraBars.Navigation;
@@ -10,6 +11,8 @@ using DevExpress.XtraCharts.Native;
 using DevExpress.XtraEditors;
 using DevExpress.XtraEditors.Repository;
 using DevExpress.XtraGrid.Views.Grid;
+using DevExpress.XtraScheduler;
+using DevExpress.XtraScheduler.Drawing;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -17,6 +20,7 @@ using System.Data;
 using System.Data.SqlClient;
 using System.Drawing;
 using System.Drawing.Drawing2D;
+using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Net.Http;
@@ -27,7 +31,6 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-
 namespace DA1N2
 {
     public partial class FormGV : DevExpress.XtraBars.FluentDesignSystem.FluentDesignForm
@@ -35,6 +38,9 @@ namespace DA1N2
 
         public FormGV()
         {
+            CultureInfo culture = new CultureInfo("vi-VN");
+            Thread.CurrentThread.CurrentCulture = culture;
+            Thread.CurrentThread.CurrentUICulture = culture;
             InitializeComponent();
             accordionControl1.CustomDrawElement += AccordionControl1_CustomDrawElement;
 
@@ -139,9 +145,70 @@ namespace DA1N2
                 barButtonItem2.Caption = "Trạng thái: Mất kết nối";
             }
             showTT();
+
+            schedulerControl1.Start = DateTime.Today;
+            //AddAppointment("Đồ án 1\nLớp: DHTI16A5HN-67514\nTiết: 4-6\nPhòng HA9-308\nGiảng viên: Lê T.K.Oanh", new DateTime(2025, 7, 14, 9, 30, 0), new DateTime(2025, 7, 14, 11, 55, 0), 1);
+            //AddAppointment("Chủ nghĩa xã hội khoa học\nLớp: DHTI16A5HN-4217\nTiết: 7-9\nPhòng HA9-308\nGiảng viên: Trần Thị Hương", new DateTime(2025, 7, 14, 12, 30, 0), new DateTime(2025, 7, 14, 14, 55, 0), 2);
+            //AddAppointment("Học sâu\nLớp: DHTI16A5HN-3271\nTiết: 4-6\nPhòng HA9-308\nGiảng viên: Bùi Văn Tân", new DateTime(2025, 7, 15, 14, 0, 0), new DateTime(2025, 7, 15, 15, 30, 0), 3);
+            //AddAppointment("Chủ nghĩa xã hội khoa học\nLớp: DHTI16A5HN-4217\nTiết: 1-3\nPhòng HA9-308\nGiảng viên: Trần Thị Hương", new DateTime(2025, 7, 16, 7, 0, 0), new DateTime(2025, 7, 16, 9, 25, 0), 3);
+            //AddAppointment("Học sâu\nLớp: DHTI16A5HN-3271\nTiết: 4-6\nPhòng HA9-308\nGiảng viên: Bùi Văn Tân", new DateTime(2025, 7, 16, 9, 30, 0), new DateTime(2025, 7, 16, 11, 55, 0), 3);
+            //AddAppointment("Đồ án 1\nLớp: DHTI16A5HN-67514\nTiết: 1-3\nPhòng HA9-308\nGiảng viên: Lê T.K.Oanh", new DateTime(2025, 7, 17, 7, 0, 0), new DateTime(2025, 7, 17, 9, 25, 0), 3);
+            //AddAppointment("Học sâu\nLớp: DHTI16A5HN-3271\nTiết: 4-6\nPhòng HA9-308\nGiảng viên: Bùi Văn Tân", new DateTime(2025, 7, 17, 9, 30, 0), new DateTime(2025, 7, 17, 11, 55, 0), 3);
+            //AddAppointment("Đồ án 1\nLớp: DHTI16A5HN-67514\nTiết: 4-6\nPhòng HA9-308\nGiảng viên: Lê T.K.Oanh", new DateTime(2025, 7, 18, 9, 30, 0), new DateTime(2025, 7, 18, 11, 55, 0), 3);
+            AddAppointment(
+        "Đồ án 1", "DHTI16A5HN-67514", "4-6", "HA9-308", "Lê T.K.Oanh",
+        new DateTime(2025, 7, 14, 9, 30, 0), new DateTime(2025, 7, 14, 11, 55, 0), 1);
+
+            AddAppointment(
+                "Chủ nghĩa xã hội khoa học", "DHTI16A5HN-4217", "7-9", "HA9-308", "Trần Thị Hương",
+                new DateTime(2025, 7, 14, 12, 30, 0), new DateTime(2025, 7, 14, 14, 55, 0), 2);
+
+            AddAppointment(
+                "Học sâu", "DHTI16A5HN-3271", "4-6", "HA9-308", "Bùi Văn Tân",
+                new DateTime(2025, 7, 15, 14, 0, 0), new DateTime(2025, 7, 15, 15, 30, 0), 3);
+
+            AddAppointment(
+                "Chủ nghĩa xã hội khoa học", "DHTI16A5HN-4217", "1-3", "HA9-308", "Trần Thị Hương",
+                new DateTime(2025, 7, 16, 7, 0, 0), new DateTime(2025, 7, 16, 9, 25, 0), 3);
+
+            AddAppointment(
+                "Học sâu", "DHTI16A5HN-3271", "4-6", "HA9-308", "Bùi Văn Tân",
+                new DateTime(2025, 7, 16, 9, 30, 0), new DateTime(2025, 7, 16, 11, 55, 0), 3);
+
+            AddAppointment(
+                "Đồ án 1", "DHTI16A5HN-67514", "1-3", "HA9-308", "Lê T.K.Oanh",
+                new DateTime(2025, 7, 17, 7, 0, 0), new DateTime(2025, 7, 17, 9, 25, 0), 3);
+
+            AddAppointment(
+                "Học sâu", "DHTI16A5HN-3271", "4-6", "HA9-308", "Bùi Văn Tân",
+                new DateTime(2025, 7, 17, 9, 30, 0), new DateTime(2025, 7, 17, 11, 55, 0), 3);
+
+            AddAppointment(
+                "Đồ án 1", "DHTI16A5HN-67514", "4-6", "HA9-308", "Lê T.K.Oanh",
+                new DateTime(2025, 7, 18, 9, 30, 0), new DateTime(2025, 7, 18, 11, 55, 0), 3);
             timer1.Interval = 3000;
             timer1.Start();
         }
+        private void AddAppointment(string monHoc, string lop, string tiet, string phong, string giangVien,
+                            DateTime start, DateTime end, int labelId)
+        {
+            Appointment apt = schedulerDataStorage1.Appointments.CreateAppointment(AppointmentType.Normal);
+            
+            apt.Description = $"Lớpkkkk: {lop}\nTiết: {tiet}\nPhòng: {phong}\nGiảng viên: {giangVien}";
+            string fullText = $"{monHoc}      \nLớp: {lop}        \nTiết: {tiet}\nPhòng: {phong}\nGiảng viên: {giangVien}";
+
+            apt.Subject = fullText;
+
+
+            apt.Start = start;
+            apt.End = end;
+            apt.LabelKey = labelId;
+
+            schedulerDataStorage1.Appointments.Add(apt);
+        }
+       
+
+
         private bool _isFirstShown = true;
         private void FormGV_Shown(object sender, EventArgs e)
         {
@@ -452,7 +519,7 @@ namespace DA1N2
                                         //avaUser.Image = Image.FromFile("D:\\DCIM\\taiNguyenDoAn1\\LTK_Oanh.png");
                                         //avaInHomme.Image = Image.FromFile("D:\\DCIM\\taiNguyenDoAn1\\LTK_Oanh.png");
                                         //avaHome.Image = Image.FromFile("D:\\DCIM\\taiNguyenDoAn1\\LTK_Oanh.png");
-                                        avaInHomme.Image = img;
+                                        avaInHome.Image = img;
                                         avaHome.Image = img;
                                     }
                                 }
@@ -551,7 +618,7 @@ namespace DA1N2
             {
                 using (var client = new HttpClient())
                 {
-                    client.Timeout = TimeSpan.FromSeconds(5); // tránh chờ quá lâu
+                    client.Timeout = TimeSpan.FromSeconds(5);
                     using (var response = await client.GetAsync("http://www.google.com"))
                     {
                         return response.IsSuccessStatusCode;
@@ -886,5 +953,7 @@ namespace DA1N2
         {
 
         }
+
+        
     }
 }

@@ -86,6 +86,7 @@
             pageSetupDialog1 = new System.Windows.Forms.PageSetupDialog();
             navigationFrame2 = new DevExpress.XtraBars.Navigation.NavigationFrame();
             pageTrangChu = new DevExpress.XtraBars.Navigation.NavigationPage();
+            avaInHome = new CircularPictureBox();
             simpleButton19 = new DevExpress.XtraEditors.SimpleButton();
             simpleButton18 = new DevExpress.XtraEditors.SimpleButton();
             simpleButton17 = new DevExpress.XtraEditors.SimpleButton();
@@ -154,6 +155,7 @@
             lblHomeName = new DevExpress.XtraEditors.LabelControl();
             labelControl31 = new DevExpress.XtraEditors.LabelControl();
             pageThongTin = new DevExpress.XtraBars.Navigation.NavigationPage();
+            avaHome = new CircularPictureBox();
             gridControl6 = new DevExpress.XtraGrid.GridControl();
             gridView6 = new DevExpress.XtraGrid.Views.Grid.GridView();
             gridColumn24 = new DevExpress.XtraGrid.Columns.GridColumn();
@@ -331,6 +333,8 @@
             pageTuongTac = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageTraCuu = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageQLDiem = new DevExpress.XtraBars.Navigation.NavigationPage();
+            simpleButton24 = new DevExpress.XtraEditors.SimpleButton();
+            checkEdit2 = new DevExpress.XtraEditors.CheckEdit();
             simpleButton21 = new DevExpress.XtraEditors.SimpleButton();
             simpleButton20 = new DevExpress.XtraEditors.SimpleButton();
             labelControl85 = new DevExpress.XtraEditors.LabelControl();
@@ -364,22 +368,24 @@
             bandedGridColumn12 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             pageDanhGia = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageLichDay = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageQLDeCuong = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageYCThayDoiLich = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageNCKH = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageCuocThiHD = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageCLB = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageThiDuaKhenThuong = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageDuAnKhac = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageLH = new DevExpress.XtraBars.Navigation.NavigationPage();
-            pageGopY = new DevExpress.XtraBars.Navigation.NavigationPage();
+            simpleButton23 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton22 = new DevExpress.XtraEditors.SimpleButton();
+            schedulerControl1 = new DevExpress.XtraScheduler.SchedulerControl();
+            schedulerDataStorage1 = new DevExpress.XtraScheduler.SchedulerDataStorage(components);
             PageHopThuPhanHoi = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageGopY = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageLH = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageDuAnKhac = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageThiDuaKhenThuong = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageCLB = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageCuocThiHD = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageNCKH = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageYCThayDoiLich = new DevExpress.XtraBars.Navigation.NavigationPage();
+            pageQLDeCuong = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageTrangThaiHoSo = new DevExpress.XtraBars.Navigation.NavigationPage();
             labelControl23 = new DevExpress.XtraEditors.LabelControl();
             behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(components);
             timer1 = new System.Windows.Forms.Timer(components);
-            schedulerControl1 = new DevExpress.XtraScheduler.SchedulerControl();
-            schedulerDataStorage1 = new DevExpress.XtraScheduler.SchedulerDataStorage(components);
             ((System.ComponentModel.ISupportInitialize)accordionControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)fluentDesignFormControl1).BeginInit();
             fluentDesignFormControl1.SuspendLayout();
@@ -390,6 +396,7 @@
             ((System.ComponentModel.ISupportInitialize)navigationFrame2).BeginInit();
             navigationFrame2.SuspendLayout();
             pageTrangChu.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)avaInHome).BeginInit();
             ((System.ComponentModel.ISupportInitialize)groupControl3).BeginInit();
             groupControl3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)calendarControl1.CalendarTimeProperties).BeginInit();
@@ -405,6 +412,7 @@
             ((System.ComponentModel.ISupportInitialize)webView2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureEdit1.Properties).BeginInit();
             pageThongTin.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)avaHome).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView6).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl5).BeginInit();
@@ -440,13 +448,14 @@
             ((System.ComponentModel.ISupportInitialize)cbbSLCV.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)checkQuyenQT.Properties).BeginInit();
             pageQLDiem.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)checkEdit2.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl7).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).BeginInit();
             pageLichDay.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)schedulerControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)schedulerDataStorage1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
             SuspendLayout();
             // 
             // accordionControl1
@@ -868,16 +877,16 @@
             navigationFrame2.Controls.Add(pageQLDiem);
             navigationFrame2.Controls.Add(pageDanhGia);
             navigationFrame2.Controls.Add(pageLichDay);
-            navigationFrame2.Controls.Add(pageQLDeCuong);
-            navigationFrame2.Controls.Add(pageYCThayDoiLich);
-            navigationFrame2.Controls.Add(pageNCKH);
-            navigationFrame2.Controls.Add(pageCuocThiHD);
-            navigationFrame2.Controls.Add(pageCLB);
-            navigationFrame2.Controls.Add(pageThiDuaKhenThuong);
-            navigationFrame2.Controls.Add(pageDuAnKhac);
-            navigationFrame2.Controls.Add(pageLH);
-            navigationFrame2.Controls.Add(pageGopY);
             navigationFrame2.Controls.Add(PageHopThuPhanHoi);
+            navigationFrame2.Controls.Add(pageGopY);
+            navigationFrame2.Controls.Add(pageLH);
+            navigationFrame2.Controls.Add(pageDuAnKhac);
+            navigationFrame2.Controls.Add(pageThiDuaKhenThuong);
+            navigationFrame2.Controls.Add(pageCLB);
+            navigationFrame2.Controls.Add(pageCuocThiHD);
+            navigationFrame2.Controls.Add(pageNCKH);
+            navigationFrame2.Controls.Add(pageYCThayDoiLich);
+            navigationFrame2.Controls.Add(pageQLDeCuong);
             navigationFrame2.Controls.Add(pageTrangThaiHoSo);
             navigationFrame2.Location = new System.Drawing.Point(66, 102);
             navigationFrame2.Name = "navigationFrame2";
@@ -889,7 +898,8 @@
             // 
             // pageTrangChu
             // 
-            pageTrangChu.Caption = "Trang chủ";
+            pageTrangChu.Caption = "pageTrangChu";
+            pageTrangChu.Controls.Add(avaInHome);
             pageTrangChu.Controls.Add(simpleButton19);
             pageTrangChu.Controls.Add(simpleButton18);
             pageTrangChu.Controls.Add(simpleButton17);
@@ -925,6 +935,16 @@
             pageTrangChu.Controls.Add(labelControl31);
             pageTrangChu.Name = "pageTrangChu";
             pageTrangChu.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // avaInHome
+            // 
+            avaInHome.BackColor = System.Drawing.Color.Transparent;
+            avaInHome.Location = new System.Drawing.Point(8, 49);
+            avaInHome.Name = "avaInHome";
+            avaInHome.Size = new System.Drawing.Size(195, 174);
+            avaInHome.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            avaInHome.TabIndex = 59;
+            avaInHome.TabStop = false;
             // 
             // simpleButton19
             // 
@@ -1108,7 +1128,7 @@
             calendarControl1.CalendarView = DevExpress.XtraEditors.Repository.CalendarView.ClassicNew;
             calendarControl1.DateTime = new System.DateTime(2025, 7, 6, 0, 0, 0, 0);
             calendarControl1.EditValue = new System.DateTime(2025, 7, 6, 0, 0, 0, 0);
-            calendarControl1.Location = new System.Drawing.Point(1348, 243);
+            calendarControl1.Location = new System.Drawing.Point(1348, 241);
             calendarControl1.Name = "calendarControl1";
             calendarControl1.ShowFooter = false;
             calendarControl1.ShowHeader = false;
@@ -1190,7 +1210,7 @@
             // 
             chartControl1.Location = new System.Drawing.Point(1348, 32);
             chartControl1.Name = "chartControl1";
-            chartControl1.Size = new System.Drawing.Size(276, 203);
+            chartControl1.Size = new System.Drawing.Size(263, 203);
             chartControl1.TabIndex = 34;
             // 
             // labelControl2
@@ -1683,7 +1703,8 @@
             // 
             // pageThongTin
             // 
-            pageThongTin.Caption = "Trang thông tin";
+            pageThongTin.Caption = "pageThongTin";
+            pageThongTin.Controls.Add(avaHome);
             pageThongTin.Controls.Add(gridControl6);
             pageThongTin.Controls.Add(labelControl13);
             pageThongTin.Controls.Add(labelControl8);
@@ -1716,6 +1737,16 @@
             pageThongTin.Name = "pageThongTin";
             pageThongTin.Size = new System.Drawing.Size(1842, 915);
             // 
+            // avaHome
+            // 
+            avaHome.BackColor = System.Drawing.Color.Transparent;
+            avaHome.Location = new System.Drawing.Point(446, 5);
+            avaHome.Name = "avaHome";
+            avaHome.Size = new System.Drawing.Size(179, 161);
+            avaHome.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            avaHome.TabIndex = 60;
+            avaHome.TabStop = false;
+            // 
             // gridControl6
             // 
             gridControl6.Location = new System.Drawing.Point(1131, 685);
@@ -1736,7 +1767,7 @@
             // 
             // gridColumn24
             // 
-            gridColumn24.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn24.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn24.AppearanceCell.Options.UseFont = true;
             gridColumn24.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn24.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1755,7 +1786,7 @@
             // 
             // gridColumn25
             // 
-            gridColumn25.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn25.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn25.AppearanceCell.Options.UseFont = true;
             gridColumn25.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn25.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1774,7 +1805,7 @@
             // 
             // gridColumn26
             // 
-            gridColumn26.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn26.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn26.AppearanceCell.Options.UseFont = true;
             gridColumn26.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn26.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1793,7 +1824,7 @@
             // 
             // gridColumn27
             // 
-            gridColumn27.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn27.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn27.AppearanceCell.Options.UseFont = true;
             gridColumn27.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn27.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1812,7 +1843,7 @@
             // 
             // gridColumn28
             // 
-            gridColumn28.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn28.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn28.AppearanceCell.Options.UseFont = true;
             gridColumn28.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn28.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1871,7 +1902,7 @@
             // 
             // gridColumn19
             // 
-            gridColumn19.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn19.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn19.AppearanceCell.Options.UseFont = true;
             gridColumn19.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn19.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1890,7 +1921,7 @@
             // 
             // gridColumn20
             // 
-            gridColumn20.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn20.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn20.AppearanceCell.Options.UseFont = true;
             gridColumn20.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn20.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1909,7 +1940,7 @@
             // 
             // gridColumn21
             // 
-            gridColumn21.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn21.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn21.AppearanceCell.Options.UseFont = true;
             gridColumn21.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn21.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1928,7 +1959,7 @@
             // 
             // gridColumn22
             // 
-            gridColumn22.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn22.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn22.AppearanceCell.Options.UseFont = true;
             gridColumn22.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn22.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1947,7 +1978,7 @@
             // 
             // gridColumn23
             // 
-            gridColumn23.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn23.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn23.AppearanceCell.Options.UseFont = true;
             gridColumn23.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn23.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -1995,7 +2026,7 @@
             // 
             // gridColumn14
             // 
-            gridColumn14.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn14.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn14.AppearanceCell.Options.UseFont = true;
             gridColumn14.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn14.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2014,7 +2045,7 @@
             // 
             // gridColumn15
             // 
-            gridColumn15.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn15.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn15.AppearanceCell.Options.UseFont = true;
             gridColumn15.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn15.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2033,7 +2064,7 @@
             // 
             // gridColumn16
             // 
-            gridColumn16.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn16.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn16.AppearanceCell.Options.UseFont = true;
             gridColumn16.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn16.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2052,7 +2083,7 @@
             // 
             // gridColumn17
             // 
-            gridColumn17.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn17.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn17.AppearanceCell.Options.UseFont = true;
             gridColumn17.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn17.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2071,7 +2102,7 @@
             // 
             // gridColumn18
             // 
-            gridColumn18.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn18.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn18.AppearanceCell.Options.UseFont = true;
             gridColumn18.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn18.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2107,7 +2138,7 @@
             // 
             // gridColumn9
             // 
-            gridColumn9.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn9.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn9.AppearanceCell.Options.UseFont = true;
             gridColumn9.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn9.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2126,7 +2157,7 @@
             // 
             // gridColumn10
             // 
-            gridColumn10.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn10.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn10.AppearanceCell.Options.UseFont = true;
             gridColumn10.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn10.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2145,7 +2176,7 @@
             // 
             // gridColumn11
             // 
-            gridColumn11.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn11.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn11.AppearanceCell.Options.UseFont = true;
             gridColumn11.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn11.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2164,7 +2195,7 @@
             // 
             // gridColumn12
             // 
-            gridColumn12.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn12.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn12.AppearanceCell.Options.UseFont = true;
             gridColumn12.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn12.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2183,7 +2214,7 @@
             // 
             // gridColumn13
             // 
-            gridColumn13.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn13.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn13.AppearanceCell.Options.UseFont = true;
             gridColumn13.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn13.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2253,7 +2284,7 @@
             // 
             // gridColumn5
             // 
-            gridColumn5.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn5.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn5.AppearanceCell.Options.UseFont = true;
             gridColumn5.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn5.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2270,7 +2301,7 @@
             // 
             // gridColumn6
             // 
-            gridColumn6.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn6.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn6.AppearanceCell.Options.UseFont = true;
             gridColumn6.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn6.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2287,7 +2318,7 @@
             // 
             // gridColumn7
             // 
-            gridColumn7.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn7.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn7.AppearanceCell.Options.UseFont = true;
             gridColumn7.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn7.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2304,7 +2335,7 @@
             // 
             // gridColumn8
             // 
-            gridColumn8.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F);
+            gridColumn8.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn8.AppearanceCell.Options.UseFont = true;
             gridColumn8.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn8.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2364,7 +2395,7 @@
             // 
             // gridColumn1
             // 
-            gridColumn1.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn1.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn1.AppearanceCell.Options.UseFont = true;
             gridColumn1.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn1.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2381,7 +2412,7 @@
             // 
             // gridColumn2
             // 
-            gridColumn2.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn2.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn2.AppearanceCell.Options.UseFont = true;
             gridColumn2.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn2.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2398,7 +2429,7 @@
             // 
             // gridColumn3
             // 
-            gridColumn3.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn3.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn3.AppearanceCell.Options.UseFont = true;
             gridColumn3.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn3.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2415,7 +2446,7 @@
             // 
             // gridColumn4
             // 
-            gridColumn4.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn4.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
             gridColumn4.AppearanceCell.Options.UseFont = true;
             gridColumn4.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn4.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
@@ -2586,7 +2617,7 @@
             // 
             // pageUpdateThongTin
             // 
-            pageUpdateThongTin.Caption = "Đề xuất cập nhật thông tin";
+            pageUpdateThongTin.Caption = "pageUpdateThongTin";
             pageUpdateThongTin.Controls.Add(labelControl1);
             pageUpdateThongTin.Name = "pageUpdateThongTin";
             pageUpdateThongTin.Size = new System.Drawing.Size(1842, 915);
@@ -2601,13 +2632,13 @@
             // 
             // pageUpdateHoSo
             // 
-            pageUpdateHoSo.Caption = "Trang hồ sơ";
+            pageUpdateHoSo.Caption = "pageUpdateHoSo";
             pageUpdateHoSo.Name = "pageUpdateHoSo";
             pageUpdateHoSo.Size = new System.Drawing.Size(1842, 915);
             // 
             // pageDSLopHP
             // 
-            pageDSLopHP.Caption = "Danh sách lớp học phần";
+            pageDSLopHP.Caption = "pageDSLopHP";
             pageDSLopHP.Controls.Add(simpleButton13);
             pageDSLopHP.Controls.Add(checkedComboBoxEdit1);
             pageDSLopHP.Controls.Add(radioButton2);
@@ -2961,7 +2992,7 @@
             // 
             // pageDSLopCoVan
             // 
-            pageDSLopCoVan.Caption = "Danh sách lớp cố vấn";
+            pageDSLopCoVan.Caption = "pageDSLopCoVan";
             pageDSLopCoVan.Controls.Add(simpleButton14);
             pageDSLopCoVan.Controls.Add(checkedComboBoxEdit2);
             pageDSLopCoVan.Controls.Add(radioButton3);
@@ -3648,19 +3679,21 @@
             // 
             // pageTuongTac
             // 
-            pageTuongTac.Caption = "Trao đổi với lớp, sinh viên";
+            pageTuongTac.Caption = "pageTuongTac";
             pageTuongTac.Name = "pageTuongTac";
             pageTuongTac.Size = new System.Drawing.Size(1842, 915);
             // 
             // pageTraCuu
             // 
-            pageTraCuu.Caption = "Tra cứu sinh viên";
+            pageTraCuu.Caption = "pageTraCuu";
             pageTraCuu.Name = "pageTraCuu";
             pageTraCuu.Size = new System.Drawing.Size(1842, 915);
             // 
             // pageQLDiem
             // 
-            pageQLDiem.Caption = "Trang quản lý điểm";
+            pageQLDiem.Caption = "pageQLDiem";
+            pageQLDiem.Controls.Add(simpleButton24);
+            pageQLDiem.Controls.Add(checkEdit2);
             pageQLDiem.Controls.Add(simpleButton21);
             pageQLDiem.Controls.Add(simpleButton20);
             pageQLDiem.Controls.Add(labelControl85);
@@ -3672,6 +3705,23 @@
             pageQLDiem.Controls.Add(gridControl7);
             pageQLDiem.Name = "pageQLDiem";
             pageQLDiem.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // simpleButton24
+            // 
+            simpleButton24.Location = new System.Drawing.Point(1697, 6);
+            simpleButton24.Name = "simpleButton24";
+            simpleButton24.Size = new System.Drawing.Size(114, 36);
+            simpleButton24.TabIndex = 15;
+            simpleButton24.Text = "Khóa/mở khóa\r\ncột đang chọn";
+            // 
+            // checkEdit2
+            // 
+            checkEdit2.Location = new System.Drawing.Point(1566, 13);
+            checkEdit2.MenuManager = fluentFormDefaultManager1;
+            checkEdit2.Name = "checkEdit2";
+            checkEdit2.Properties.Caption = "Quyền quản trị";
+            checkEdit2.Size = new System.Drawing.Size(118, 24);
+            checkEdit2.TabIndex = 14;
             // 
             // simpleButton21
             // 
@@ -4089,111 +4139,55 @@
             // 
             // pageDanhGia
             // 
-            pageDanhGia.Caption = "Trang đánh giá, nhận xét sinh viên";
+            pageDanhGia.Caption = "pageDanhGia";
             pageDanhGia.Name = "pageDanhGia";
             pageDanhGia.Size = new System.Drawing.Size(1842, 915);
             // 
             // pageLichDay
             // 
-            pageLichDay.Caption = "Lịch dạy học";
+            pageLichDay.Caption = "pageLichDay";
+            pageLichDay.Controls.Add(simpleButton23);
+            pageLichDay.Controls.Add(simpleButton22);
             pageLichDay.Controls.Add(schedulerControl1);
             pageLichDay.Name = "pageLichDay";
             pageLichDay.Size = new System.Drawing.Size(1842, 915);
             // 
-            // pageQLDeCuong
+            // simpleButton23
             // 
-            pageQLDeCuong.Caption = "Quản lý đề cương, tài liệu và bài giảng";
-            pageQLDeCuong.Name = "pageQLDeCuong";
-            pageQLDeCuong.Size = new System.Drawing.Size(1842, 915);
+            simpleButton23.Location = new System.Drawing.Point(1717, 78);
+            simpleButton23.Name = "simpleButton23";
+            simpleButton23.Size = new System.Drawing.Size(118, 36);
+            simpleButton23.TabIndex = 2;
+            simpleButton23.Text = "Thêm vào\r\nLịch của tôi";
             // 
-            // pageYCThayDoiLich
+            // simpleButton22
             // 
-            pageYCThayDoiLich.Caption = "Yêu cầu thay đổi lịch";
-            pageYCThayDoiLich.Name = "pageYCThayDoiLich";
-            pageYCThayDoiLich.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageNCKH
-            // 
-            pageNCKH.Caption = "Các dự án Nghiên cứu khoa học";
-            pageNCKH.Name = "pageNCKH";
-            pageNCKH.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageCuocThiHD
-            // 
-            pageCuocThiHD.Caption = "Các cuộc thi, hoạt động của khoa";
-            pageCuocThiHD.Name = "pageCuocThiHD";
-            pageCuocThiHD.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageCLB
-            // 
-            pageCLB.Caption = "Các hoạt động của CLB";
-            pageCLB.Name = "pageCLB";
-            pageCLB.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageThiDuaKhenThuong
-            // 
-            pageThiDuaKhenThuong.Caption = "Thi đua & khen thưởng";
-            pageThiDuaKhenThuong.Name = "pageThiDuaKhenThuong";
-            pageThiDuaKhenThuong.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageDuAnKhac
-            // 
-            pageDuAnKhac.Caption = "Các dự án khác";
-            pageDuAnKhac.Name = "pageDuAnKhac";
-            pageDuAnKhac.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageLH
-            // 
-            pageLH.Caption = "Thông tin liên hệ các phòng ban";
-            pageLH.Name = "pageLH";
-            pageLH.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageGopY
-            // 
-            pageGopY.Caption = "Góp ý, đánh giá";
-            pageGopY.Name = "pageGopY";
-            pageGopY.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // PageHopThuPhanHoi
-            // 
-            PageHopThuPhanHoi.Caption = "Hộp thư-phản hồi";
-            PageHopThuPhanHoi.Name = "PageHopThuPhanHoi";
-            PageHopThuPhanHoi.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // pageTrangThaiHoSo
-            // 
-            pageTrangThaiHoSo.Caption = "pageTrangThaiHoSo";
-            pageTrangThaiHoSo.Name = "pageTrangThaiHoSo";
-            pageTrangThaiHoSo.Size = new System.Drawing.Size(1842, 915);
-            // 
-            // labelControl23
-            // 
-            labelControl23.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
-            labelControl23.LineLocation = DevExpress.XtraEditors.LineLocation.Bottom;
-            labelControl23.LineVisible = true;
-            labelControl23.Location = new System.Drawing.Point(69, 74);
-            labelControl23.Name = "labelControl23";
-            labelControl23.Size = new System.Drawing.Size(1839, 27);
-            labelControl23.TabIndex = 4;
-            // 
-            // timer1
-            // 
-            timer1.Tick += timer1_Tick;
+            simpleButton22.Location = new System.Drawing.Point(1717, 36);
+            simpleButton22.Name = "simpleButton22";
+            simpleButton22.Size = new System.Drawing.Size(118, 36);
+            simpleButton22.TabIndex = 1;
+            simpleButton22.Text = "In lịch học";
             // 
             // schedulerControl1
             // 
+            schedulerControl1.AccessibleDescription = "";
             schedulerControl1.ActiveViewType = DevExpress.XtraScheduler.SchedulerViewType.FullWeek;
+            schedulerControl1.Appearance.Appointment.Options.UseTextOptions = true;
+            schedulerControl1.Appearance.Appointment.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             schedulerControl1.DataStorage = schedulerDataStorage1;
-            schedulerControl1.Location = new System.Drawing.Point(3, 5);
+            schedulerControl1.Location = new System.Drawing.Point(3, 20);
             schedulerControl1.MenuManager = fluentFormDefaultManager1;
             schedulerControl1.Name = "schedulerControl1";
-            schedulerControl1.Size = new System.Drawing.Size(1595, 907);
+            schedulerControl1.Size = new System.Drawing.Size(1708, 892);
             schedulerControl1.Start = new System.DateTime(2025, 7, 7, 0, 0, 0, 0);
             schedulerControl1.TabIndex = 0;
             schedulerControl1.Text = "schedulerControl1";
             schedulerControl1.Views.DayView.TimeRulers.Add(timeRuler1);
+            schedulerControl1.Views.FullWeekView.AppointmentDisplayOptions.AppointmentAutoHeight = true;
             schedulerControl1.Views.FullWeekView.Enabled = true;
             schedulerControl1.Views.FullWeekView.TimeRulers.Add(timeRuler2);
+            schedulerControl1.Views.FullWeekView.VisibleTime = new DevExpress.XtraScheduler.TimeOfDayInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21.00:00:00"));
+            schedulerControl1.Views.FullWeekView.WorkTime = new DevExpress.XtraScheduler.WorkTimeInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
             schedulerControl1.Views.WorkWeekView.TimeRulers.Add(timeRuler3);
             schedulerControl1.Views.YearView.UseOptimizedScrolling = false;
             // 
@@ -4217,6 +4211,86 @@
             schedulerDataStorage1.Appointments.Labels.CreateNewLabel(8, "Birthday", "&Birthday", System.Drawing.Color.FromArgb(224, 207, 233));
             schedulerDataStorage1.Appointments.Labels.CreateNewLabel(9, "Anniversary", "&Anniversary", System.Drawing.Color.FromArgb(141, 233, 223));
             schedulerDataStorage1.Appointments.Labels.CreateNewLabel(10, "Phone Call", "Phone &Call", System.Drawing.Color.FromArgb(255, 247, 165));
+            // 
+            // PageHopThuPhanHoi
+            // 
+            PageHopThuPhanHoi.Caption = "PageHopThuPhanHoi";
+            PageHopThuPhanHoi.Name = "PageHopThuPhanHoi";
+            PageHopThuPhanHoi.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageGopY
+            // 
+            pageGopY.Caption = "pageGopY";
+            pageGopY.Name = "pageGopY";
+            pageGopY.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageLH
+            // 
+            pageLH.Caption = "pageLH";
+            pageLH.Name = "pageLH";
+            pageLH.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageDuAnKhac
+            // 
+            pageDuAnKhac.Caption = "pageDuAnKhac";
+            pageDuAnKhac.Name = "pageDuAnKhac";
+            pageDuAnKhac.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageThiDuaKhenThuong
+            // 
+            pageThiDuaKhenThuong.Caption = "pageThiDuaKhenThuong";
+            pageThiDuaKhenThuong.Name = "pageThiDuaKhenThuong";
+            pageThiDuaKhenThuong.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageCLB
+            // 
+            pageCLB.Caption = "pageCLB";
+            pageCLB.Name = "pageCLB";
+            pageCLB.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageCuocThiHD
+            // 
+            pageCuocThiHD.Caption = "pageCuocThiHD";
+            pageCuocThiHD.Name = "pageCuocThiHD";
+            pageCuocThiHD.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageNCKH
+            // 
+            pageNCKH.Caption = "pageNCKH";
+            pageNCKH.Name = "pageNCKH";
+            pageNCKH.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageYCThayDoiLich
+            // 
+            pageYCThayDoiLich.Caption = "pageYCThayDoiLich";
+            pageYCThayDoiLich.Name = "pageYCThayDoiLich";
+            pageYCThayDoiLich.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageQLDeCuong
+            // 
+            pageQLDeCuong.Caption = "pageQLDeCuong";
+            pageQLDeCuong.Name = "pageQLDeCuong";
+            pageQLDeCuong.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // pageTrangThaiHoSo
+            // 
+            pageTrangThaiHoSo.Caption = "pageTrangThaiHoSo";
+            pageTrangThaiHoSo.Name = "pageTrangThaiHoSo";
+            pageTrangThaiHoSo.Size = new System.Drawing.Size(1842, 915);
+            // 
+            // labelControl23
+            // 
+            labelControl23.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
+            labelControl23.LineLocation = DevExpress.XtraEditors.LineLocation.Bottom;
+            labelControl23.LineVisible = true;
+            labelControl23.Location = new System.Drawing.Point(69, 74);
+            labelControl23.Name = "labelControl23";
+            labelControl23.Size = new System.Drawing.Size(1839, 27);
+            labelControl23.TabIndex = 4;
+            // 
+            // timer1
+            // 
+            timer1.Tick += timer1_Tick;
             // 
             // FormGV
             // 
@@ -4251,6 +4325,7 @@
             navigationFrame2.ResumeLayout(false);
             pageTrangChu.ResumeLayout(false);
             pageTrangChu.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)avaInHome).EndInit();
             ((System.ComponentModel.ISupportInitialize)groupControl3).EndInit();
             groupControl3.ResumeLayout(false);
             groupControl3.PerformLayout();
@@ -4270,6 +4345,7 @@
             ((System.ComponentModel.ISupportInitialize)pictureEdit1.Properties).EndInit();
             pageThongTin.ResumeLayout(false);
             pageThongTin.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)avaHome).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl6).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridView6).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl5).EndInit();
@@ -4310,13 +4386,14 @@
             ((System.ComponentModel.ISupportInitialize)checkQuyenQT.Properties).EndInit();
             pageQLDiem.ResumeLayout(false);
             pageQLDiem.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)checkEdit2.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl7).EndInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).EndInit();
             pageLichDay.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
             ((System.ComponentModel.ISupportInitialize)schedulerControl1).EndInit();
             ((System.ComponentModel.ISupportInitialize)schedulerDataStorage1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
             ResumeLayout(false);
             PerformLayout();
 
@@ -4391,7 +4468,7 @@
         private DevExpress.XtraBars.Navigation.NavigationPage PageHopThuPhanHoi;
         private DevExpress.XtraBars.Navigation.NavigationPage pageTrangThaiHoSo;
         private DevExpress.XtraEditors.LabelControl labelControl1;
-        private CircularPictureBox avaInHomme;
+        //private CircularPictureBox avaInHomme;
         private DevExpress.XtraEditors.LabelControl labelControl3;
         private DevExpress.XtraEditors.LabelControl lblDetailName;
         private DevExpress.XtraEditors.LabelControl lblDetailHocVi;
@@ -4430,7 +4507,7 @@
         private DevExpress.XtraEditors.LabelControl labelControl29;
         private DevExpress.XtraEditors.LabelControl lblHomeName;
         private DevExpress.XtraEditors.LabelControl labelControl31;
-        private CircularPictureBox avaHome;
+        //private CircularPictureBox avaHome;
         private DevExpress.XtraEditors.LabelControl lblCTEmail;
         private DevExpress.XtraEditors.LabelControl lblHomeBM;
         private DevExpress.XtraEditors.LabelControl labelControl38;
@@ -4669,6 +4746,12 @@
         private DevExpress.XtraEditors.SimpleButton simpleButton20;
         private DevExpress.XtraScheduler.SchedulerControl schedulerControl1;
         private DevExpress.XtraScheduler.SchedulerDataStorage schedulerDataStorage1;
+        private CircularPictureBox avaInHome;
+        private CircularPictureBox avaHome;
+        private DevExpress.XtraEditors.SimpleButton simpleButton23;
+        private DevExpress.XtraEditors.SimpleButton simpleButton22;
+        private DevExpress.XtraEditors.SimpleButton simpleButton24;
+        private DevExpress.XtraEditors.CheckEdit checkEdit2;
     }
 }
 
