@@ -34,18 +34,18 @@
             gridColumn2 = new DevExpress.XtraGrid.Columns.GridColumn();
             gridColumn3 = new DevExpress.XtraGrid.Columns.GridColumn();
             gridColumn4 = new DevExpress.XtraGrid.Columns.GridColumn();
-            gridColumn5 = new DevExpress.XtraGrid.Columns.GridColumn();
             gridColumn6 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn5 = new DevExpress.XtraGrid.Columns.GridColumn();
             ((System.ComponentModel.ISupportInitialize)gridControl1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             SuspendLayout();
             // 
             // gridControl1
             // 
-            gridControl1.Location = new System.Drawing.Point(166, 106);
+            gridControl1.Location = new System.Drawing.Point(85, 54);
             gridControl1.MainView = gridView1;
             gridControl1.Name = "gridControl1";
-            gridControl1.Size = new System.Drawing.Size(510, 250);
+            gridControl1.Size = new System.Drawing.Size(829, 302);
             gridControl1.TabIndex = 0;
             gridControl1.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView1 });
             // 
@@ -91,15 +91,6 @@
             gridColumn4.VisibleIndex = 3;
             gridColumn4.Width = 78;
             // 
-            // gridColumn5
-            // 
-            gridColumn5.Caption = "Trạng thái";
-            gridColumn5.MinWidth = 25;
-            gridColumn5.Name = "gridColumn5";
-            gridColumn5.Visible = true;
-            gridColumn5.VisibleIndex = 4;
-            gridColumn5.Width = 84;
-            // 
             // gridColumn6
             // 
             gridColumn6.Caption = "Chi tiết";
@@ -108,6 +99,15 @@
             gridColumn6.Visible = true;
             gridColumn6.VisibleIndex = 5;
             gridColumn6.Width = 74;
+            // 
+            // gridColumn5
+            // 
+            gridColumn5.Caption = "Trạng thái";
+            gridColumn5.MinWidth = 25;
+            gridColumn5.Name = "gridColumn5";
+            gridColumn5.Visible = true;
+            gridColumn5.VisibleIndex = 4;
+            gridColumn5.Width = 84;
             // 
             // pheDuyetCuaBro
             // 

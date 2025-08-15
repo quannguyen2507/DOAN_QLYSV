@@ -34,6 +34,28 @@
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.Series series2 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.LineSeriesView lineSeriesView1 = new DevExpress.XtraCharts.LineSeriesView();
+            DevExpress.XtraCharts.XYDiagram xyDiagram2 = new DevExpress.XtraCharts.XYDiagram();
+            DevExpress.XtraCharts.Series series3 = new DevExpress.XtraCharts.Series();
+            DevExpress.XtraCharts.Series series4 = new DevExpress.XtraCharts.Series();
+            DevExpress.XtraCharts.LineSeriesView lineSeriesView2 = new DevExpress.XtraCharts.LineSeriesView();
+            DevExpress.XtraScheduler.TimeRuler timeRuler1 = new DevExpress.XtraScheduler.TimeRuler();
+            DevExpress.XtraScheduler.TimeRuler timeRuler2 = new DevExpress.XtraScheduler.TimeRuler();
+            DevExpress.XtraScheduler.TimeRuler timeRuler3 = new DevExpress.XtraScheduler.TimeRuler();
+            DevExpress.XtraEditors.Controls.EditorButtonImageOptions editorButtonImageOptions1 = new DevExpress.XtraEditors.Controls.EditorButtonImageOptions();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject1 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject2 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject3 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject4 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.XtraEditors.Controls.EditorButtonImageOptions editorButtonImageOptions2 = new DevExpress.XtraEditors.Controls.EditorButtonImageOptions();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject5 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject6 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject7 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject8 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.XtraEditors.Controls.EditorButtonImageOptions editorButtonImageOptions3 = new DevExpress.XtraEditors.Controls.EditorButtonImageOptions();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject9 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject10 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject11 = new DevExpress.Utils.SerializableAppearanceObject();
+            DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject12 = new DevExpress.Utils.SerializableAppearanceObject();
             navigationFram2 = new DevExpress.XtraBars.Navigation.NavigationFrame();
             pageTrangChu = new DevExpress.XtraBars.Navigation.NavigationPage();
             gridControl3 = new DevExpress.XtraGrid.GridControl();
@@ -48,7 +70,7 @@
             pictureEdit1 = new DevExpress.XtraEditors.PictureEdit();
             labelControl30 = new DevExpress.XtraEditors.LabelControl();
             labelControl19 = new DevExpress.XtraEditors.LabelControl();
-            labelControl18 = new DevExpress.XtraEditors.LabelControl();
+            LABk = new DevExpress.XtraEditors.LabelControl();
             labelControl10 = new DevExpress.XtraEditors.LabelControl();
             labLOP = new DevExpress.XtraEditors.LabelControl();
             labQQ = new DevExpress.XtraEditors.LabelControl();
@@ -105,8 +127,8 @@
             labelControl46 = new DevExpress.XtraEditors.LabelControl();
             labelControl45 = new DevExpress.XtraEditors.LabelControl();
             labelControl44 = new DevExpress.XtraEditors.LabelControl();
-            labelControl37 = new DevExpress.XtraEditors.LabelControl();
-            labelControl38 = new DevExpress.XtraEditors.LabelControl();
+            lbqq = new DevExpress.XtraEditors.LabelControl();
+            lbns = new DevExpress.XtraEditors.LabelControl();
             labelControl29 = new DevExpress.XtraEditors.LabelControl();
             labelControl28 = new DevExpress.XtraEditors.LabelControl();
             labelControl27 = new DevExpress.XtraEditors.LabelControl();
@@ -120,21 +142,32 @@
             labelControl24 = new DevExpress.XtraEditors.LabelControl();
             groupControl7 = new DevExpress.XtraEditors.GroupControl();
             labelControl43 = new DevExpress.XtraEditors.LabelControl();
-            labelControl34 = new DevExpress.XtraEditors.LabelControl();
+            lbk = new DevExpress.XtraEditors.LabelControl();
             labelControl33 = new DevExpress.XtraEditors.LabelControl();
-            labelControl42 = new DevExpress.XtraEditors.LabelControl();
+            lbtt = new DevExpress.XtraEditors.LabelControl();
             labelControl32 = new DevExpress.XtraEditors.LabelControl();
-            labelControl36 = new DevExpress.XtraEditors.LabelControl();
-            labelControl35 = new DevExpress.XtraEditors.LabelControl();
-            labelControl20 = new DevExpress.XtraEditors.LabelControl();
+            lblop = new DevExpress.XtraEditors.LabelControl();
+            lbkhoa = new DevExpress.XtraEditors.LabelControl();
+            lbnk = new DevExpress.XtraEditors.LabelControl();
             labMN = new DevExpress.XtraEditors.LabelControl();
-            labelControl8 = new DevExpress.XtraEditors.LabelControl();
-            labelControl39 = new DevExpress.XtraEditors.LabelControl();
-            labelControl40 = new DevExpress.XtraEditors.LabelControl();
-            labelControl41 = new DevExpress.XtraEditors.LabelControl();
+            lbnganh = new DevExpress.XtraEditors.LabelControl();
+            lbgt = new DevExpress.XtraEditors.LabelControl();
+            lbht = new DevExpress.XtraEditors.LabelControl();
+            lbmsv = new DevExpress.XtraEditors.LabelControl();
             label1 = new System.Windows.Forms.Label();
             pictureEdit2 = new DevExpress.XtraEditors.PictureEdit();
             pageKQHT = new DevExpress.XtraBars.Navigation.NavigationPage();
+            labelControl5 = new DevExpress.XtraEditors.LabelControl();
+            chartControl3 = new DevExpress.XtraCharts.ChartControl();
+            simpleButton8 = new DevExpress.XtraEditors.SimpleButton();
+            simpleButton7 = new DevExpress.XtraEditors.SimpleButton();
+            labelControl4 = new DevExpress.XtraEditors.LabelControl();
+            gridControl4 = new DevExpress.XtraGrid.GridControl();
+            gridView3 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            gridColumn6 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn7 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn8 = new DevExpress.XtraGrid.Columns.GridColumn();
+            simpleButton4 = new DevExpress.XtraEditors.SimpleButton();
             gridControl2 = new DevExpress.XtraGrid.GridControl();
             bandedGridView2 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridView();
             gridBand3 = new DevExpress.XtraGrid.Views.BandedGrid.GridBand();
@@ -157,22 +190,79 @@
             bandedGridColumn12 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             bandedGridColumn13 = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             groupControl5 = new DevExpress.XtraEditors.GroupControl();
-            simpleButton4 = new DevExpress.XtraEditors.SimpleButton();
-            labelControl7 = new DevExpress.XtraEditors.LabelControl();
+            cboHocKy = new System.Windows.Forms.ComboBox();
+            lbXepLoaiTL = new DevExpress.XtraEditors.LabelControl();
             labelControl2 = new DevExpress.XtraEditors.LabelControl();
-            comboBoxEdit1 = new DevExpress.XtraEditors.ComboBoxEdit();
-            labelControl3 = new DevExpress.XtraEditors.LabelControl();
-            labelControl5 = new DevExpress.XtraEditors.LabelControl();
-            labelControl4 = new DevExpress.XtraEditors.LabelControl();
-            labelControl9 = new DevExpress.XtraEditors.LabelControl();
-            labelControl31 = new DevExpress.XtraEditors.LabelControl();
+            lbXepLoaiHK = new DevExpress.XtraEditors.LabelControl();
+            lbDiemTBTL4 = new DevExpress.XtraEditors.LabelControl();
+            lbDiemTBTL = new DevExpress.XtraEditors.LabelControl();
+            lbDiemTBHK4 = new DevExpress.XtraEditors.LabelControl();
+            lbDiemTBHK = new DevExpress.XtraEditors.LabelControl();
             pageTTDiemDanh = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageLichHoc = new DevExpress.XtraBars.Navigation.NavigationPage();
+            schedulerControl1 = new DevExpress.XtraScheduler.SchedulerControl();
+            schedulerDataStorage1 = new DevExpress.XtraScheduler.SchedulerDataStorage(components);
             pageThongBao = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageMinhChungDRL = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageOnTapDanhGia = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageChuongTrinhKhung = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageDangKyHocPhan = new DevExpress.XtraBars.Navigation.NavigationPage();
+            labelControl86 = new DevExpress.XtraEditors.LabelControl();
+            gridControl9 = new DevExpress.XtraGrid.GridControl();
+            gridView8 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            gridColumn36 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn37 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn38 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn39 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn40 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn41 = new DevExpress.XtraGrid.Columns.GridColumn();
+            repositoryItemButtonEdit1 = new DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit();
+            repositoryItemButtonEdit3 = new DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit();
+            labelControl85 = new DevExpress.XtraEditors.LabelControl();
+            gridControl8 = new DevExpress.XtraGrid.GridControl();
+            gridView7 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            gridColumn30 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn31 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn32 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn33 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn34 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn35 = new DevExpress.XtraGrid.Columns.GridColumn();
+            groupControl12 = new DevExpress.XtraEditors.GroupControl();
+            labelControl81 = new DevExpress.XtraEditors.LabelControl();
+            labelControl82 = new DevExpress.XtraEditors.LabelControl();
+            labelControl83 = new DevExpress.XtraEditors.LabelControl();
+            checkEdit7 = new DevExpress.XtraEditors.CheckEdit();
+            checkEdit8 = new DevExpress.XtraEditors.CheckEdit();
+            checkEdit9 = new DevExpress.XtraEditors.CheckEdit();
+            labelControl84 = new DevExpress.XtraEditors.LabelControl();
+            navigationPage3 = new DevExpress.XtraBars.Navigation.NavigationPage();
+            labelControl75 = new DevExpress.XtraEditors.LabelControl();
+            gridControl6 = new DevExpress.XtraGrid.GridControl();
+            gridView5 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            gridColumn18 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn19 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn20 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn21 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn22 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn23 = new DevExpress.XtraGrid.Columns.GridColumn();
+            labelControl76 = new DevExpress.XtraEditors.LabelControl();
+            gridControl7 = new DevExpress.XtraGrid.GridControl();
+            gridView6 = new DevExpress.XtraGrid.Views.Grid.GridView();
+            gridColumn24 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn25 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn26 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn27 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn28 = new DevExpress.XtraGrid.Columns.GridColumn();
+            gridColumn29 = new DevExpress.XtraGrid.Columns.GridColumn();
+            repositoryItemButtonEdit2 = new DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit();
+            groupControl11 = new DevExpress.XtraEditors.GroupControl();
+            labelControl77 = new DevExpress.XtraEditors.LabelControl();
+            labelControl78 = new DevExpress.XtraEditors.LabelControl();
+            labelControl79 = new DevExpress.XtraEditors.LabelControl();
+            checkEdit4 = new DevExpress.XtraEditors.CheckEdit();
+            checkEdit5 = new DevExpress.XtraEditors.CheckEdit();
+            checkEdit6 = new DevExpress.XtraEditors.CheckEdit();
+            labelControl80 = new DevExpress.XtraEditors.LabelControl();
             pageDangKyThiLai = new DevExpress.XtraBars.Navigation.NavigationPage();
             pageTraCuuHocPhi = new DevExpress.XtraBars.Navigation.NavigationPage();
             pagePhieuThuTongHop = new DevExpress.XtraBars.Navigation.NavigationPage();
@@ -224,6 +314,7 @@
             accordionControlSeparator1 = new DevExpress.XtraBars.Navigation.AccordionControlSeparator();
             accordionControlElement9 = new DevExpress.XtraBars.Navigation.AccordionControlElement();
             navigationPage2 = new DevExpress.XtraBars.Navigation.NavigationPage();
+            behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(components);
             ((System.ComponentModel.ISupportInitialize)navigationFram2).BeginInit();
             navigationFram2.SuspendLayout();
             pageTrangChu.SuspendLayout();
@@ -258,13 +349,46 @@
             groupControl7.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureEdit2.Properties).BeginInit();
             pageKQHT.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)chartControl3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)xyDiagram2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)series3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)series4).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)lineSeriesView2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridControl4).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridView3).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridControl2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)groupControl5).BeginInit();
             groupControl5.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).BeginInit();
+            pageLichHoc.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)schedulerControl1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)schedulerDataStorage1).BeginInit();
+            pageDangKyHocPhan.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)gridControl9).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridView8).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)repositoryItemButtonEdit1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)repositoryItemButtonEdit3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridControl8).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridView7).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)groupControl12).BeginInit();
+            groupControl12.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)checkEdit7.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit8.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit9.Properties).BeginInit();
+            navigationPage3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)gridControl6).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridView5).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridControl7).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)gridView6).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)repositoryItemButtonEdit2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)groupControl11).BeginInit();
+            groupControl11.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)checkEdit4.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit5.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit6.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)explicitUnitOfWork1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)accordionControl1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)behaviorManager1).BeginInit();
             SuspendLayout();
             // 
             // navigationFram2
@@ -323,6 +447,7 @@
             gridControl3.Size = new System.Drawing.Size(580, 417);
             gridControl3.TabIndex = 18;
             gridControl3.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView2 });
+            gridControl3.Click += gridControl3_Click;
             // 
             // gridView2
             // 
@@ -333,6 +458,10 @@
             // 
             // gridColumn3
             // 
+            gridColumn3.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn3.AppearanceCell.Options.UseFont = true;
+            gridColumn3.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn3.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             gridColumn3.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn3.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn3.AppearanceHeader.Options.UseBackColor = true;
@@ -341,6 +470,7 @@
             gridColumn3.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             gridColumn3.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             gridColumn3.Caption = "Mã HS";
+            gridColumn3.FieldName = "mhs";
             gridColumn3.MinWidth = 25;
             gridColumn3.Name = "gridColumn3";
             gridColumn3.Visible = true;
@@ -349,6 +479,8 @@
             // 
             // gridColumn4
             // 
+            gridColumn4.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            gridColumn4.AppearanceCell.Options.UseFont = true;
             gridColumn4.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn4.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn4.AppearanceHeader.Options.UseBackColor = true;
@@ -357,6 +489,7 @@
             gridColumn4.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             gridColumn4.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             gridColumn4.Caption = "Tên hồ sơ";
+            gridColumn4.FieldName = "ths";
             gridColumn4.MinWidth = 25;
             gridColumn4.Name = "gridColumn4";
             gridColumn4.Visible = true;
@@ -365,6 +498,10 @@
             // 
             // gridColumn5
             // 
+            gridColumn5.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn5.AppearanceCell.Options.UseFont = true;
+            gridColumn5.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn5.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             gridColumn5.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             gridColumn5.AppearanceHeader.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             gridColumn5.AppearanceHeader.Options.UseBackColor = true;
@@ -372,7 +509,8 @@
             gridColumn5.AppearanceHeader.Options.UseTextOptions = true;
             gridColumn5.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             gridColumn5.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
-            gridColumn5.Caption = "Bắt buộc và Đã nộp";
+            gridColumn5.Caption = "Bắt buộc";
+            gridColumn5.FieldName = "batbuoc";
             gridColumn5.MinWidth = 25;
             gridColumn5.Name = "gridColumn5";
             gridColumn5.Visible = true;
@@ -384,22 +522,24 @@
             simpleButton6.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             simpleButton6.Appearance.Options.UseFont = true;
             simpleButton6.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton6.ImageOptions.Image");
-            simpleButton6.Location = new System.Drawing.Point(990, 423);
+            simpleButton6.Location = new System.Drawing.Point(75, 423);
             simpleButton6.Name = "simpleButton6";
             simpleButton6.Size = new System.Drawing.Size(175, 61);
             simpleButton6.TabIndex = 17;
-            simpleButton6.Text = "Thông tin điểm danh";
+            simpleButton6.Text = "Thông tin chi tiết";
+            simpleButton6.Click += simpleButton6_Click;
             // 
             // simpleButton5
             // 
             simpleButton5.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             simpleButton5.Appearance.Options.UseFont = true;
             simpleButton5.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton5.ImageOptions.Image");
-            simpleButton5.Location = new System.Drawing.Point(710, 423);
+            simpleButton5.Location = new System.Drawing.Point(1055, 423);
             simpleButton5.Name = "simpleButton5";
             simpleButton5.Size = new System.Drawing.Size(158, 61);
             simpleButton5.TabIndex = 16;
             simpleButton5.Text = "Khen thưởng";
+            simpleButton5.Click += simpleButton5_Click;
             // 
             // simpleButton3
             // 
@@ -413,6 +553,7 @@
             simpleButton3.Size = new System.Drawing.Size(90, 53);
             simpleButton3.TabIndex = 14;
             simpleButton3.Text = "Refesh";
+            simpleButton3.Click += simpleButton3_Click;
             // 
             // groupControl1
             // 
@@ -421,7 +562,7 @@
             groupControl1.Controls.Add(pictureEdit1);
             groupControl1.Controls.Add(labelControl30);
             groupControl1.Controls.Add(labelControl19);
-            groupControl1.Controls.Add(labelControl18);
+            groupControl1.Controls.Add(LABk);
             groupControl1.Controls.Add(labelControl10);
             groupControl1.Controls.Add(labLOP);
             groupControl1.Controls.Add(labQQ);
@@ -434,6 +575,7 @@
             groupControl1.Name = "groupControl1";
             groupControl1.Size = new System.Drawing.Size(1268, 380);
             groupControl1.TabIndex = 8;
+            groupControl1.Paint += groupControl1_Paint;
             // 
             // pictureEdit1
             // 
@@ -469,17 +611,17 @@
             labelControl19.TabIndex = 26;
             labelControl19.Text = "Hệ đào tạo: Lậu";
             // 
-            // labelControl18
+            // LABk
             // 
-            labelControl18.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl18.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl18.Appearance.Options.UseFont = true;
-            labelControl18.Appearance.Options.UseForeColor = true;
-            labelControl18.Location = new System.Drawing.Point(850, 130);
-            labelControl18.Name = "labelControl18";
-            labelControl18.Size = new System.Drawing.Size(67, 17);
-            labelControl18.TabIndex = 25;
-            labelControl18.Text = "Khóa học:";
+            LABk.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            LABk.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            LABk.Appearance.Options.UseFont = true;
+            LABk.Appearance.Options.UseForeColor = true;
+            LABk.Location = new System.Drawing.Point(850, 130);
+            LABk.Name = "LABk";
+            LABk.Size = new System.Drawing.Size(44, 17);
+            LABk.TabIndex = 25;
+            LABk.Text = "Khóa :";
             // 
             // labelControl10
             // 
@@ -602,7 +744,7 @@
             calendarControl1.Name = "calendarControl1";
             calendarControl1.ShowFooter = false;
             calendarControl1.ShowTodayButton = false;
-            calendarControl1.Size = new System.Drawing.Size(285, 246);
+            calendarControl1.Size = new System.Drawing.Size(271, 246);
             calendarControl1.TabIndex = 10;
             // 
             // groupControl4
@@ -610,7 +752,7 @@
             groupControl4.Controls.Add(gridControl1);
             groupControl4.Location = new System.Drawing.Point(1284, 549);
             groupControl4.Name = "groupControl4";
-            groupControl4.Size = new System.Drawing.Size(538, 374);
+            groupControl4.Size = new System.Drawing.Size(538, 413);
             groupControl4.TabIndex = 15;
             groupControl4.Text = "Lớp học phần";
             // 
@@ -619,7 +761,7 @@
             gridControl1.Location = new System.Drawing.Point(5, 31);
             gridControl1.MainView = gridView1;
             gridControl1.Name = "gridControl1";
-            gridControl1.Size = new System.Drawing.Size(528, 372);
+            gridControl1.Size = new System.Drawing.Size(528, 355);
             gridControl1.TabIndex = 0;
             gridControl1.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView1 });
             // 
@@ -679,11 +821,12 @@
             simpleButton1.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             simpleButton1.Appearance.Options.UseFont = true;
             simpleButton1.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton1.ImageOptions.Image");
-            simpleButton1.Location = new System.Drawing.Point(108, 423);
+            simpleButton1.Location = new System.Drawing.Point(410, 423);
             simpleButton1.Name = "simpleButton1";
             simpleButton1.Size = new System.Drawing.Size(169, 61);
             simpleButton1.TabIndex = 11;
-            simpleButton1.Text = "Kết quả rèn luyện";
+            simpleButton1.Text = "Kết quả học tập";
+            simpleButton1.Click += simpleButton1_Click;
             // 
             // groupControl3
             // 
@@ -732,12 +875,13 @@
             // 
             simpleButton2.Appearance.Font = new System.Drawing.Font("Tahoma", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             simpleButton2.Appearance.Options.UseFont = true;
-            simpleButton2.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton2.ImageOptions.Image");
-            simpleButton2.Location = new System.Drawing.Point(427, 423);
+            simpleButton2.ImageOptions.Image = Properties.Resources.switchtimescalesto_32x321;
+            simpleButton2.Location = new System.Drawing.Point(739, 423);
             simpleButton2.Name = "simpleButton2";
             simpleButton2.Size = new System.Drawing.Size(156, 61);
             simpleButton2.TabIndex = 12;
-            simpleButton2.Text = "Kết quả học tập";
+            simpleButton2.Text = "Lịch học";
+            simpleButton2.Click += simpleButton2_Click;
             // 
             // chartControl1
             // 
@@ -810,9 +954,9 @@
             groupControl6.Controls.Add(groupControl9);
             groupControl6.Controls.Add(groupControl8);
             groupControl6.Controls.Add(groupControl7);
-            groupControl6.Controls.Add(labelControl39);
-            groupControl6.Controls.Add(labelControl40);
-            groupControl6.Controls.Add(labelControl41);
+            groupControl6.Controls.Add(lbgt);
+            groupControl6.Controls.Add(lbht);
+            groupControl6.Controls.Add(lbmsv);
             groupControl6.Controls.Add(label1);
             groupControl6.Controls.Add(pictureEdit2);
             groupControl6.Location = new System.Drawing.Point(3, 3);
@@ -855,9 +999,9 @@
             labelControl64.Appearance.Options.UseFont = true;
             labelControl64.Location = new System.Drawing.Point(641, 342);
             labelControl64.Name = "labelControl64";
-            labelControl64.Size = new System.Drawing.Size(62, 17);
+            labelControl64.Size = new System.Drawing.Size(110, 17);
             labelControl64.TabIndex = 22;
-            labelControl64.Text = "Tôn giáo:";
+            labelControl64.Text = "Tôn giáo: Không";
             // 
             // labelControl65
             // 
@@ -865,9 +1009,9 @@
             labelControl65.Appearance.Options.UseFont = true;
             labelControl65.Location = new System.Drawing.Point(641, 290);
             labelControl65.Name = "labelControl65";
-            labelControl65.Size = new System.Drawing.Size(89, 17);
+            labelControl65.Size = new System.Drawing.Size(173, 17);
             labelControl65.TabIndex = 21;
-            labelControl65.Text = "Số điện thoại:";
+            labelControl65.Text = "Số điện thoại: 0345678647";
             // 
             // labelControl66
             // 
@@ -875,9 +1019,9 @@
             labelControl66.Appearance.Options.UseFont = true;
             labelControl66.Location = new System.Drawing.Point(413, 393);
             labelControl66.Name = "labelControl66";
-            labelControl66.Size = new System.Drawing.Size(88, 17);
+            labelControl66.Size = new System.Drawing.Size(167, 17);
             labelControl66.TabIndex = 20;
-            labelControl66.Text = "Nghề nghiệp:";
+            labelControl66.Text = "Nghề nghiệp: Kinh doanh";
             // 
             // labelControl67
             // 
@@ -885,9 +1029,9 @@
             labelControl67.Appearance.Options.UseFont = true;
             labelControl67.Location = new System.Drawing.Point(413, 342);
             labelControl67.Name = "labelControl67";
-            labelControl67.Size = new System.Drawing.Size(55, 17);
+            labelControl67.Size = new System.Drawing.Size(85, 17);
             labelControl67.TabIndex = 19;
-            labelControl67.Text = "Dân tộc:";
+            labelControl67.Text = "Dân tộc: Ede";
             // 
             // labelControl68
             // 
@@ -895,9 +1039,9 @@
             labelControl68.Appearance.Options.UseFont = true;
             labelControl68.Location = new System.Drawing.Point(413, 290);
             labelControl68.Name = "labelControl68";
-            labelControl68.Size = new System.Drawing.Size(66, 17);
+            labelControl68.Size = new System.Drawing.Size(102, 17);
             labelControl68.TabIndex = 18;
-            labelControl68.Text = "Năm sinh:";
+            labelControl68.Text = "Năm sinh: 1955\r\n";
             // 
             // labelControl55
             // 
@@ -905,9 +1049,9 @@
             labelControl55.Appearance.Options.UseFont = true;
             labelControl55.Location = new System.Drawing.Point(44, 488);
             labelControl55.Name = "labelControl55";
-            labelControl55.Size = new System.Drawing.Size(102, 17);
+            labelControl55.Size = new System.Drawing.Size(343, 17);
             labelControl55.TabIndex = 17;
-            labelControl55.Text = "Chỗ ở hiện nay:";
+            labelControl55.Text = "Chỗ ở hiện nay: Bình Giang , Cẩm Giàng , Hải Phòng";
             // 
             // labelControl56
             // 
@@ -915,9 +1059,9 @@
             labelControl56.Appearance.Options.UseFont = true;
             labelControl56.Location = new System.Drawing.Point(44, 441);
             labelControl56.Name = "labelControl56";
-            labelControl56.Size = new System.Drawing.Size(61, 17);
+            labelControl56.Size = new System.Drawing.Size(65, 17);
             labelControl56.TabIndex = 16;
-            labelControl56.Text = "Hộ khẩu:";
+            labelControl56.Text = "Hộ khẩu: ";
             // 
             // labelControl57
             // 
@@ -925,9 +1069,9 @@
             labelControl57.Appearance.Options.UseFont = true;
             labelControl57.Location = new System.Drawing.Point(44, 391);
             labelControl57.Name = "labelControl57";
-            labelControl57.Size = new System.Drawing.Size(117, 17);
+            labelControl57.Size = new System.Drawing.Size(149, 17);
             labelControl57.TabIndex = 15;
-            labelControl57.Text = "Cơ quan công tác:";
+            labelControl57.Text = "Cơ quan công tác: FPT";
             // 
             // labelControl63
             // 
@@ -935,9 +1079,9 @@
             labelControl63.Appearance.Options.UseFont = true;
             labelControl63.Location = new System.Drawing.Point(44, 340);
             labelControl63.Name = "labelControl63";
-            labelControl63.Size = new System.Drawing.Size(68, 17);
+            labelControl63.Size = new System.Drawing.Size(132, 17);
             labelControl63.TabIndex = 14;
-            labelControl63.Text = "Quốc tịch:";
+            labelControl63.Text = "Quốc tịch: Việt Nam";
             // 
             // labelControl62
             // 
@@ -945,9 +1089,9 @@
             labelControl62.Appearance.Options.UseFont = true;
             labelControl62.Location = new System.Drawing.Point(641, 104);
             labelControl62.Name = "labelControl62";
-            labelControl62.Size = new System.Drawing.Size(62, 17);
+            labelControl62.Size = new System.Drawing.Size(110, 17);
             labelControl62.TabIndex = 13;
-            labelControl62.Text = "Tôn giáo:";
+            labelControl62.Text = "Tôn giáo: Không";
             // 
             // labelControl61
             // 
@@ -955,9 +1099,9 @@
             labelControl61.Appearance.Options.UseFont = true;
             labelControl61.Location = new System.Drawing.Point(641, 52);
             labelControl61.Name = "labelControl61";
-            labelControl61.Size = new System.Drawing.Size(89, 17);
+            labelControl61.Size = new System.Drawing.Size(173, 17);
             labelControl61.TabIndex = 12;
-            labelControl61.Text = "Số điện thoại:";
+            labelControl61.Text = "Số điện thoại: 0977654436";
             // 
             // labelControl60
             // 
@@ -965,9 +1109,9 @@
             labelControl60.Appearance.Options.UseFont = true;
             labelControl60.Location = new System.Drawing.Point(413, 155);
             labelControl60.Name = "labelControl60";
-            labelControl60.Size = new System.Drawing.Size(88, 17);
+            labelControl60.Size = new System.Drawing.Size(188, 17);
             labelControl60.TabIndex = 11;
-            labelControl60.Text = "Nghề nghiệp:";
+            labelControl60.Text = "Nghề nghiệp: Thầu xây dựng\r\n";
             // 
             // labelControl59
             // 
@@ -975,9 +1119,9 @@
             labelControl59.Appearance.Options.UseFont = true;
             labelControl59.Location = new System.Drawing.Point(413, 104);
             labelControl59.Name = "labelControl59";
-            labelControl59.Size = new System.Drawing.Size(55, 17);
+            labelControl59.Size = new System.Drawing.Size(94, 17);
             labelControl59.TabIndex = 10;
-            labelControl59.Text = "Dân tộc:";
+            labelControl59.Text = "Dân tộc: Nùng";
             // 
             // labelControl58
             // 
@@ -985,9 +1129,9 @@
             labelControl58.Appearance.Options.UseFont = true;
             labelControl58.Location = new System.Drawing.Point(413, 52);
             labelControl58.Name = "labelControl58";
-            labelControl58.Size = new System.Drawing.Size(66, 17);
+            labelControl58.Size = new System.Drawing.Size(102, 17);
             labelControl58.TabIndex = 9;
-            labelControl58.Text = "Năm sinh:";
+            labelControl58.Text = "Năm sinh: 1950";
             // 
             // labelControl54
             // 
@@ -995,9 +1139,9 @@
             labelControl54.Appearance.Options.UseFont = true;
             labelControl54.Location = new System.Drawing.Point(44, 290);
             labelControl54.Name = "labelControl54";
-            labelControl54.Size = new System.Drawing.Size(88, 20);
+            labelControl54.Size = new System.Drawing.Size(182, 20);
             labelControl54.TabIndex = 5;
-            labelControl54.Text = "Họ tên Mẹ:";
+            labelControl54.Text = "Họ tên Mẹ: Vàng Thị B\r\n";
             // 
             // labelControl53
             // 
@@ -1005,9 +1149,9 @@
             labelControl53.Appearance.Options.UseFont = true;
             labelControl53.Location = new System.Drawing.Point(44, 252);
             labelControl53.Name = "labelControl53";
-            labelControl53.Size = new System.Drawing.Size(102, 17);
+            labelControl53.Size = new System.Drawing.Size(343, 17);
             labelControl53.TabIndex = 4;
-            labelControl53.Text = "Chỗ ở hiện nay:";
+            labelControl53.Text = "Chỗ ở hiện nay: Bình Giang , Cẩm Giàng , Hải Phòng";
             // 
             // labelControl52
             // 
@@ -1025,9 +1169,9 @@
             labelControl51.Appearance.Options.UseFont = true;
             labelControl51.Location = new System.Drawing.Point(44, 155);
             labelControl51.Name = "labelControl51";
-            labelControl51.Size = new System.Drawing.Size(117, 17);
+            labelControl51.Size = new System.Drawing.Size(183, 17);
             labelControl51.TabIndex = 2;
-            labelControl51.Text = "Cơ quan công tác:";
+            labelControl51.Text = "Cơ quan công tác: Cienco04";
             // 
             // labelControl50
             // 
@@ -1035,9 +1179,9 @@
             labelControl50.Appearance.Options.UseFont = true;
             labelControl50.Location = new System.Drawing.Point(44, 104);
             labelControl50.Name = "labelControl50";
-            labelControl50.Size = new System.Drawing.Size(68, 17);
+            labelControl50.Size = new System.Drawing.Size(132, 17);
             labelControl50.TabIndex = 1;
-            labelControl50.Text = "Quốc tịch:";
+            labelControl50.Text = "Quốc tịch: Việt Nam";
             // 
             // labelControl49
             // 
@@ -1045,9 +1189,9 @@
             labelControl49.Appearance.Options.UseFont = true;
             labelControl49.Location = new System.Drawing.Point(44, 52);
             labelControl49.Name = "labelControl49";
-            labelControl49.Size = new System.Drawing.Size(100, 20);
+            labelControl49.Size = new System.Drawing.Size(174, 20);
             labelControl49.TabIndex = 0;
-            labelControl49.Text = "Họ tên Cha :";
+            labelControl49.Text = "Họ tên Cha : Vi Van A";
             // 
             // groupControl8
             // 
@@ -1056,8 +1200,8 @@
             groupControl8.Controls.Add(labelControl46);
             groupControl8.Controls.Add(labelControl45);
             groupControl8.Controls.Add(labelControl44);
-            groupControl8.Controls.Add(labelControl37);
-            groupControl8.Controls.Add(labelControl38);
+            groupControl8.Controls.Add(lbqq);
+            groupControl8.Controls.Add(lbns);
             groupControl8.Controls.Add(labelControl29);
             groupControl8.Controls.Add(labelControl28);
             groupControl8.Controls.Add(labelControl27);
@@ -1095,9 +1239,9 @@
             labelControl47.Appearance.Options.UseForeColor = true;
             labelControl47.Location = new System.Drawing.Point(30, 472);
             labelControl47.Name = "labelControl47";
-            labelControl47.Size = new System.Drawing.Size(126, 17);
+            labelControl47.Size = new System.Drawing.Size(186, 17);
             labelControl47.TabIndex = 68;
-            labelControl47.Text = "Tên chủ tài khoản :";
+            labelControl47.Text = "Tên chủ tài khoản : Tân 1 cú\r\n";
             // 
             // labelControl46
             // 
@@ -1107,9 +1251,9 @@
             labelControl46.Appearance.Options.UseForeColor = true;
             labelControl46.Location = new System.Drawing.Point(30, 431);
             labelControl46.Name = "labelControl46";
-            labelControl46.Size = new System.Drawing.Size(105, 17);
+            labelControl46.Size = new System.Drawing.Size(201, 17);
             labelControl46.TabIndex = 67;
-            labelControl46.Text = "Tên ngân hàng :";
+            labelControl46.Text = "Tên ngân hàng : Techcombank\r\n";
             // 
             // labelControl45
             // 
@@ -1119,9 +1263,9 @@
             labelControl45.Appearance.Options.UseForeColor = true;
             labelControl45.Location = new System.Drawing.Point(398, 441);
             labelControl45.Name = "labelControl45";
-            labelControl45.Size = new System.Drawing.Size(89, 17);
+            labelControl45.Size = new System.Drawing.Size(181, 34);
             labelControl45.TabIndex = 66;
-            labelControl45.Text = "Số tài khoản :\r\n";
+            labelControl45.Text = "Số tài khoản : 68686866868\r\n ";
             // 
             // labelControl44
             // 
@@ -1135,29 +1279,29 @@
             labelControl44.TabIndex = 65;
             labelControl44.Text = "Email Trường : nktan.dhti16a5hn@sv.uneti.edu.vn";
             // 
-            // labelControl37
+            // lbqq
             // 
-            labelControl37.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl37.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl37.Appearance.Options.UseFont = true;
-            labelControl37.Appearance.Options.UseForeColor = true;
-            labelControl37.Location = new System.Drawing.Point(398, 166);
-            labelControl37.Name = "labelControl37";
-            labelControl37.Size = new System.Drawing.Size(68, 17);
-            labelControl37.TabIndex = 64;
-            labelControl37.Text = "Quê quán:";
+            lbqq.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbqq.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbqq.Appearance.Options.UseFont = true;
+            lbqq.Appearance.Options.UseForeColor = true;
+            lbqq.Location = new System.Drawing.Point(398, 166);
+            lbqq.Name = "lbqq";
+            lbqq.Size = new System.Drawing.Size(68, 17);
+            lbqq.TabIndex = 64;
+            lbqq.Text = "Quê quán:";
             // 
-            // labelControl38
+            // lbns
             // 
-            labelControl38.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl38.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl38.Appearance.Options.UseFont = true;
-            labelControl38.Appearance.Options.UseForeColor = true;
-            labelControl38.Location = new System.Drawing.Point(30, 62);
-            labelControl38.Name = "labelControl38";
-            labelControl38.Size = new System.Drawing.Size(69, 17);
-            labelControl38.TabIndex = 63;
-            labelControl38.Text = "Ngày sinh:";
+            lbns.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbns.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbns.Appearance.Options.UseFont = true;
+            lbns.Appearance.Options.UseForeColor = true;
+            lbns.Location = new System.Drawing.Point(30, 62);
+            lbns.Name = "lbns";
+            lbns.Size = new System.Drawing.Size(69, 17);
+            lbns.TabIndex = 63;
+            lbns.Text = "Ngày sinh:";
             // 
             // labelControl29
             // 
@@ -1179,9 +1323,9 @@
             labelControl28.Appearance.Options.UseForeColor = true;
             labelControl28.Location = new System.Drawing.Point(567, 116);
             labelControl28.Name = "labelControl28";
-            labelControl28.Size = new System.Drawing.Size(115, 17);
+            labelControl28.Size = new System.Drawing.Size(126, 17);
             labelControl28.TabIndex = 61;
-            labelControl28.Text = "Nơi cấp: Nghệ An";
+            labelControl28.Text = "Nơi cấp: Hải Phòng\r\n";
             // 
             // labelControl27
             // 
@@ -1227,9 +1371,9 @@
             labelControl6.Appearance.Options.UseForeColor = true;
             labelControl6.Location = new System.Drawing.Point(30, 116);
             labelControl6.Name = "labelControl6";
-            labelControl6.Size = new System.Drawing.Size(121, 17);
+            labelControl6.Size = new System.Drawing.Size(213, 17);
             labelControl6.TabIndex = 56;
-            labelControl6.Text = "Số CCCD/CMND:";
+            labelControl6.Text = "Số CCCD/CMND: 04030688369";
             // 
             // labelControl14
             // 
@@ -1287,22 +1431,22 @@
             labelControl24.Appearance.Options.UseForeColor = true;
             labelControl24.Location = new System.Drawing.Point(567, 62);
             labelControl24.Name = "labelControl24";
-            labelControl24.Size = new System.Drawing.Size(203, 34);
+            labelControl24.Size = new System.Drawing.Size(207, 34);
             labelControl24.TabIndex = 52;
-            labelControl24.Text = "Chức vụ trong lớp: Phó học tập\r\n\r\n";
+            labelControl24.Text = "Chức vụ trong lớp : Phó học tập\r\n\r\n";
             // 
             // groupControl7
             // 
             groupControl7.Controls.Add(labelControl43);
-            groupControl7.Controls.Add(labelControl34);
+            groupControl7.Controls.Add(lbk);
             groupControl7.Controls.Add(labelControl33);
-            groupControl7.Controls.Add(labelControl42);
+            groupControl7.Controls.Add(lbtt);
             groupControl7.Controls.Add(labelControl32);
-            groupControl7.Controls.Add(labelControl36);
-            groupControl7.Controls.Add(labelControl35);
-            groupControl7.Controls.Add(labelControl20);
+            groupControl7.Controls.Add(lblop);
+            groupControl7.Controls.Add(lbkhoa);
+            groupControl7.Controls.Add(lbnk);
             groupControl7.Controls.Add(labMN);
-            groupControl7.Controls.Add(labelControl8);
+            groupControl7.Controls.Add(lbnganh);
             groupControl7.Location = new System.Drawing.Point(879, 75);
             groupControl7.Name = "groupControl7";
             groupControl7.Size = new System.Drawing.Size(899, 329);
@@ -1315,21 +1459,21 @@
             labelControl43.Appearance.Options.UseFont = true;
             labelControl43.Location = new System.Drawing.Point(708, 206);
             labelControl43.Name = "labelControl43";
-            labelControl43.Size = new System.Drawing.Size(47, 17);
+            labelControl43.Size = new System.Drawing.Size(97, 34);
             labelControl43.TabIndex = 59;
-            labelControl43.Text = "Cơ sở :\r\n";
+            labelControl43.Text = "Cơ sở : Hà Nội\r\n\r\n";
             // 
-            // labelControl34
+            // lbk
             // 
-            labelControl34.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl34.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl34.Appearance.Options.UseFont = true;
-            labelControl34.Appearance.Options.UseForeColor = true;
-            labelControl34.Location = new System.Drawing.Point(708, 76);
-            labelControl34.Name = "labelControl34";
-            labelControl34.Size = new System.Drawing.Size(67, 17);
-            labelControl34.TabIndex = 54;
-            labelControl34.Text = "Khóa học:";
+            lbk.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbk.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbk.Appearance.Options.UseFont = true;
+            lbk.Appearance.Options.UseForeColor = true;
+            lbk.Location = new System.Drawing.Point(708, 76);
+            lbk.Name = "lbk";
+            lbk.Size = new System.Drawing.Size(44, 17);
+            lbk.TabIndex = 54;
+            lbk.Text = "Khóa :";
             // 
             // labelControl33
             // 
@@ -1343,15 +1487,15 @@
             labelControl33.TabIndex = 55;
             labelControl33.Text = "Hệ đào tạo: Lậu";
             // 
-            // labelControl42
+            // lbtt
             // 
-            labelControl42.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
-            labelControl42.Appearance.Options.UseFont = true;
-            labelControl42.Location = new System.Drawing.Point(88, 76);
-            labelControl42.Name = "labelControl42";
-            labelControl42.Size = new System.Drawing.Size(75, 17);
-            labelControl42.TabIndex = 57;
-            labelControl42.Text = "Trạng thái :";
+            lbtt.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            lbtt.Appearance.Options.UseFont = true;
+            lbtt.Location = new System.Drawing.Point(88, 76);
+            lbtt.Name = "lbtt";
+            lbtt.Size = new System.Drawing.Size(79, 17);
+            lbtt.TabIndex = 57;
+            lbtt.Text = "Trạng thái : ";
             // 
             // labelControl32
             // 
@@ -1361,45 +1505,45 @@
             labelControl32.Appearance.Options.UseForeColor = true;
             labelControl32.Location = new System.Drawing.Point(88, 206);
             labelControl32.Name = "labelControl32";
-            labelControl32.Size = new System.Drawing.Size(186, 17);
+            labelControl32.Size = new System.Drawing.Size(190, 17);
             labelControl32.TabIndex = 56;
-            labelControl32.Text = "Bậc đào tạo: Cử nhân thạc sĩ";
+            labelControl32.Text = "Bậc đào tạo : Cử nhân thạc sĩ";
             // 
-            // labelControl36
+            // lblop
             // 
-            labelControl36.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl36.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl36.Appearance.Options.UseFont = true;
-            labelControl36.Appearance.Options.UseForeColor = true;
-            labelControl36.Location = new System.Drawing.Point(88, 141);
-            labelControl36.Name = "labelControl36";
-            labelControl36.Size = new System.Drawing.Size(58, 17);
-            labelControl36.TabIndex = 52;
-            labelControl36.Text = "Lớp học:";
+            lblop.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lblop.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lblop.Appearance.Options.UseFont = true;
+            lblop.Appearance.Options.UseForeColor = true;
+            lblop.Location = new System.Drawing.Point(88, 141);
+            lblop.Name = "lblop";
+            lblop.Size = new System.Drawing.Size(58, 17);
+            lblop.TabIndex = 52;
+            lblop.Text = "Lớp học:";
             // 
-            // labelControl35
+            // lbkhoa
             // 
-            labelControl35.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl35.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl35.Appearance.Options.UseFont = true;
-            labelControl35.Appearance.Options.UseForeColor = true;
-            labelControl35.Location = new System.Drawing.Point(88, 269);
-            labelControl35.Name = "labelControl35";
-            labelControl35.Size = new System.Drawing.Size(177, 17);
-            labelControl35.TabIndex = 53;
-            labelControl35.Text = "Khoa: Công nghệ thông tin";
+            lbkhoa.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbkhoa.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbkhoa.Appearance.Options.UseFont = true;
+            lbkhoa.Appearance.Options.UseForeColor = true;
+            lbkhoa.Location = new System.Drawing.Point(88, 269);
+            lbkhoa.Name = "lbkhoa";
+            lbkhoa.Size = new System.Drawing.Size(44, 17);
+            lbkhoa.TabIndex = 53;
+            lbkhoa.Text = "Khoa : \r\n";
             // 
-            // labelControl20
+            // lbnk
             // 
-            labelControl20.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl20.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl20.Appearance.Options.UseFont = true;
-            labelControl20.Appearance.Options.UseForeColor = true;
-            labelControl20.Location = new System.Drawing.Point(708, 141);
-            labelControl20.Name = "labelControl20";
-            labelControl20.Size = new System.Drawing.Size(72, 17);
-            labelControl20.TabIndex = 43;
-            labelControl20.Text = "Niên khóa:";
+            lbnk.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbnk.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbnk.Appearance.Options.UseFont = true;
+            lbnk.Appearance.Options.UseForeColor = true;
+            lbnk.Location = new System.Drawing.Point(708, 141);
+            lbnk.Name = "lbnk";
+            lbnk.Size = new System.Drawing.Size(76, 17);
+            lbnk.TabIndex = 43;
+            lbnk.Text = "Niên khóa :";
             // 
             // labMN
             // 
@@ -1409,57 +1553,57 @@
             labMN.Appearance.Options.UseForeColor = true;
             labMN.Location = new System.Drawing.Point(397, 141);
             labMN.Name = "labMN";
-            labMN.Size = new System.Drawing.Size(70, 17);
+            labMN.Size = new System.Drawing.Size(74, 17);
             labMN.TabIndex = 42;
-            labMN.Text = "Mã ngành: \r\n";
+            labMN.Text = "Mã ngành : \r\n";
             // 
-            // labelControl8
+            // lbnganh
             // 
-            labelControl8.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl8.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl8.Appearance.Options.UseFont = true;
-            labelControl8.Appearance.Options.UseForeColor = true;
-            labelControl8.Location = new System.Drawing.Point(397, 206);
-            labelControl8.Name = "labelControl8";
-            labelControl8.Size = new System.Drawing.Size(245, 17);
-            labelControl8.TabIndex = 44;
-            labelControl8.Text = "Chuyên ngành: Anh trai của ChatGPT\r\n";
+            lbnganh.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbnganh.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbnganh.Appearance.Options.UseFont = true;
+            lbnganh.Appearance.Options.UseForeColor = true;
+            lbnganh.Location = new System.Drawing.Point(397, 206);
+            lbnganh.Name = "lbnganh";
+            lbnganh.Size = new System.Drawing.Size(102, 17);
+            lbnganh.TabIndex = 44;
+            lbnganh.Text = "Chuyên ngành : \r\n";
             // 
-            // labelControl39
+            // lbgt
             // 
-            labelControl39.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl39.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl39.Appearance.Options.UseFont = true;
-            labelControl39.Appearance.Options.UseForeColor = true;
-            labelControl39.Location = new System.Drawing.Point(396, 216);
-            labelControl39.Name = "labelControl39";
-            labelControl39.Size = new System.Drawing.Size(61, 17);
-            labelControl39.TabIndex = 49;
-            labelControl39.Text = "Giới tính:";
+            lbgt.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbgt.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbgt.Appearance.Options.UseFont = true;
+            lbgt.Appearance.Options.UseForeColor = true;
+            lbgt.Location = new System.Drawing.Point(396, 216);
+            lbgt.Name = "lbgt";
+            lbgt.Size = new System.Drawing.Size(61, 17);
+            lbgt.TabIndex = 49;
+            lbgt.Text = "Giới tính:";
             // 
-            // labelControl40
+            // lbht
             // 
-            labelControl40.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl40.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl40.Appearance.Options.UseFont = true;
-            labelControl40.Appearance.Options.UseForeColor = true;
-            labelControl40.Location = new System.Drawing.Point(396, 151);
-            labelControl40.Name = "labelControl40";
-            labelControl40.Size = new System.Drawing.Size(69, 17);
-            labelControl40.TabIndex = 48;
-            labelControl40.Text = "Họ và tên:";
+            lbht.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbht.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbht.Appearance.Options.UseFont = true;
+            lbht.Appearance.Options.UseForeColor = true;
+            lbht.Location = new System.Drawing.Point(396, 151);
+            lbht.Name = "lbht";
+            lbht.Size = new System.Drawing.Size(69, 17);
+            lbht.TabIndex = 48;
+            lbht.Text = "Họ và tên:";
             // 
-            // labelControl41
+            // lbmsv
             // 
-            labelControl41.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl41.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            labelControl41.Appearance.Options.UseFont = true;
-            labelControl41.Appearance.Options.UseForeColor = true;
-            labelControl41.Location = new System.Drawing.Point(396, 90);
-            labelControl41.Name = "labelControl41";
-            labelControl41.Size = new System.Drawing.Size(117, 17);
-            labelControl41.TabIndex = 47;
-            labelControl41.Text = "Mã sinh viên(ID):";
+            lbmsv.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbmsv.Appearance.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            lbmsv.Appearance.Options.UseFont = true;
+            lbmsv.Appearance.Options.UseForeColor = true;
+            lbmsv.Location = new System.Drawing.Point(396, 90);
+            lbmsv.Name = "lbmsv";
+            lbmsv.Size = new System.Drawing.Size(117, 17);
+            lbmsv.TabIndex = 47;
+            lbmsv.Text = "Mã sinh viên(ID):";
             // 
             // label1
             // 
@@ -1484,17 +1628,174 @@
             // pageKQHT
             // 
             pageKQHT.Caption = "navigationPage4";
+            pageKQHT.Controls.Add(labelControl5);
+            pageKQHT.Controls.Add(chartControl3);
+            pageKQHT.Controls.Add(simpleButton8);
+            pageKQHT.Controls.Add(simpleButton7);
+            pageKQHT.Controls.Add(labelControl4);
+            pageKQHT.Controls.Add(gridControl4);
+            pageKQHT.Controls.Add(simpleButton4);
             pageKQHT.Controls.Add(gridControl2);
             pageKQHT.Controls.Add(groupControl5);
             pageKQHT.Name = "pageKQHT";
             pageKQHT.Size = new System.Drawing.Size(1839, 965);
+            // 
+            // labelControl5
+            // 
+            labelControl5.Appearance.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, 0);
+            labelControl5.Appearance.Options.UseFont = true;
+            labelControl5.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
+            labelControl5.LineVisible = true;
+            labelControl5.Location = new System.Drawing.Point(843, 591);
+            labelControl5.Name = "labelControl5";
+            labelControl5.Size = new System.Drawing.Size(689, 29);
+            labelControl5.TabIndex = 15;
+            labelControl5.Text = "Biểu đồ trực quan kết quả học tập theo kỳ hiện tại";
+            // 
+            // chartControl3
+            // 
+            xyDiagram2.AxisX.VisibleInPanesSerializable = "-1";
+            xyDiagram2.AxisY.VisibleInPanesSerializable = "-1";
+            chartControl3.Diagram = xyDiagram2;
+            chartControl3.Location = new System.Drawing.Point(893, 645);
+            chartControl3.Name = "chartControl3";
+            series3.Name = "Series 1";
+            series3.SeriesID = 4;
+            series4.Name = "Series 2";
+            series4.SeriesID = 5;
+            series4.View = lineSeriesView2;
+            chartControl3.SeriesSerializable = new DevExpress.XtraCharts.Series[]
+    {
+    series3,
+    series4
+    };
+            chartControl3.Size = new System.Drawing.Size(595, 297);
+            chartControl3.TabIndex = 14;
+            // 
+            // simpleButton8
+            // 
+            simpleButton8.ImageOptions.Image = Properties.Resources.textbox_32x32;
+            simpleButton8.Location = new System.Drawing.Point(514, 906);
+            simpleButton8.Name = "simpleButton8";
+            simpleButton8.Size = new System.Drawing.Size(142, 36);
+            simpleButton8.TabIndex = 10;
+            simpleButton8.Text = "Phiếu đánh giá\r\nđiểm rèn luyện ";
+            // 
+            // simpleButton7
+            // 
+            simpleButton7.ImageOptions.Image = Properties.Resources.addfile_32x32;
+            simpleButton7.Location = new System.Drawing.Point(330, 906);
+            simpleButton7.Name = "simpleButton7";
+            simpleButton7.Size = new System.Drawing.Size(142, 36);
+            simpleButton7.TabIndex = 9;
+            simpleButton7.Text = "Cập nhật mình\r\nchứng hoạt động";
+            // 
+            // labelControl4
+            // 
+            labelControl4.Appearance.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, 0);
+            labelControl4.Appearance.Options.UseFont = true;
+            labelControl4.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
+            labelControl4.LineVisible = true;
+            labelControl4.Location = new System.Drawing.Point(33, 599);
+            labelControl4.Name = "labelControl4";
+            labelControl4.Size = new System.Drawing.Size(689, 29);
+            labelControl4.TabIndex = 8;
+            labelControl4.Text = "Thông tin điểm rèn luyện của sinh viên";
+            // 
+            // gridControl4
+            // 
+            gridControl4.Location = new System.Drawing.Point(24, 645);
+            gridControl4.MainView = gridView3;
+            gridControl4.Name = "gridControl4";
+            gridControl4.Size = new System.Drawing.Size(646, 249);
+            gridControl4.TabIndex = 6;
+            gridControl4.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView3 });
+            // 
+            // gridView3
+            // 
+            gridView3.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] { gridColumn6, gridColumn7, gridColumn8 });
+            gridView3.GridControl = gridControl4;
+            gridView3.Name = "gridView3";
+            gridView3.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn6
+            // 
+            gridColumn6.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn6.AppearanceCell.Options.UseFont = true;
+            gridColumn6.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn6.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn6.AppearanceHeader.BackColor = System.Drawing.Color.White;
+            gridColumn6.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn6.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn6.AppearanceHeader.Options.UseFont = true;
+            gridColumn6.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn6.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn6.Caption = "Kì học";
+            gridColumn6.FieldName = "kihoc";
+            gridColumn6.MinWidth = 25;
+            gridColumn6.Name = "gridColumn6";
+            gridColumn6.Visible = true;
+            gridColumn6.VisibleIndex = 0;
+            gridColumn6.Width = 94;
+            // 
+            // gridColumn7
+            // 
+            gridColumn7.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn7.AppearanceCell.Options.UseFont = true;
+            gridColumn7.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn7.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn7.AppearanceHeader.BackColor = System.Drawing.Color.White;
+            gridColumn7.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn7.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn7.AppearanceHeader.Options.UseFont = true;
+            gridColumn7.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn7.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn7.Caption = "Điểm rèn luyện";
+            gridColumn7.FieldName = "drl";
+            gridColumn7.MinWidth = 25;
+            gridColumn7.Name = "gridColumn7";
+            gridColumn7.Visible = true;
+            gridColumn7.VisibleIndex = 1;
+            gridColumn7.Width = 94;
+            // 
+            // gridColumn8
+            // 
+            gridColumn8.AppearanceCell.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn8.AppearanceCell.Options.UseFont = true;
+            gridColumn8.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn8.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn8.AppearanceHeader.BackColor = System.Drawing.Color.White;
+            gridColumn8.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn8.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn8.AppearanceHeader.Options.UseFont = true;
+            gridColumn8.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn8.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn8.Caption = "Mức xếp loại";
+            gridColumn8.FieldName = "mxl";
+            gridColumn8.MinWidth = 25;
+            gridColumn8.Name = "gridColumn8";
+            gridColumn8.Visible = true;
+            gridColumn8.VisibleIndex = 2;
+            gridColumn8.Width = 94;
+            // 
+            // simpleButton4
+            // 
+            simpleButton4.Appearance.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            simpleButton4.Appearance.Options.UseFont = true;
+            simpleButton4.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton4.ImageOptions.Image");
+            simpleButton4.Location = new System.Drawing.Point(1652, 582);
+            simpleButton4.Name = "simpleButton4";
+            simpleButton4.Size = new System.Drawing.Size(140, 46);
+            simpleButton4.TabIndex = 7;
+            simpleButton4.Text = "Phúc khảo";
+            simpleButton4.Click += openPhucKhaoClick;
             // 
             // gridControl2
             // 
             gridControl2.Location = new System.Drawing.Point(3, 180);
             gridControl2.MainView = bandedGridView2;
             gridControl2.Name = "gridControl2";
-            gridControl2.Size = new System.Drawing.Size(1824, 250);
+            gridControl2.Size = new System.Drawing.Size(1824, 396);
             gridControl2.TabIndex = 5;
             gridControl2.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { bandedGridView2 });
             // 
@@ -1522,6 +1823,8 @@
             // 
             // bandedGridColumn3
             // 
+            bandedGridColumn3.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn3.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn3.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn3.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn3.AppearanceHeader.Options.UseBackColor = true;
@@ -1530,6 +1833,7 @@
             bandedGridColumn3.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn3.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn3.Caption = "Mã môn học";
+            bandedGridColumn3.FieldName = "mmh";
             bandedGridColumn3.MinWidth = 25;
             bandedGridColumn3.Name = "bandedGridColumn3";
             bandedGridColumn3.Visible = true;
@@ -1545,6 +1849,7 @@
             bandedGridColumn4.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn4.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn4.Caption = "Tên môn học";
+            bandedGridColumn4.FieldName = "tmh";
             bandedGridColumn4.MinWidth = 25;
             bandedGridColumn4.Name = "bandedGridColumn4";
             bandedGridColumn4.Visible = true;
@@ -1552,6 +1857,8 @@
             // 
             // bandedGridColumn5
             // 
+            bandedGridColumn5.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn5.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn5.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn5.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn5.AppearanceHeader.Options.UseBackColor = true;
@@ -1560,6 +1867,7 @@
             bandedGridColumn5.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn5.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn5.Caption = "Số tín chỉ ";
+            bandedGridColumn5.FieldName = "stc";
             bandedGridColumn5.MinWidth = 25;
             bandedGridColumn5.Name = "bandedGridColumn5";
             bandedGridColumn5.Visible = true;
@@ -1567,6 +1875,8 @@
             // 
             // bandedGridColumn6
             // 
+            bandedGridColumn6.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn6.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn6.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn6.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn6.AppearanceHeader.Options.UseBackColor = true;
@@ -1575,6 +1885,7 @@
             bandedGridColumn6.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn6.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn6.Caption = "Chuyên cần";
+            bandedGridColumn6.FieldName = "cc";
             bandedGridColumn6.MinWidth = 25;
             bandedGridColumn6.Name = "bandedGridColumn6";
             bandedGridColumn6.Visible = true;
@@ -1588,15 +1899,18 @@
             gridBand4.AppearanceHeader.Options.UseFont = true;
             gridBand4.AppearanceHeader.Options.UseTextOptions = true;
             gridBand4.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridBand4.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             gridBand4.Caption = "Điểm HS1";
             gridBand4.Columns.Add(bandedGridColumn14);
             gridBand4.Columns.Add(bandedGridColumn15);
             gridBand4.Name = "gridBand4";
             gridBand4.VisibleIndex = 1;
-            gridBand4.Width = 116;
+            gridBand4.Width = 118;
             // 
             // bandedGridColumn14
             // 
+            bandedGridColumn14.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn14.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn14.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn14.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn14.AppearanceHeader.Options.UseBackColor = true;
@@ -1605,13 +1919,16 @@
             bandedGridColumn14.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn14.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn14.Caption = "1";
+            bandedGridColumn14.FieldName = "hs11";
             bandedGridColumn14.MinWidth = 25;
             bandedGridColumn14.Name = "bandedGridColumn14";
             bandedGridColumn14.Visible = true;
-            bandedGridColumn14.Width = 44;
+            bandedGridColumn14.Width = 46;
             // 
             // bandedGridColumn15
             // 
+            bandedGridColumn15.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn15.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn15.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn15.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn15.AppearanceHeader.Options.UseBackColor = true;
@@ -1620,6 +1937,7 @@
             bandedGridColumn15.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn15.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn15.Caption = "2";
+            bandedGridColumn15.FieldName = "hs12";
             bandedGridColumn15.MinWidth = 25;
             bandedGridColumn15.Name = "bandedGridColumn15";
             bandedGridColumn15.Visible = true;
@@ -1642,6 +1960,8 @@
             // 
             // bandedGridColumn16
             // 
+            bandedGridColumn16.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn16.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn16.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn16.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn16.AppearanceHeader.Options.UseBackColor = true;
@@ -1650,6 +1970,7 @@
             bandedGridColumn16.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn16.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn16.Caption = "1";
+            bandedGridColumn16.FieldName = "hs21";
             bandedGridColumn16.MinWidth = 25;
             bandedGridColumn16.Name = "bandedGridColumn16";
             bandedGridColumn16.Visible = true;
@@ -1657,6 +1978,8 @@
             // 
             // bandedGridColumn17
             // 
+            bandedGridColumn17.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn17.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn17.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn17.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn17.AppearanceHeader.Options.UseBackColor = true;
@@ -1665,6 +1988,7 @@
             bandedGridColumn17.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn17.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn17.Caption = "2";
+            bandedGridColumn17.FieldName = "hs22";
             bandedGridColumn17.MinWidth = 25;
             bandedGridColumn17.Name = "bandedGridColumn17";
             bandedGridColumn17.Visible = true;
@@ -1687,6 +2011,8 @@
             // 
             // bandedGridColumn7
             // 
+            bandedGridColumn7.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn7.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn7.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn7.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn7.AppearanceHeader.Options.UseBackColor = true;
@@ -1695,6 +2021,7 @@
             bandedGridColumn7.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn7.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn7.Caption = "Điểm TBTK";
+            bandedGridColumn7.FieldName = "dtb";
             bandedGridColumn7.MinWidth = 25;
             bandedGridColumn7.Name = "bandedGridColumn7";
             bandedGridColumn7.Visible = true;
@@ -1702,6 +2029,8 @@
             // 
             // bandedGridColumn8
             // 
+            bandedGridColumn8.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn8.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn8.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn8.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn8.AppearanceHeader.Options.UseBackColor = true;
@@ -1710,6 +2039,7 @@
             bandedGridColumn8.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn8.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn8.Caption = "Điểm thi";
+            bandedGridColumn8.FieldName = "dt";
             bandedGridColumn8.MinWidth = 25;
             bandedGridColumn8.Name = "bandedGridColumn8";
             bandedGridColumn8.Visible = true;
@@ -1717,6 +2047,8 @@
             // 
             // bandedGridColumn9
             // 
+            bandedGridColumn9.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn9.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn9.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn9.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn9.AppearanceHeader.Options.UseBackColor = true;
@@ -1725,6 +2057,7 @@
             bandedGridColumn9.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn9.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn9.Caption = "Điểm tổng kết";
+            bandedGridColumn9.FieldName = "dtk";
             bandedGridColumn9.MinWidth = 25;
             bandedGridColumn9.Name = "bandedGridColumn9";
             bandedGridColumn9.Visible = true;
@@ -1732,6 +2065,8 @@
             // 
             // bandedGridColumn10
             // 
+            bandedGridColumn10.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn10.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn10.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn10.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn10.AppearanceHeader.Options.UseBackColor = true;
@@ -1740,6 +2075,7 @@
             bandedGridColumn10.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn10.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn10.Caption = "Thang điểm 4";
+            bandedGridColumn10.FieldName = "td4";
             bandedGridColumn10.MinWidth = 25;
             bandedGridColumn10.Name = "bandedGridColumn10";
             bandedGridColumn10.Visible = true;
@@ -1747,6 +2083,8 @@
             // 
             // bandedGridColumn11
             // 
+            bandedGridColumn11.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn11.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn11.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn11.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn11.AppearanceHeader.Options.UseBackColor = true;
@@ -1755,6 +2093,7 @@
             bandedGridColumn11.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn11.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn11.Caption = "Điểm chữ";
+            bandedGridColumn11.FieldName = "dc";
             bandedGridColumn11.MinWidth = 25;
             bandedGridColumn11.Name = "bandedGridColumn11";
             bandedGridColumn11.Visible = true;
@@ -1762,6 +2101,8 @@
             // 
             // bandedGridColumn12
             // 
+            bandedGridColumn12.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn12.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn12.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn12.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn12.AppearanceHeader.Options.UseBackColor = true;
@@ -1770,6 +2111,7 @@
             bandedGridColumn12.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn12.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn12.Caption = "Xếp loại";
+            bandedGridColumn12.FieldName = "xl";
             bandedGridColumn12.MinWidth = 25;
             bandedGridColumn12.Name = "bandedGridColumn12";
             bandedGridColumn12.Visible = true;
@@ -1777,6 +2119,8 @@
             // 
             // bandedGridColumn13
             // 
+            bandedGridColumn13.AppearanceCell.Options.UseTextOptions = true;
+            bandedGridColumn13.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn13.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
             bandedGridColumn13.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             bandedGridColumn13.AppearanceHeader.Options.UseBackColor = true;
@@ -1785,6 +2129,7 @@
             bandedGridColumn13.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
             bandedGridColumn13.AppearanceHeader.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center;
             bandedGridColumn13.Caption = "Đạt";
+            bandedGridColumn13.FieldName = "dat";
             bandedGridColumn13.MinWidth = 25;
             bandedGridColumn13.Name = "bandedGridColumn13";
             bandedGridColumn13.Visible = true;
@@ -1792,109 +2137,100 @@
             // 
             // groupControl5
             // 
-            groupControl5.Controls.Add(simpleButton4);
-            groupControl5.Controls.Add(labelControl7);
+            groupControl5.Controls.Add(cboHocKy);
+            groupControl5.Controls.Add(lbXepLoaiTL);
             groupControl5.Controls.Add(labelControl2);
-            groupControl5.Controls.Add(comboBoxEdit1);
-            groupControl5.Controls.Add(labelControl3);
-            groupControl5.Controls.Add(labelControl5);
-            groupControl5.Controls.Add(labelControl4);
-            groupControl5.Controls.Add(labelControl9);
-            groupControl5.Controls.Add(labelControl31);
+            groupControl5.Controls.Add(lbXepLoaiHK);
+            groupControl5.Controls.Add(lbDiemTBTL4);
+            groupControl5.Controls.Add(lbDiemTBTL);
+            groupControl5.Controls.Add(lbDiemTBHK4);
+            groupControl5.Controls.Add(lbDiemTBHK);
             groupControl5.Location = new System.Drawing.Point(3, 3);
             groupControl5.Name = "groupControl5";
             groupControl5.Size = new System.Drawing.Size(1824, 171);
             groupControl5.TabIndex = 4;
             groupControl5.Text = "Kết quả học tập";
             // 
-            // simpleButton4
+            // cboHocKy
             // 
-            simpleButton4.Appearance.Font = new System.Drawing.Font("Tahoma", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
-            simpleButton4.Appearance.Options.UseFont = true;
-            simpleButton4.ImageOptions.Image = (System.Drawing.Image)resources.GetObject("simpleButton4.ImageOptions.Image");
-            simpleButton4.Location = new System.Drawing.Point(1144, 59);
-            simpleButton4.Name = "simpleButton4";
-            simpleButton4.Size = new System.Drawing.Size(140, 46);
-            simpleButton4.TabIndex = 7;
-            simpleButton4.Text = "Phúc khảo";
+            cboHocKy.DisplayMember = "1,2,3,4,5";
+            cboHocKy.FormattingEnabled = true;
+            cboHocKy.Location = new System.Drawing.Point(898, 45);
+            cboHocKy.Name = "cboHocKy";
+            cboHocKy.Size = new System.Drawing.Size(151, 24);
+            cboHocKy.TabIndex = 8;
+            cboHocKy.ValueMember = "1,2,3,4,5";
+            cboHocKy.SelectedIndexChanged += cboHocKy_SelectedIndexChanged_1;
             // 
-            // labelControl7
+            // lbXepLoaiTL
             // 
-            labelControl7.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl7.Appearance.Options.UseFont = true;
-            labelControl7.Location = new System.Drawing.Point(427, 134);
-            labelControl7.Name = "labelControl7";
-            labelControl7.Size = new System.Drawing.Size(164, 17);
-            labelControl7.TabIndex = 5;
-            labelControl7.Text = "Xếp loại học lực tích lũy :\r\n";
+            lbXepLoaiTL.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbXepLoaiTL.Appearance.Options.UseFont = true;
+            lbXepLoaiTL.Location = new System.Drawing.Point(427, 134);
+            lbXepLoaiTL.Name = "lbXepLoaiTL";
+            lbXepLoaiTL.Size = new System.Drawing.Size(164, 17);
+            lbXepLoaiTL.TabIndex = 5;
+            lbXepLoaiTL.Text = "Xếp loại học lực tích lũy :\r\n";
             // 
             // labelControl2
             // 
             labelControl2.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
             labelControl2.Appearance.Options.UseFont = true;
-            labelControl2.Location = new System.Drawing.Point(842, 66);
+            labelControl2.Location = new System.Drawing.Point(840, 48);
             labelControl2.Name = "labelControl2";
             labelControl2.Size = new System.Drawing.Size(52, 17);
             labelControl2.TabIndex = 6;
             labelControl2.Text = "Kì học :\r\n";
             // 
-            // comboBoxEdit1
+            // lbXepLoaiHK
             // 
-            comboBoxEdit1.Location = new System.Drawing.Point(922, 64);
-            comboBoxEdit1.Name = "comboBoxEdit1";
-            comboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
-            comboBoxEdit1.Size = new System.Drawing.Size(156, 22);
-            comboBoxEdit1.TabIndex = 3;
+            lbXepLoaiHK.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbXepLoaiHK.Appearance.Options.UseFont = true;
+            lbXepLoaiHK.Location = new System.Drawing.Point(21, 134);
+            lbXepLoaiHK.Name = "lbXepLoaiHK";
+            lbXepLoaiHK.Size = new System.Drawing.Size(180, 17);
+            lbXepLoaiHK.TabIndex = 4;
+            lbXepLoaiHK.Text = "Xếp loại học lực thường kì :\r\n";
             // 
-            // labelControl3
+            // lbDiemTBTL4
             // 
-            labelControl3.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl3.Appearance.Options.UseFont = true;
-            labelControl3.Location = new System.Drawing.Point(21, 134);
-            labelControl3.Name = "labelControl3";
-            labelControl3.Size = new System.Drawing.Size(180, 17);
-            labelControl3.TabIndex = 4;
-            labelControl3.Text = "Xếp loại học lực thường kì :\r\n";
+            lbDiemTBTL4.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbDiemTBTL4.Appearance.Options.UseFont = true;
+            lbDiemTBTL4.Location = new System.Drawing.Point(427, 88);
+            lbDiemTBTL4.Name = "lbDiemTBTL4";
+            lbDiemTBTL4.Size = new System.Drawing.Size(84, 17);
+            lbDiemTBTL4.TabIndex = 3;
+            lbDiemTBTL4.Text = "GPA (Hệ 4) :\r\n";
             // 
-            // labelControl5
+            // lbDiemTBTL
             // 
-            labelControl5.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl5.Appearance.Options.UseFont = true;
-            labelControl5.Location = new System.Drawing.Point(427, 88);
-            labelControl5.Name = "labelControl5";
-            labelControl5.Size = new System.Drawing.Size(84, 17);
-            labelControl5.TabIndex = 3;
-            labelControl5.Text = "GPA (Hệ 4) :\r\n";
+            lbDiemTBTL.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            lbDiemTBTL.Appearance.Options.UseFont = true;
+            lbDiemTBTL.Location = new System.Drawing.Point(427, 48);
+            lbDiemTBTL.Name = "lbDiemTBTL";
+            lbDiemTBTL.Size = new System.Drawing.Size(166, 17);
+            lbDiemTBTL.TabIndex = 2;
+            lbDiemTBTL.Text = "Điểm trung bình tích lũy :";
             // 
-            // labelControl4
+            // lbDiemTBHK4
             // 
-            labelControl4.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl4.Appearance.Options.UseFont = true;
-            labelControl4.Location = new System.Drawing.Point(427, 48);
-            labelControl4.Name = "labelControl4";
-            labelControl4.Size = new System.Drawing.Size(166, 17);
-            labelControl4.TabIndex = 2;
-            labelControl4.Text = "Điểm trung bình tích lũy :";
+            lbDiemTBHK4.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            lbDiemTBHK4.Appearance.Options.UseFont = true;
+            lbDiemTBHK4.Location = new System.Drawing.Point(21, 88);
+            lbDiemTBHK4.Name = "lbDiemTBHK4";
+            lbDiemTBHK4.Size = new System.Drawing.Size(214, 17);
+            lbDiemTBHK4.TabIndex = 1;
+            lbDiemTBHK4.Text = "Điểm trung bình thường kì hệ 4 :";
             // 
-            // labelControl9
+            // lbDiemTBHK
             // 
-            labelControl9.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
-            labelControl9.Appearance.Options.UseFont = true;
-            labelControl9.Location = new System.Drawing.Point(21, 88);
-            labelControl9.Name = "labelControl9";
-            labelControl9.Size = new System.Drawing.Size(214, 17);
-            labelControl9.TabIndex = 1;
-            labelControl9.Text = "Điểm trung bình thường kì hệ 4 :";
-            // 
-            // labelControl31
-            // 
-            labelControl31.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
-            labelControl31.Appearance.Options.UseFont = true;
-            labelControl31.Location = new System.Drawing.Point(21, 47);
-            labelControl31.Name = "labelControl31";
-            labelControl31.Size = new System.Drawing.Size(222, 17);
-            labelControl31.TabIndex = 0;
-            labelControl31.Text = "Điểm trung bình thường kì hệ 10 :";
+            lbDiemTBHK.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            lbDiemTBHK.Appearance.Options.UseFont = true;
+            lbDiemTBHK.Location = new System.Drawing.Point(21, 47);
+            lbDiemTBHK.Name = "lbDiemTBHK";
+            lbDiemTBHK.Size = new System.Drawing.Size(222, 17);
+            lbDiemTBHK.TabIndex = 0;
+            lbDiemTBHK.Text = "Điểm trung bình thường kì hệ 10 :";
             // 
             // pageTTDiemDanh
             // 
@@ -1905,8 +2241,58 @@
             // pageLichHoc
             // 
             pageLichHoc.Caption = "navigationPage6";
+            pageLichHoc.Controls.Add(schedulerControl1);
             pageLichHoc.Name = "pageLichHoc";
             pageLichHoc.Size = new System.Drawing.Size(1839, 965);
+            // 
+            // schedulerControl1
+            // 
+            schedulerControl1.AccessibleDescription = "";
+            schedulerControl1.ActiveViewType = DevExpress.XtraScheduler.SchedulerViewType.FullWeek;
+            schedulerControl1.Appearance.Appointment.Options.UseTextOptions = true;
+            schedulerControl1.Appearance.Appointment.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
+            schedulerControl1.DataStorage = schedulerDataStorage1;
+            schedulerControl1.Location = new System.Drawing.Point(3, 3);
+            schedulerControl1.Name = "schedulerControl1";
+            schedulerControl1.Size = new System.Drawing.Size(1833, 959);
+            schedulerControl1.Start = new System.DateTime(2025, 7, 7, 0, 0, 0, 0);
+            schedulerControl1.TabIndex = 1;
+            schedulerControl1.Text = "schedulerControl1";
+            schedulerControl1.Views.DayView.TimeRulers.Add(timeRuler1);
+            schedulerControl1.Views.DayView.VisibleTime = new DevExpress.XtraScheduler.TimeOfDayInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
+            schedulerControl1.Views.DayView.WorkTime = new DevExpress.XtraScheduler.WorkTimeInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
+            schedulerControl1.Views.FullWeekView.AppointmentDisplayOptions.AppointmentAutoHeight = true;
+            schedulerControl1.Views.FullWeekView.Enabled = true;
+            schedulerControl1.Views.FullWeekView.TimeRulers.Add(timeRuler2);
+            schedulerControl1.Views.FullWeekView.VisibleTime = new DevExpress.XtraScheduler.TimeOfDayInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
+            schedulerControl1.Views.FullWeekView.VisibleTimeSnapMode = true;
+            schedulerControl1.Views.FullWeekView.WorkTime = new DevExpress.XtraScheduler.WorkTimeInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
+            schedulerControl1.Views.WorkWeekView.TimeRulers.Add(timeRuler3);
+            schedulerControl1.Views.WorkWeekView.VisibleTime = new DevExpress.XtraScheduler.TimeOfDayInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
+            schedulerControl1.Views.WorkWeekView.VisibleTimeSnapMode = true;
+            schedulerControl1.Views.WorkWeekView.WorkTime = new DevExpress.XtraScheduler.WorkTimeInterval(System.TimeSpan.Parse("07:00:00"), System.TimeSpan.Parse("21:00:00"));
+            schedulerControl1.Views.YearView.UseOptimizedScrolling = false;
+            // 
+            // schedulerDataStorage1
+            // 
+            // 
+            // 
+            // 
+            schedulerDataStorage1.AppointmentDependencies.AutoReload = false;
+            // 
+            // 
+            // 
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(0, "None", "&None", System.Drawing.SystemColors.Window);
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(1, "Important", "&Important", System.Drawing.Color.FromArgb(255, 194, 190));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(2, "Business", "&Business", System.Drawing.Color.FromArgb(168, 213, 255));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(3, "Personal", "&Personal", System.Drawing.Color.FromArgb(193, 244, 156));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(4, "Vacation", "&Vacation", System.Drawing.Color.FromArgb(243, 228, 199));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(5, "Must Attend", "Must &Attend", System.Drawing.Color.FromArgb(244, 206, 147));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(6, "Travel Required", "&Travel Required", System.Drawing.Color.FromArgb(199, 244, 255));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(7, "Needs Preparation", "&Needs Preparation", System.Drawing.Color.FromArgb(207, 219, 152));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(8, "Birthday", "&Birthday", System.Drawing.Color.FromArgb(224, 207, 233));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(9, "Anniversary", "&Anniversary", System.Drawing.Color.FromArgb(141, 233, 223));
+            schedulerDataStorage1.Appointments.Labels.CreateNewLabel(10, "Phone Call", "Phone &Call", System.Drawing.Color.FromArgb(255, 247, 165));
             // 
             // pageThongBao
             // 
@@ -1935,8 +2321,820 @@
             // pageDangKyHocPhan
             // 
             pageDangKyHocPhan.Caption = "pageDangKyHocPhan";
+            pageDangKyHocPhan.Controls.Add(labelControl86);
+            pageDangKyHocPhan.Controls.Add(gridControl9);
+            pageDangKyHocPhan.Controls.Add(labelControl85);
+            pageDangKyHocPhan.Controls.Add(gridControl8);
+            pageDangKyHocPhan.Controls.Add(groupControl12);
+            pageDangKyHocPhan.Controls.Add(navigationPage3);
             pageDangKyHocPhan.Name = "pageDangKyHocPhan";
             pageDangKyHocPhan.Size = new System.Drawing.Size(1839, 965);
+            // 
+            // labelControl86
+            // 
+            labelControl86.Appearance.Font = new System.Drawing.Font("Times New Roman", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl86.Appearance.Options.UseFont = true;
+            labelControl86.Location = new System.Drawing.Point(1075, 11);
+            labelControl86.Name = "labelControl86";
+            labelControl86.Size = new System.Drawing.Size(263, 19);
+            labelControl86.TabIndex = 8;
+            labelControl86.Text = "Môn học/học phần đang chờ đăng ký";
+            // 
+            // gridControl9
+            // 
+            gridControl9.Location = new System.Drawing.Point(1059, 36);
+            gridControl9.MainView = gridView8;
+            gridControl9.Name = "gridControl9";
+            gridControl9.RepositoryItems.AddRange(new DevExpress.XtraEditors.Repository.RepositoryItem[] { repositoryItemButtonEdit3, repositoryItemButtonEdit1 });
+            gridControl9.Size = new System.Drawing.Size(755, 664);
+            gridControl9.TabIndex = 7;
+            gridControl9.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView8 });
+            // 
+            // gridView8
+            // 
+            gridView8.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] { gridColumn36, gridColumn37, gridColumn38, gridColumn39, gridColumn40, gridColumn41 });
+            gridView8.GridControl = gridControl9;
+            gridView8.Name = "gridView8";
+            gridView8.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn36
+            // 
+            gridColumn36.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn36.AppearanceCell.Options.UseFont = true;
+            gridColumn36.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn36.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn36.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn36.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn36.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn36.AppearanceHeader.Options.UseFont = true;
+            gridColumn36.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn36.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn36.FieldName = "STT";
+            gridColumn36.MinWidth = 25;
+            gridColumn36.Name = "gridColumn36";
+            gridColumn36.Visible = true;
+            gridColumn36.VisibleIndex = 0;
+            gridColumn36.Width = 55;
+            // 
+            // gridColumn37
+            // 
+            gridColumn37.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn37.AppearanceCell.Options.UseFont = true;
+            gridColumn37.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn37.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn37.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn37.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn37.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn37.AppearanceHeader.Options.UseFont = true;
+            gridColumn37.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn37.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn37.Caption = "Mã học phần";
+            gridColumn37.FieldName = "Mahp";
+            gridColumn37.MinWidth = 25;
+            gridColumn37.Name = "gridColumn37";
+            gridColumn37.Visible = true;
+            gridColumn37.VisibleIndex = 1;
+            gridColumn37.Width = 108;
+            // 
+            // gridColumn38
+            // 
+            gridColumn38.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn38.AppearanceCell.Options.UseFont = true;
+            gridColumn38.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn38.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn38.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn38.AppearanceHeader.Options.UseFont = true;
+            gridColumn38.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn38.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn38.Caption = "Tên môn học/học phần";
+            gridColumn38.FieldName = "Tenhp";
+            gridColumn38.MinWidth = 25;
+            gridColumn38.Name = "gridColumn38";
+            gridColumn38.Visible = true;
+            gridColumn38.VisibleIndex = 2;
+            gridColumn38.Width = 284;
+            // 
+            // gridColumn39
+            // 
+            gridColumn39.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn39.AppearanceCell.Options.UseFont = true;
+            gridColumn39.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn39.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn39.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn39.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn39.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn39.AppearanceHeader.Options.UseFont = true;
+            gridColumn39.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn39.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn39.Caption = "Tín chỉ";
+            gridColumn39.FieldName = "tc";
+            gridColumn39.MinWidth = 25;
+            gridColumn39.Name = "gridColumn39";
+            gridColumn39.Visible = true;
+            gridColumn39.VisibleIndex = 3;
+            gridColumn39.Width = 60;
+            // 
+            // gridColumn40
+            // 
+            gridColumn40.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn40.AppearanceCell.Options.UseFont = true;
+            gridColumn40.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn40.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn40.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn40.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn40.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn40.AppearanceHeader.Options.UseFont = true;
+            gridColumn40.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn40.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn40.Caption = "Bắt buộc";
+            gridColumn40.FieldName = "bb";
+            gridColumn40.MinWidth = 25;
+            gridColumn40.Name = "gridColumn40";
+            gridColumn40.Visible = true;
+            gridColumn40.VisibleIndex = 4;
+            gridColumn40.Width = 86;
+            // 
+            // gridColumn41
+            // 
+            gridColumn41.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn41.AppearanceCell.Options.UseFont = true;
+            gridColumn41.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn41.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn41.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn41.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            gridColumn41.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn41.AppearanceHeader.Options.UseFont = true;
+            gridColumn41.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn41.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn41.Caption = "Đăng ký";
+            gridColumn41.ColumnEdit = repositoryItemButtonEdit1;
+            gridColumn41.FieldName = "dk";
+            gridColumn41.MinWidth = 25;
+            gridColumn41.Name = "gridColumn41";
+            gridColumn41.OptionsEditForm.Caption = "Đăng ký";
+            gridColumn41.Visible = true;
+            gridColumn41.VisibleIndex = 5;
+            gridColumn41.Width = 94;
+            // 
+            // repositoryItemButtonEdit1
+            // 
+            repositoryItemButtonEdit1.AutoHeight = false;
+            repositoryItemButtonEdit1.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "Đăng ký", -1, true, true, false, editorButtonImageOptions1, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "Đănng ký học phần này", null, null, DevExpress.Utils.ToolTipAnchor.Default) });
+            repositoryItemButtonEdit1.ButtonsStyle = DevExpress.XtraEditors.Controls.BorderStyles.Simple;
+            repositoryItemButtonEdit1.Name = "repositoryItemButtonEdit1";
+            repositoryItemButtonEdit1.NullText = "Đăng ký";
+            repositoryItemButtonEdit1.Click += repositoryItemButtonEdit1_Click_1;
+            // 
+            // repositoryItemButtonEdit3
+            // 
+            repositoryItemButtonEdit3.AdvancedModeOptions.Label = "Đăng ký";
+            repositoryItemButtonEdit3.Appearance.BackColor = System.Drawing.Color.Silver;
+            repositoryItemButtonEdit3.Appearance.BorderColor = System.Drawing.Color.Black;
+            repositoryItemButtonEdit3.Appearance.Options.UseBackColor = true;
+            repositoryItemButtonEdit3.Appearance.Options.UseBorderColor = true;
+            repositoryItemButtonEdit3.AppearanceFocused.BackColor = System.Drawing.Color.Silver;
+            repositoryItemButtonEdit3.AppearanceFocused.BorderColor = System.Drawing.Color.Black;
+            repositoryItemButtonEdit3.AppearanceFocused.Options.UseBackColor = true;
+            repositoryItemButtonEdit3.AppearanceFocused.Options.UseBorderColor = true;
+            repositoryItemButtonEdit3.AppearanceReadOnly.BackColor = System.Drawing.Color.Silver;
+            repositoryItemButtonEdit3.AppearanceReadOnly.BorderColor = System.Drawing.Color.Black;
+            repositoryItemButtonEdit3.AppearanceReadOnly.Options.UseBackColor = true;
+            repositoryItemButtonEdit3.AppearanceReadOnly.Options.UseBorderColor = true;
+            repositoryItemButtonEdit3.AutoHeight = false;
+            repositoryItemButtonEdit3.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Ellipsis, "Đăng ký", -1, true, true, false, editorButtonImageOptions2, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", null, null, DevExpress.Utils.ToolTipAnchor.Default) });
+            repositoryItemButtonEdit3.ButtonsStyle = DevExpress.XtraEditors.Controls.BorderStyles.Simple;
+            repositoryItemButtonEdit3.Name = "repositoryItemButtonEdit3";
+            repositoryItemButtonEdit3.NullText = "Đăng ký";
+            // 
+            // labelControl85
+            // 
+            labelControl85.Appearance.Font = new System.Drawing.Font("Times New Roman", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl85.Appearance.Options.UseFont = true;
+            labelControl85.Location = new System.Drawing.Point(33, 261);
+            labelControl85.Name = "labelControl85";
+            labelControl85.Size = new System.Drawing.Size(152, 20);
+            labelControl85.TabIndex = 6;
+            labelControl85.Text = "Lớp HP đã đăng ký";
+            // 
+            // gridControl8
+            // 
+            gridControl8.Location = new System.Drawing.Point(3, 287);
+            gridControl8.MainView = gridView7;
+            gridControl8.Name = "gridControl8";
+            gridControl8.Size = new System.Drawing.Size(1050, 413);
+            gridControl8.TabIndex = 5;
+            gridControl8.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView7 });
+            // 
+            // gridView7
+            // 
+            gridView7.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] { gridColumn30, gridColumn31, gridColumn32, gridColumn33, gridColumn34, gridColumn35 });
+            gridView7.GridControl = gridControl8;
+            gridView7.Name = "gridView7";
+            gridView7.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn30
+            // 
+            gridColumn30.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn30.AppearanceCell.Options.UseFont = true;
+            gridColumn30.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn30.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn30.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn30.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn30.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn30.AppearanceHeader.Options.UseFont = true;
+            gridColumn30.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn30.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn30.Caption = "Mã học phần";
+            gridColumn30.FieldName = "Mahp";
+            gridColumn30.MinWidth = 25;
+            gridColumn30.Name = "gridColumn30";
+            gridColumn30.Visible = true;
+            gridColumn30.VisibleIndex = 1;
+            gridColumn30.Width = 151;
+            // 
+            // gridColumn31
+            // 
+            gridColumn31.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn31.AppearanceCell.Options.UseFont = true;
+            gridColumn31.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn31.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn31.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn31.AppearanceHeader.Options.UseFont = true;
+            gridColumn31.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn31.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn31.Caption = "Tên môn học/học phần";
+            gridColumn31.FieldName = "Tenhp";
+            gridColumn31.MinWidth = 25;
+            gridColumn31.Name = "gridColumn31";
+            gridColumn31.Visible = true;
+            gridColumn31.VisibleIndex = 2;
+            gridColumn31.Width = 340;
+            // 
+            // gridColumn32
+            // 
+            gridColumn32.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn32.AppearanceCell.Options.UseFont = true;
+            gridColumn32.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn32.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn32.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn32.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn32.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn32.AppearanceHeader.Options.UseFont = true;
+            gridColumn32.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn32.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn32.Caption = "Lớp dự kiến";
+            gridColumn32.FieldName = "lopdk";
+            gridColumn32.MinWidth = 25;
+            gridColumn32.Name = "gridColumn32";
+            gridColumn32.Visible = true;
+            gridColumn32.VisibleIndex = 3;
+            gridColumn32.Width = 134;
+            // 
+            // gridColumn33
+            // 
+            gridColumn33.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn33.AppearanceCell.Options.UseFont = true;
+            gridColumn33.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn33.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn33.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn33.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn33.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn33.AppearanceHeader.Options.UseFont = true;
+            gridColumn33.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn33.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn33.Caption = "Tín chỉ";
+            gridColumn33.FieldName = "tc";
+            gridColumn33.MinWidth = 25;
+            gridColumn33.Name = "gridColumn33";
+            gridColumn33.Visible = true;
+            gridColumn33.VisibleIndex = 4;
+            gridColumn33.Width = 67;
+            // 
+            // gridColumn34
+            // 
+            gridColumn34.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn34.AppearanceCell.Options.UseFont = true;
+            gridColumn34.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn34.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn34.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn34.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn34.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn34.AppearanceHeader.Options.UseFont = true;
+            gridColumn34.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn34.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn34.Caption = "STT";
+            gridColumn34.FieldName = "STT";
+            gridColumn34.MinWidth = 25;
+            gridColumn34.Name = "gridColumn34";
+            gridColumn34.Visible = true;
+            gridColumn34.VisibleIndex = 0;
+            gridColumn34.Width = 67;
+            // 
+            // gridColumn35
+            // 
+            gridColumn35.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn35.AppearanceCell.Options.UseFont = true;
+            gridColumn35.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn35.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn35.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn35.AppearanceHeader.Options.UseFont = true;
+            gridColumn35.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn35.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn35.Caption = "Giảng viên";
+            gridColumn35.FieldName = "gv";
+            gridColumn35.MinWidth = 25;
+            gridColumn35.Name = "gridColumn35";
+            gridColumn35.Visible = true;
+            gridColumn35.VisibleIndex = 5;
+            gridColumn35.Width = 261;
+            // 
+            // groupControl12
+            // 
+            groupControl12.Controls.Add(labelControl81);
+            groupControl12.Controls.Add(labelControl82);
+            groupControl12.Controls.Add(labelControl83);
+            groupControl12.Controls.Add(checkEdit7);
+            groupControl12.Controls.Add(checkEdit8);
+            groupControl12.Controls.Add(checkEdit9);
+            groupControl12.Controls.Add(labelControl84);
+            groupControl12.Location = new System.Drawing.Point(3, 3);
+            groupControl12.Name = "groupControl12";
+            groupControl12.Size = new System.Drawing.Size(1050, 221);
+            groupControl12.TabIndex = 2;
+            groupControl12.Text = "Đăng ký học phần";
+            // 
+            // labelControl81
+            // 
+            labelControl81.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl81.Appearance.Options.UseFont = true;
+            labelControl81.Location = new System.Drawing.Point(263, 56);
+            labelControl81.Name = "labelControl81";
+            labelControl81.Size = new System.Drawing.Size(78, 17);
+            labelControl81.TabIndex = 9;
+            labelControl81.Text = "Tên ngành: ";
+            // 
+            // labelControl82
+            // 
+            labelControl82.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl82.Appearance.Options.UseFont = true;
+            labelControl82.Location = new System.Drawing.Point(658, 56);
+            labelControl82.Name = "labelControl82";
+            labelControl82.Size = new System.Drawing.Size(9, 17);
+            labelControl82.TabIndex = 8;
+            labelControl82.Text = "_";
+            // 
+            // labelControl83
+            // 
+            labelControl83.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelControl83.Appearance.Options.UseFont = true;
+            labelControl83.Location = new System.Drawing.Point(601, 54);
+            labelControl83.Name = "labelControl83";
+            labelControl83.Size = new System.Drawing.Size(52, 17);
+            labelControl83.TabIndex = 7;
+            labelControl83.Text = "Kì học :";
+            // 
+            // checkEdit7
+            // 
+            checkEdit7.Location = new System.Drawing.Point(817, 164);
+            checkEdit7.Name = "checkEdit7";
+            checkEdit7.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            checkEdit7.Properties.Appearance.Options.UseFont = true;
+            checkEdit7.Properties.Caption = "Học cải thiện";
+            checkEdit7.Size = new System.Drawing.Size(118, 24);
+            checkEdit7.TabIndex = 6;
+            // 
+            // checkEdit8
+            // 
+            checkEdit8.Location = new System.Drawing.Point(817, 122);
+            checkEdit8.Name = "checkEdit8";
+            checkEdit8.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            checkEdit8.Properties.Appearance.Options.UseFont = true;
+            checkEdit8.Properties.Caption = "Học lại";
+            checkEdit8.Size = new System.Drawing.Size(83, 24);
+            checkEdit8.TabIndex = 5;
+            // 
+            // checkEdit9
+            // 
+            checkEdit9.Location = new System.Drawing.Point(817, 83);
+            checkEdit9.Name = "checkEdit9";
+            checkEdit9.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            checkEdit9.Properties.Appearance.Options.UseFont = true;
+            checkEdit9.Properties.Caption = "Học mới";
+            checkEdit9.Size = new System.Drawing.Size(118, 24);
+            checkEdit9.TabIndex = 4;
+            // 
+            // labelControl84
+            // 
+            labelControl84.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelControl84.Appearance.Options.UseFont = true;
+            labelControl84.Location = new System.Drawing.Point(30, 54);
+            labelControl84.Name = "labelControl84";
+            labelControl84.Size = new System.Drawing.Size(74, 17);
+            labelControl84.TabIndex = 2;
+            labelControl84.Text = "Mã ngành :";
+            // 
+            // navigationPage3
+            // 
+            navigationPage3.Caption = "navigationPage5";
+            navigationPage3.Controls.Add(labelControl75);
+            navigationPage3.Controls.Add(gridControl6);
+            navigationPage3.Controls.Add(labelControl76);
+            navigationPage3.Controls.Add(gridControl7);
+            navigationPage3.Controls.Add(groupControl11);
+            navigationPage3.Name = "navigationPage3";
+            navigationPage3.Size = new System.Drawing.Size(1839, 965);
+            // 
+            // labelControl75
+            // 
+            labelControl75.Appearance.Font = new System.Drawing.Font("Times New Roman", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl75.Appearance.Options.UseFont = true;
+            labelControl75.Location = new System.Drawing.Point(33, 268);
+            labelControl75.Name = "labelControl75";
+            labelControl75.Size = new System.Drawing.Size(289, 20);
+            labelControl75.TabIndex = 4;
+            labelControl75.Text = "Lớp HP đã đăng ký trong học kỳ này\r\n";
+            // 
+            // gridControl6
+            // 
+            gridControl6.Location = new System.Drawing.Point(3, 294);
+            gridControl6.MainView = gridView5;
+            gridControl6.Name = "gridControl6";
+            gridControl6.Size = new System.Drawing.Size(1050, 413);
+            gridControl6.TabIndex = 3;
+            gridControl6.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView5 });
+            // 
+            // gridView5
+            // 
+            gridView5.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] { gridColumn18, gridColumn19, gridColumn20, gridColumn21, gridColumn22, gridColumn23 });
+            gridView5.GridControl = gridControl6;
+            gridView5.Name = "gridView5";
+            gridView5.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn18
+            // 
+            gridColumn18.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn18.AppearanceCell.Options.UseFont = true;
+            gridColumn18.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn18.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn18.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn18.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn18.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn18.AppearanceHeader.Options.UseFont = true;
+            gridColumn18.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn18.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn18.Caption = "Mã học phần";
+            gridColumn18.FieldName = "Mahp";
+            gridColumn18.MinWidth = 25;
+            gridColumn18.Name = "gridColumn18";
+            gridColumn18.Visible = true;
+            gridColumn18.VisibleIndex = 1;
+            gridColumn18.Width = 151;
+            // 
+            // gridColumn19
+            // 
+            gridColumn19.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn19.AppearanceCell.Options.UseFont = true;
+            gridColumn19.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn19.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn19.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn19.AppearanceHeader.Options.UseFont = true;
+            gridColumn19.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn19.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn19.Caption = "Tên môn học/học phần";
+            gridColumn19.FieldName = "Tenhp";
+            gridColumn19.MinWidth = 25;
+            gridColumn19.Name = "gridColumn19";
+            gridColumn19.Visible = true;
+            gridColumn19.VisibleIndex = 2;
+            gridColumn19.Width = 340;
+            // 
+            // gridColumn20
+            // 
+            gridColumn20.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn20.AppearanceCell.Options.UseFont = true;
+            gridColumn20.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn20.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn20.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn20.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn20.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn20.AppearanceHeader.Options.UseFont = true;
+            gridColumn20.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn20.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn20.Caption = "Lớp dự kiến";
+            gridColumn20.FieldName = "lopdk";
+            gridColumn20.MinWidth = 25;
+            gridColumn20.Name = "gridColumn20";
+            gridColumn20.Visible = true;
+            gridColumn20.VisibleIndex = 3;
+            gridColumn20.Width = 134;
+            // 
+            // gridColumn21
+            // 
+            gridColumn21.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn21.AppearanceCell.Options.UseFont = true;
+            gridColumn21.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn21.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn21.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn21.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn21.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn21.AppearanceHeader.Options.UseFont = true;
+            gridColumn21.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn21.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn21.Caption = "Tín chỉ";
+            gridColumn21.FieldName = "tc";
+            gridColumn21.MinWidth = 25;
+            gridColumn21.Name = "gridColumn21";
+            gridColumn21.Visible = true;
+            gridColumn21.VisibleIndex = 4;
+            gridColumn21.Width = 67;
+            // 
+            // gridColumn22
+            // 
+            gridColumn22.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn22.AppearanceCell.Options.UseFont = true;
+            gridColumn22.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn22.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn22.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn22.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn22.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn22.AppearanceHeader.Options.UseFont = true;
+            gridColumn22.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn22.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn22.Caption = "STT";
+            gridColumn22.FieldName = "STT";
+            gridColumn22.MinWidth = 25;
+            gridColumn22.Name = "gridColumn22";
+            gridColumn22.Visible = true;
+            gridColumn22.VisibleIndex = 0;
+            gridColumn22.Width = 67;
+            // 
+            // gridColumn23
+            // 
+            gridColumn23.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn23.AppearanceCell.Options.UseFont = true;
+            gridColumn23.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn23.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn23.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn23.AppearanceHeader.Options.UseFont = true;
+            gridColumn23.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn23.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn23.Caption = "Giảng viên";
+            gridColumn23.FieldName = "gv";
+            gridColumn23.MinWidth = 25;
+            gridColumn23.Name = "gridColumn23";
+            gridColumn23.Visible = true;
+            gridColumn23.VisibleIndex = 5;
+            gridColumn23.Width = 261;
+            // 
+            // labelControl76
+            // 
+            labelControl76.Appearance.Font = new System.Drawing.Font("Times New Roman", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl76.Appearance.Options.UseFont = true;
+            labelControl76.Location = new System.Drawing.Point(1075, 18);
+            labelControl76.Name = "labelControl76";
+            labelControl76.Size = new System.Drawing.Size(263, 19);
+            labelControl76.TabIndex = 2;
+            labelControl76.Text = "Môn học/học phần đang chờ đăng ký";
+            // 
+            // gridControl7
+            // 
+            gridControl7.Location = new System.Drawing.Point(1059, 43);
+            gridControl7.MainView = gridView6;
+            gridControl7.Name = "gridControl7";
+            gridControl7.RepositoryItems.AddRange(new DevExpress.XtraEditors.Repository.RepositoryItem[] { repositoryItemButtonEdit2 });
+            gridControl7.Size = new System.Drawing.Size(755, 664);
+            gridControl7.TabIndex = 1;
+            gridControl7.ViewCollection.AddRange(new DevExpress.XtraGrid.Views.Base.BaseView[] { gridView6 });
+            // 
+            // gridView6
+            // 
+            gridView6.Columns.AddRange(new DevExpress.XtraGrid.Columns.GridColumn[] { gridColumn24, gridColumn25, gridColumn26, gridColumn27, gridColumn28, gridColumn29 });
+            gridView6.GridControl = gridControl7;
+            gridView6.Name = "gridView6";
+            gridView6.OptionsView.ShowGroupPanel = false;
+            // 
+            // gridColumn24
+            // 
+            gridColumn24.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn24.AppearanceCell.Options.UseFont = true;
+            gridColumn24.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn24.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn24.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn24.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn24.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn24.AppearanceHeader.Options.UseFont = true;
+            gridColumn24.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn24.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn24.FieldName = "STT";
+            gridColumn24.MinWidth = 25;
+            gridColumn24.Name = "gridColumn24";
+            gridColumn24.Visible = true;
+            gridColumn24.VisibleIndex = 0;
+            gridColumn24.Width = 55;
+            // 
+            // gridColumn25
+            // 
+            gridColumn25.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn25.AppearanceCell.Options.UseFont = true;
+            gridColumn25.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn25.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn25.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn25.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn25.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn25.AppearanceHeader.Options.UseFont = true;
+            gridColumn25.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn25.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn25.Caption = "Mã học phần";
+            gridColumn25.FieldName = "Mahp";
+            gridColumn25.MinWidth = 25;
+            gridColumn25.Name = "gridColumn25";
+            gridColumn25.Visible = true;
+            gridColumn25.VisibleIndex = 1;
+            gridColumn25.Width = 108;
+            // 
+            // gridColumn26
+            // 
+            gridColumn26.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn26.AppearanceCell.Options.UseFont = true;
+            gridColumn26.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn26.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn26.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn26.AppearanceHeader.Options.UseFont = true;
+            gridColumn26.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn26.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn26.Caption = "Tên môn học/học phần";
+            gridColumn26.FieldName = "Tenhp";
+            gridColumn26.MinWidth = 25;
+            gridColumn26.Name = "gridColumn26";
+            gridColumn26.Visible = true;
+            gridColumn26.VisibleIndex = 2;
+            gridColumn26.Width = 284;
+            // 
+            // gridColumn27
+            // 
+            gridColumn27.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn27.AppearanceCell.Options.UseFont = true;
+            gridColumn27.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn27.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn27.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn27.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn27.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn27.AppearanceHeader.Options.UseFont = true;
+            gridColumn27.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn27.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn27.Caption = "Tín chỉ";
+            gridColumn27.FieldName = "tc";
+            gridColumn27.MinWidth = 25;
+            gridColumn27.Name = "gridColumn27";
+            gridColumn27.Visible = true;
+            gridColumn27.VisibleIndex = 3;
+            gridColumn27.Width = 60;
+            // 
+            // gridColumn28
+            // 
+            gridColumn28.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold);
+            gridColumn28.AppearanceCell.Options.UseFont = true;
+            gridColumn28.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn28.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn28.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn28.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            gridColumn28.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn28.AppearanceHeader.Options.UseFont = true;
+            gridColumn28.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn28.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn28.Caption = "Bắt buộc";
+            gridColumn28.FieldName = "bb";
+            gridColumn28.MinWidth = 25;
+            gridColumn28.Name = "gridColumn28";
+            gridColumn28.Visible = true;
+            gridColumn28.VisibleIndex = 4;
+            gridColumn28.Width = 86;
+            // 
+            // gridColumn29
+            // 
+            gridColumn29.AppearanceCell.Font = new System.Drawing.Font("Times New Roman", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            gridColumn29.AppearanceCell.Options.UseFont = true;
+            gridColumn29.AppearanceCell.Options.UseTextOptions = true;
+            gridColumn29.AppearanceCell.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn29.AppearanceHeader.BackColor = System.Drawing.Color.DarkCyan;
+            gridColumn29.AppearanceHeader.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 0);
+            gridColumn29.AppearanceHeader.Options.UseBackColor = true;
+            gridColumn29.AppearanceHeader.Options.UseFont = true;
+            gridColumn29.AppearanceHeader.Options.UseTextOptions = true;
+            gridColumn29.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
+            gridColumn29.Caption = "Đăng ký";
+            gridColumn29.ColumnEdit = repositoryItemButtonEdit2;
+            gridColumn29.FieldName = "dk";
+            gridColumn29.MinWidth = 25;
+            gridColumn29.Name = "gridColumn29";
+            gridColumn29.OptionsEditForm.Caption = "Đăng ký";
+            gridColumn29.Visible = true;
+            gridColumn29.VisibleIndex = 5;
+            gridColumn29.Width = 94;
+            // 
+            // repositoryItemButtonEdit2
+            // 
+            repositoryItemButtonEdit2.AdvancedModeOptions.Label = "Đăng ký";
+            repositoryItemButtonEdit2.Appearance.BackColor = System.Drawing.Color.Silver;
+            repositoryItemButtonEdit2.Appearance.BorderColor = System.Drawing.Color.Black;
+            repositoryItemButtonEdit2.Appearance.Options.UseBackColor = true;
+            repositoryItemButtonEdit2.Appearance.Options.UseBorderColor = true;
+            repositoryItemButtonEdit2.AppearanceFocused.BackColor = System.Drawing.Color.Silver;
+            repositoryItemButtonEdit2.AppearanceFocused.BorderColor = System.Drawing.Color.Black;
+            repositoryItemButtonEdit2.AppearanceFocused.Options.UseBackColor = true;
+            repositoryItemButtonEdit2.AppearanceFocused.Options.UseBorderColor = true;
+            repositoryItemButtonEdit2.AppearanceReadOnly.BackColor = System.Drawing.Color.Silver;
+            repositoryItemButtonEdit2.AppearanceReadOnly.BorderColor = System.Drawing.Color.Black;
+            repositoryItemButtonEdit2.AppearanceReadOnly.Options.UseBackColor = true;
+            repositoryItemButtonEdit2.AppearanceReadOnly.Options.UseBorderColor = true;
+            repositoryItemButtonEdit2.AutoHeight = false;
+            repositoryItemButtonEdit2.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Ellipsis, "Đăng ký", -1, true, true, false, editorButtonImageOptions3, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", null, null, DevExpress.Utils.ToolTipAnchor.Default) });
+            repositoryItemButtonEdit2.ButtonsStyle = DevExpress.XtraEditors.Controls.BorderStyles.Simple;
+            repositoryItemButtonEdit2.Name = "repositoryItemButtonEdit2";
+            repositoryItemButtonEdit2.NullText = "Đăng ký";
+            // 
+            // groupControl11
+            // 
+            groupControl11.Controls.Add(labelControl77);
+            groupControl11.Controls.Add(labelControl78);
+            groupControl11.Controls.Add(labelControl79);
+            groupControl11.Controls.Add(checkEdit4);
+            groupControl11.Controls.Add(checkEdit5);
+            groupControl11.Controls.Add(checkEdit6);
+            groupControl11.Controls.Add(labelControl80);
+            groupControl11.Location = new System.Drawing.Point(3, 3);
+            groupControl11.Name = "groupControl11";
+            groupControl11.Size = new System.Drawing.Size(1050, 221);
+            groupControl11.TabIndex = 0;
+            groupControl11.Text = "Đăng ký học phần";
+            // 
+            // labelControl77
+            // 
+            labelControl77.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, 163);
+            labelControl77.Appearance.Options.UseFont = true;
+            labelControl77.Location = new System.Drawing.Point(263, 56);
+            labelControl77.Name = "labelControl77";
+            labelControl77.Size = new System.Drawing.Size(78, 17);
+            labelControl77.TabIndex = 9;
+            labelControl77.Text = "Tên ngành: ";
+            // 
+            // labelControl78
+            // 
+            labelControl78.Location = new System.Drawing.Point(658, 56);
+            labelControl78.Name = "labelControl78";
+            labelControl78.Size = new System.Drawing.Size(8, 16);
+            labelControl78.TabIndex = 8;
+            labelControl78.Text = "_";
+            // 
+            // labelControl79
+            // 
+            labelControl79.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelControl79.Appearance.Options.UseFont = true;
+            labelControl79.Location = new System.Drawing.Point(601, 54);
+            labelControl79.Name = "labelControl79";
+            labelControl79.Size = new System.Drawing.Size(52, 17);
+            labelControl79.TabIndex = 7;
+            labelControl79.Text = "Kì học :";
+            // 
+            // checkEdit4
+            // 
+            checkEdit4.Location = new System.Drawing.Point(817, 164);
+            checkEdit4.Name = "checkEdit4";
+            checkEdit4.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            checkEdit4.Properties.Appearance.Options.UseFont = true;
+            checkEdit4.Properties.Caption = "Học cải thiện";
+            checkEdit4.Size = new System.Drawing.Size(118, 24);
+            checkEdit4.TabIndex = 6;
+            // 
+            // checkEdit5
+            // 
+            checkEdit5.Location = new System.Drawing.Point(817, 122);
+            checkEdit5.Name = "checkEdit5";
+            checkEdit5.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            checkEdit5.Properties.Appearance.Options.UseFont = true;
+            checkEdit5.Properties.Caption = "Học lại";
+            checkEdit5.Size = new System.Drawing.Size(83, 24);
+            checkEdit5.TabIndex = 5;
+            // 
+            // checkEdit6
+            // 
+            checkEdit6.Location = new System.Drawing.Point(817, 83);
+            checkEdit6.Name = "checkEdit6";
+            checkEdit6.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            checkEdit6.Properties.Appearance.Options.UseFont = true;
+            checkEdit6.Properties.Caption = "Học mới";
+            checkEdit6.Size = new System.Drawing.Size(118, 24);
+            checkEdit6.TabIndex = 4;
+            // 
+            // labelControl80
+            // 
+            labelControl80.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelControl80.Appearance.Options.UseFont = true;
+            labelControl80.Location = new System.Drawing.Point(30, 54);
+            labelControl80.Name = "labelControl80";
+            labelControl80.Size = new System.Drawing.Size(74, 17);
+            labelControl80.TabIndex = 2;
+            labelControl80.Text = "Mã ngành :";
             // 
             // pageDangKyThiLai
             // 
@@ -2084,13 +3282,13 @@
             // 
             acElementUpdateTT.Name = "acElementUpdateTT";
             acElementUpdateTT.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            acElementUpdateTT.Text = "      Đề xuất cập nhật thông tin";
+            acElementUpdateTT.Text = "      Thông tin chi tiết";
             // 
             // acElementThongBaoNhacNho
             // 
             acElementThongBaoNhacNho.Name = "acElementThongBaoNhacNho";
             acElementThongBaoNhacNho.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
-            acElementThongBaoNhacNho.Text = "      Thông báo & Nhắc nhở";
+            acElementThongBaoNhacNho.Text = "      Đề xuất cập nhật thông tin";
             // 
             // accordionControlElement3
             // 
@@ -2132,6 +3330,7 @@
             // accordionControlElement4
             // 
             accordionControlElement4.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] { acElementCTKhung, acElementDangKyHocPhan, acElementDKThiLai });
+            accordionControlElement4.Expanded = true;
             accordionControlElement4.Name = "accordionControlElement4";
             accordionControlElement4.Text = "Đăng ký học phần";
             // 
@@ -2310,14 +3509,51 @@
             groupControl7.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureEdit2.Properties).EndInit();
             pageKQHT.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)xyDiagram2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)series3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)lineSeriesView2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)series4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)chartControl3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridControl4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridView3).EndInit();
             ((System.ComponentModel.ISupportInitialize)gridControl2).EndInit();
             ((System.ComponentModel.ISupportInitialize)bandedGridView2).EndInit();
             ((System.ComponentModel.ISupportInitialize)groupControl5).EndInit();
             groupControl5.ResumeLayout(false);
             groupControl5.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).EndInit();
+            pageLichHoc.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)schedulerControl1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)schedulerDataStorage1).EndInit();
+            pageDangKyHocPhan.ResumeLayout(false);
+            pageDangKyHocPhan.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)gridControl9).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridView8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)repositoryItemButtonEdit1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)repositoryItemButtonEdit3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridControl8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridView7).EndInit();
+            ((System.ComponentModel.ISupportInitialize)groupControl12).EndInit();
+            groupControl12.ResumeLayout(false);
+            groupControl12.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)checkEdit7.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit8.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit9.Properties).EndInit();
+            navigationPage3.ResumeLayout(false);
+            navigationPage3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)gridControl6).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridView5).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridControl7).EndInit();
+            ((System.ComponentModel.ISupportInitialize)gridView6).EndInit();
+            ((System.ComponentModel.ISupportInitialize)repositoryItemButtonEdit2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)groupControl11).EndInit();
+            groupControl11.ResumeLayout(false);
+            groupControl11.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)checkEdit4.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit5.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)checkEdit6.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)explicitUnitOfWork1).EndInit();
             ((System.ComponentModel.ISupportInitialize)accordionControl1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)behaviorManager1).EndInit();
             ResumeLayout(false);
         }
 
@@ -2334,7 +3570,7 @@
         private DevExpress.XtraBars.Navigation.NavigationPage pageChuongTrinhKhung;
         private DevExpress.XtraEditors.GroupControl groupControl1;
         private DevExpress.XtraEditors.LabelControl labelControl19;
-        private DevExpress.XtraEditors.LabelControl labelControl18;
+        private DevExpress.XtraEditors.LabelControl LABk;
         private DevExpress.XtraEditors.LabelControl labelControl10;
         private DevExpress.XtraEditors.LabelControl labLOP;
         private DevExpress.XtraEditors.LabelControl labQQ;
@@ -2408,18 +3644,14 @@
         private DevExpress.XtraBars.Navigation.AccordionControlElement acElementDuAnKhac;
         private DevExpress.XtraGrid.GridControl gridControl2;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridView bandedGridView2;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand3;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn3;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn4;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn5;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn6;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand4;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn14;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn15;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand5;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn16;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn17;
-        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand6;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn7;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn8;
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn9;
@@ -2429,14 +3661,13 @@
         private DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn bandedGridColumn13;
         private DevExpress.XtraEditors.GroupControl groupControl5;
         private DevExpress.XtraEditors.SimpleButton simpleButton4;
-        private DevExpress.XtraEditors.LabelControl labelControl7;
+        private DevExpress.XtraEditors.LabelControl lbXepLoaiTL;
         private DevExpress.XtraEditors.LabelControl labelControl2;
-        private DevExpress.XtraEditors.ComboBoxEdit comboBoxEdit1;
-        private DevExpress.XtraEditors.LabelControl labelControl3;
-        private DevExpress.XtraEditors.LabelControl labelControl5;
-        private DevExpress.XtraEditors.LabelControl labelControl4;
-        private DevExpress.XtraEditors.LabelControl labelControl9;
-        private DevExpress.XtraEditors.LabelControl labelControl31;
+        private DevExpress.XtraEditors.LabelControl lbXepLoaiHK;
+        private DevExpress.XtraEditors.LabelControl lbDiemTBTL4;
+        private DevExpress.XtraEditors.LabelControl lbDiemTBTL;
+        private DevExpress.XtraEditors.LabelControl lbDiemTBHK4;
+        private DevExpress.XtraEditors.LabelControl lbDiemTBHK;
         private DevExpress.XtraBars.Navigation.NavigationPage pageDangKyHocPhan;
         private DevExpress.XtraBars.Navigation.NavigationPage pageDangKyThiLai;
         private DevExpress.XtraBars.Navigation.NavigationPage pageTraCuuHocPhi;
@@ -2450,25 +3681,25 @@
         private DevExpress.XtraBars.Navigation.NavigationPage pageCLB;
         private DevExpress.XtraEditors.GroupControl groupControl6;
         private DevExpress.XtraEditors.LabelControl labMN;
-        private DevExpress.XtraEditors.LabelControl labelControl8;
-        private DevExpress.XtraEditors.LabelControl labelControl20;
+        private DevExpress.XtraEditors.LabelControl lbnganh;
+        private DevExpress.XtraEditors.LabelControl lbnk;
         private DevExpress.XtraEditors.PictureEdit pictureEdit2;
-        private DevExpress.XtraEditors.LabelControl labelControl42;
+        private DevExpress.XtraEditors.LabelControl lbtt;
         private DevExpress.XtraEditors.LabelControl labelControl32;
         private DevExpress.XtraEditors.LabelControl labelControl33;
-        private DevExpress.XtraEditors.LabelControl labelControl34;
-        private DevExpress.XtraEditors.LabelControl labelControl35;
-        private DevExpress.XtraEditors.LabelControl labelControl36;
-        private DevExpress.XtraEditors.LabelControl labelControl39;
-        private DevExpress.XtraEditors.LabelControl labelControl40;
-        private DevExpress.XtraEditors.LabelControl labelControl41;
+        private DevExpress.XtraEditors.LabelControl lbk;
+        private DevExpress.XtraEditors.LabelControl lbkhoa;
+        private DevExpress.XtraEditors.LabelControl lblop;
+        private DevExpress.XtraEditors.LabelControl lbgt;
+        private DevExpress.XtraEditors.LabelControl lbht;
+        private DevExpress.XtraEditors.LabelControl lbmsv;
         private System.Windows.Forms.Label label1;
         private DevExpress.XtraEditors.GroupControl groupControl7;
         private DevExpress.XtraEditors.LabelControl labelControl43;
         private DevExpress.XtraEditors.GroupControl groupControl8;
         private DevExpress.XtraEditors.LabelControl labelControl44;
-        private DevExpress.XtraEditors.LabelControl labelControl37;
-        private DevExpress.XtraEditors.LabelControl labelControl38;
+        private DevExpress.XtraEditors.LabelControl lbqq;
+        private DevExpress.XtraEditors.LabelControl lbns;
         private DevExpress.XtraEditors.LabelControl labelControl29;
         private DevExpress.XtraEditors.LabelControl labelControl28;
         private DevExpress.XtraEditors.LabelControl labelControl27;
@@ -2512,5 +3743,79 @@
         private DevExpress.XtraGrid.Columns.GridColumn gridColumn3;
         private DevExpress.XtraGrid.Columns.GridColumn gridColumn4;
         private DevExpress.XtraGrid.Columns.GridColumn gridColumn5;
+        private DevExpress.Utils.Behaviors.BehaviorManager behaviorManager1;
+        private DevExpress.XtraEditors.LabelControl labelControl86;
+        private DevExpress.XtraGrid.GridControl gridControl9;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView8;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn36;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn37;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn38;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn39;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn40;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn41;
+        private DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit repositoryItemButtonEdit3;
+        private DevExpress.XtraEditors.LabelControl labelControl85;
+        private DevExpress.XtraGrid.GridControl gridControl8;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView7;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn30;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn31;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn32;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn33;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn34;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn35;
+        private DevExpress.XtraEditors.GroupControl groupControl12;
+        private DevExpress.XtraEditors.LabelControl labelControl81;
+        private DevExpress.XtraEditors.LabelControl labelControl82;
+        private DevExpress.XtraEditors.LabelControl labelControl83;
+        private DevExpress.XtraEditors.CheckEdit checkEdit7;
+        private DevExpress.XtraEditors.CheckEdit checkEdit8;
+        private DevExpress.XtraEditors.CheckEdit checkEdit9;
+        private DevExpress.XtraEditors.LabelControl labelControl84;
+        private DevExpress.XtraBars.Navigation.NavigationPage navigationPage3;
+        private DevExpress.XtraEditors.LabelControl labelControl75;
+        private DevExpress.XtraGrid.GridControl gridControl6;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView5;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn18;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn19;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn20;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn21;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn22;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn23;
+        private DevExpress.XtraEditors.LabelControl labelControl76;
+        private DevExpress.XtraGrid.GridControl gridControl7;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView6;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn24;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn25;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn26;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn27;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn28;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn29;
+        private DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit repositoryItemButtonEdit2;
+        private DevExpress.XtraEditors.GroupControl groupControl11;
+        private DevExpress.XtraEditors.LabelControl labelControl77;
+        private DevExpress.XtraEditors.LabelControl labelControl78;
+        private DevExpress.XtraEditors.LabelControl labelControl79;
+        private DevExpress.XtraEditors.CheckEdit checkEdit4;
+        private DevExpress.XtraEditors.CheckEdit checkEdit5;
+        private DevExpress.XtraEditors.CheckEdit checkEdit6;
+        private DevExpress.XtraEditors.LabelControl labelControl80;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand3;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand4;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand5;
+        private DevExpress.XtraGrid.Views.BandedGrid.GridBand gridBand6;
+        private System.Windows.Forms.ComboBox cboHocKy;
+        private DevExpress.XtraGrid.GridControl gridControl4;
+        private DevExpress.XtraGrid.Views.Grid.GridView gridView3;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn6;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn7;
+        private DevExpress.XtraGrid.Columns.GridColumn gridColumn8;
+        private DevExpress.XtraEditors.LabelControl labelControl4;
+        private DevExpress.XtraEditors.SimpleButton simpleButton8;
+        private DevExpress.XtraEditors.SimpleButton simpleButton7;
+        private DevExpress.XtraEditors.LabelControl labelControl5;
+        private DevExpress.XtraCharts.ChartControl chartControl3;
+        private DevExpress.XtraEditors.Repository.RepositoryItemButtonEdit repositoryItemButtonEdit1;
+        private DevExpress.XtraScheduler.SchedulerControl schedulerControl1;
+        private DevExpress.XtraScheduler.SchedulerDataStorage schedulerDataStorage1;
     }
 }

@@ -22,6 +22,7 @@ namespace DA1N2
         {
             InitializeComponent();
         }
+        //Xác thực thông tin đăng nhập của người dùng nhập
         private int xacThuc(string username, string password)
         {
             isAuthenticated = 0;
@@ -73,46 +74,88 @@ namespace DA1N2
             }
             return isAuthenticated;
         }
+        //private void simpleButton1_Click(object sender, EventArgs e)
+        //{
+        //    int kqxt = 0;
+        //    string username = userIn.Text.Trim();
+        //    string password = passIn.Text;
+        //    if (username.Length == 0 || password.Length == 0)
+        //    {
+        //        MessageBox.Show("Trường tên đăng nhập và mật khẩu không được trống!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        //        return;
+        //    }
+        //    else
+        //    {
+        //        kqxt = xacThuc(username, password);
+        //        if (kqxt == 1)
+        //        {
+        //            //MessageBox.Show("Đúng");
+        //            if (toggleSwitch1.IsOn)
+        //            {
+        //                phienLV.RMBCode = username;
+        //                phienLV.RMBPass = password;
+        //            }
+        //            else
+        //            {
+        //                phienLV.RMBCode = null;
+        //                phienLV.RMBPass = null;
+        //            }
+
+        //            this.DialogResult = DialogResult.OK;
+        //            this.Close();
+        //        }
+        //        else if (kqxt == 0)
+        //        {
+        //            //MessageBox.Show("Tên đăng nhập hoặc mật khẩu không đúng!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        //            this.DialogResult = DialogResult.No;
+        //            this.Close();
+        //        }
+        //    }
+
+        //}
+        //Xử lý sự kiện khi click đăng nhập: Xác thực, nhớ tài khoản,..
         private void simpleButton1_Click(object sender, EventArgs e)
         {
             int kqxt = 0;
             string username = userIn.Text.Trim();
             string password = passIn.Text;
+
             if (username.Length == 0 || password.Length == 0)
             {
                 MessageBox.Show("Trường tên đăng nhập và mật khẩu không được trống!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            else
+
+            kqxt = xacThuc(username, password);
+            if (kqxt == 1)
             {
-                kqxt = xacThuc(username, password);
-                if (kqxt == 1)
+                if (toggleSwitch1.IsOn)
                 {
-                    //MessageBox.Show("Đúng");
-                    if (toggleSwitch1.IsOn)
-                    {
-                        phienLV.RMBCode = username;
-                        phienLV.RMBPass = password;
-                    }
-                    else
-                    {
-                        phienLV.RMBCode = null;
-                        phienLV.RMBPass = null;
-                    }
+                    Properties.Settings.Default.SavedUsername = username;
+                    Properties.Settings.Default.SavedPassword = Convert.ToBase64String(Encoding.UTF8.GetBytes(password));
+                    Properties.Settings.Default.RememberMe = true;
+                    Properties.Settings.Default.Save();
+                    phienLV.RMBType = typ.SelectedItem?.ToString();
+                }
+                else
+                {
+                    Properties.Settings.Default.SavedUsername = "";
+                    Properties.Settings.Default.SavedPassword = "";
+                    Properties.Settings.Default.RememberMe = false;
+                    Properties.Settings.Default.Save();
+                    phienLV.RMBType = null;
+                }
 
-                    this.DialogResult = DialogResult.OK;
-                    this.Close();
-                }
-                else if (kqxt == 0)
-                {
-                    //MessageBox.Show("Tên đăng nhập hoặc mật khẩu không đúng!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                    this.DialogResult = DialogResult.No;
-                    this.Close();
-                }
+                this.DialogResult = DialogResult.OK;
+                this.Close();
             }
-
+            else if (kqxt == 0)
+            {
+                this.DialogResult = DialogResult.No;
+                this.Close();
+            }
         }
-
+        //Logic ẩn hiển mật khkaaur
         private void checkEdit1_CheckedChanged(object sender, EventArgs e)
         {
             if (checkEdit1.Checked)
@@ -126,10 +169,29 @@ namespace DA1N2
         }
         private void typ_SelectedValueChanged(object sender, EventArgs e)
         {
-            if(typ.SelectedItem.ToString().Equals("Sinh viên"))
+            //if (typ.SelectedItem.ToString().Equals("Sinh viên"))
+            //{
+            //    userIn.Text = "22103100252";
+            //    passIn.Text = "Tan@0252";
+            //}
+        }
+
+        private void LoginForm_Load(object sender, EventArgs e)
+        {
+            passIn.Properties.PasswordChar = '*';
+            if (Properties.Settings.Default.RememberMe)
             {
-                userIn.Text = "22103100252";
-                passIn.Text = "Tan@0252";
+                userIn.Text = Properties.Settings.Default.SavedUsername;
+                passIn.Text = Encoding.UTF8.GetString(Convert.FromBase64String(Properties.Settings.Default.SavedPassword));
+                toggleSwitch1.IsOn = true;
+                if (!string.IsNullOrEmpty(phienLV.RMBType))
+                {
+                    typ.SelectedItem = phienLV.RMBType;
+                }
+            }
+            else
+            {
+                toggleSwitch1.IsOn = false;
             }
         }
     }

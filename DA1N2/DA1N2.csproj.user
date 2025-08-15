@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\prjDA\DA1N2\DA1N2\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="chiTieetPhucKhao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CircularPictureBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="editHSo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EditSVforSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormPK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormThongBao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="gvEditSv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="importDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="kiemTraKetNoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="kiemTraKetNoi.Designer.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="loadDing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="pheDuyetCuaBro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="themMoiSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ucPhucKhao.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="xoaSoSinhVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="formTestKN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="kiemTraKetNoi.resx">
+      <SubType>Code</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

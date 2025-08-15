@@ -3,15 +3,17 @@ using DevExpress.UserSkins;
 using DevExpress.XtraWaitForm;
 using System;
 using System.Collections.Generic;
+using System.Data.SqlClient;
 using System.Globalization;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-
+//By: NguyenDucHuy
 
 namespace DA1N2
 {
+
     internal static class Program
     {
         /// <summary>
@@ -20,15 +22,35 @@ namespace DA1N2
         [STAThread]
         static void Main()
         {
+            Application.SetHighDpiMode(HighDpiMode.SystemAware);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            
             CultureInfo culture = new CultureInfo("en-US");
             Thread.CurrentThread.CurrentCulture = culture;
             Thread.CurrentThread.CurrentUICulture = culture;
-
-            //Application.Run(new FormSV());
+            //kiểm tra kết nối mặc định, nếu kết nối không được thì mở form để người dunngf nhập chuỗi kết nối mới có  thể kết nối được thì mới  có thể tiếp tục
+            var formSplash = new kiemTraKetNoi();
+            Application.Run(formSplash);
+            if (!formSplash.IsConnected)
+            {
+                while (true)
+                {
+                    var nhapForm = new formTestKN();
+                    if (nhapForm.ShowDialog() == DialogResult.OK)
+                    {
+                        if (TestKetNoi(phienLV.ConnectionString))
+                            break;
+                    }
+                    else
+                    {
+                        MessageBox.Show("Không thể kết nối CSDL. Thoát chương trình.", "Lỗi kết nối", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        return;
+                    }
+                }
+            }
+            //khởi chạy form đăng nhập để xác thực tài khoản và phân quyền người dùng, nhớ tài khoản,.... Đây cũng là điểm neo khi đăng xuất ừ chương rình chính
             LoginForm loginForm = new LoginForm();
-
             do
             {
                 phienLV.IsLogoutRequested = false;
@@ -55,7 +77,7 @@ namespace DA1N2
                             {
                                 try
                                 {
-                                    Thread.Sleep(3000);
+                                    Thread.Sleep(6000);
                                 }
                                 catch (Exception ex)
                                 {
@@ -83,7 +105,7 @@ namespace DA1N2
                             {
                                 try
                                 {
-                                    Thread.Sleep(3000);
+                                    Thread.Sleep(6000);
                                 }
                                 catch (Exception ex)
                                 {
@@ -107,7 +129,7 @@ namespace DA1N2
                 }
                 else
                 {
-                    var cf = MessageBox.Show("Thoát khỏi chương trình?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                    var cf = MessageBox.Show("Thoát khỏi chương trình của TGF?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                     if (cf == DialogResult.Yes) break;
                     else
                     {
@@ -117,8 +139,26 @@ namespace DA1N2
                 }
             }
             while (phienLV.IsLogoutRequested);
-            //Giải phóng
+            //Giải phóng tài nguyên các kiểu
             loginForm.Dispose();
+
+            //hàm kiểm tra kết nối
+            static bool TestKetNoi(string connectionString)
+            {
+                try
+                {
+                    using (SqlConnection conn = new SqlConnection(connectionString))
+                    {
+                        conn.Open();
+                        return true;
+                    }
+                }
+                catch
+                {
+                    return false;
+                }
+            }
+
         }
     }
 }

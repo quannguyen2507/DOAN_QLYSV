@@ -83,7 +83,7 @@
             // 
             // passIn
             // 
-            passIn.EditValue = "LTKOanh010";
+            passIn.EditValue = "";
             passIn.Location = new System.Drawing.Point(56, 99);
             passIn.Name = "passIn";
             passIn.Size = new System.Drawing.Size(247, 22);
@@ -91,7 +91,7 @@
             // 
             // userIn
             // 
-            userIn.EditValue = "01027010";
+            userIn.EditValue = "";
             userIn.Location = new System.Drawing.Point(56, 45);
             userIn.Name = "userIn";
             userIn.Size = new System.Drawing.Size(424, 22);
@@ -102,7 +102,6 @@
             // 
             // checkEdit1
             // 
-            checkEdit1.EditValue = true;
             checkEdit1.Location = new System.Drawing.Point(312, 97);
             checkEdit1.Name = "checkEdit1";
             checkEdit1.Properties.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
@@ -121,6 +120,7 @@
             typ.Properties.Appearance.Options.UseFont = true;
             typ.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
             typ.Properties.Items.AddRange(new object[] { "Giảng viên", "Sinh viên" });
+            typ.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.DisableTextEditor;
             typ.Size = new System.Drawing.Size(98, 24);
             typ.TabIndex = 8;
             typ.SelectedValueChanged += typ_SelectedValueChanged;
@@ -175,6 +175,7 @@
             FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
             Name = "LoginForm";
             Text = "Trang đăng nhập";
+            Load += LoginForm_Load;
             ((System.ComponentModel.ISupportInitialize)passIn.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)userIn.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)checkEdit1.Properties).EndInit();

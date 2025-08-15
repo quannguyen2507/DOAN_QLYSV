@@ -29,12 +29,10 @@
         private void InitializeComponent()
         {
             labelControl1 = new DevExpress.XtraEditors.LabelControl();
-            labelControl2 = new DevExpress.XtraEditors.LabelControl();
-            labelControl3 = new DevExpress.XtraEditors.LabelControl();
+            labelMaSV = new DevExpress.XtraEditors.LabelControl();
+            labelHT = new DevExpress.XtraEditors.LabelControl();
             labelControl4 = new DevExpress.XtraEditors.LabelControl();
             comboBoxEdit1 = new DevExpress.XtraEditors.ComboBoxEdit();
-            textEdit1 = new DevExpress.XtraEditors.TextEdit();
-            textEdit2 = new DevExpress.XtraEditors.TextEdit();
             labelControl5 = new DevExpress.XtraEditors.LabelControl();
             labelControl6 = new DevExpress.XtraEditors.LabelControl();
             labelControl7 = new DevExpress.XtraEditors.LabelControl();
@@ -53,15 +51,16 @@
             radioButton1 = new System.Windows.Forms.RadioButton();
             radioButton2 = new System.Windows.Forms.RadioButton();
             memoEdit2 = new DevExpress.XtraEditors.MemoEdit();
+            txtEmail = new DevExpress.XtraEditors.TextEdit();
+            labelControl2 = new DevExpress.XtraEditors.LabelControl();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)textEdit1.Properties).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)textEdit2.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)memoEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)spinEdit1.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit2.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit3.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)spinEdit2.Properties).BeginInit();
             ((System.ComponentModel.ISupportInitialize)memoEdit2.Properties).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)txtEmail.Properties).BeginInit();
             SuspendLayout();
             // 
             // labelControl1
@@ -79,31 +78,31 @@
             labelControl1.TabIndex = 0;
             labelControl1.Text = "Phiếu Thông Tin Phúc Khảo\r\n";
             // 
-            // labelControl2
+            // labelMaSV
             // 
-            labelControl2.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl2.Appearance.Options.UseFont = true;
-            labelControl2.Location = new System.Drawing.Point(6, 67);
-            labelControl2.Name = "labelControl2";
-            labelControl2.Size = new System.Drawing.Size(90, 17);
-            labelControl2.TabIndex = 1;
-            labelControl2.Text = "Mã sinh viên:";
+            labelMaSV.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelMaSV.Appearance.Options.UseFont = true;
+            labelMaSV.Location = new System.Drawing.Point(102, 48);
+            labelMaSV.Name = "labelMaSV";
+            labelMaSV.Size = new System.Drawing.Size(90, 17);
+            labelMaSV.TabIndex = 1;
+            labelMaSV.Text = "Mã sinh viên:";
             // 
-            // labelControl3
+            // labelHT
             // 
-            labelControl3.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
-            labelControl3.Appearance.Options.UseFont = true;
-            labelControl3.Location = new System.Drawing.Point(27, 95);
-            labelControl3.Name = "labelControl3";
-            labelControl3.Size = new System.Drawing.Size(69, 17);
-            labelControl3.TabIndex = 2;
-            labelControl3.Text = "Họ và tên:";
+            labelHT.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelHT.Appearance.Options.UseFont = true;
+            labelHT.Location = new System.Drawing.Point(102, 71);
+            labelHT.Name = "labelHT";
+            labelHT.Size = new System.Drawing.Size(69, 17);
+            labelHT.TabIndex = 2;
+            labelHT.Text = "Họ và tên:";
             // 
             // labelControl4
             // 
             labelControl4.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
             labelControl4.Appearance.Options.UseFont = true;
-            labelControl4.Location = new System.Drawing.Point(33, 124);
+            labelControl4.Location = new System.Drawing.Point(102, 98);
             labelControl4.Name = "labelControl4";
             labelControl4.Size = new System.Drawing.Size(63, 17);
             labelControl4.TabIndex = 3;
@@ -111,25 +110,12 @@
             // 
             // comboBoxEdit1
             // 
-            comboBoxEdit1.Location = new System.Drawing.Point(102, 121);
+            comboBoxEdit1.Location = new System.Drawing.Point(171, 96);
             comboBoxEdit1.Name = "comboBoxEdit1";
             comboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
             comboBoxEdit1.Size = new System.Drawing.Size(231, 22);
             comboBoxEdit1.TabIndex = 4;
-            // 
-            // textEdit1
-            // 
-            textEdit1.Location = new System.Drawing.Point(102, 65);
-            textEdit1.Name = "textEdit1";
-            textEdit1.Size = new System.Drawing.Size(231, 22);
-            textEdit1.TabIndex = 5;
-            // 
-            // textEdit2
-            // 
-            textEdit2.Location = new System.Drawing.Point(102, 93);
-            textEdit2.Name = "textEdit2";
-            textEdit2.Size = new System.Drawing.Size(231, 22);
-            textEdit2.TabIndex = 6;
+            comboBoxEdit1.SelectedIndexChanged += comboBoxEdit1_SelectedIndexChanged;
             // 
             // labelControl5
             // 
@@ -178,6 +164,7 @@
             simpleButton1.Size = new System.Drawing.Size(137, 45);
             simpleButton1.TabIndex = 11;
             simpleButton1.Text = "Gửi yêu cầu\r\nphúc khảo";
+            simpleButton1.Click += simpleButton1_Click;
             // 
             // spinEdit1
             // 
@@ -190,9 +177,10 @@
             // 
             // comboBoxEdit2
             // 
-            comboBoxEdit2.Location = new System.Drawing.Point(99, 187);
+            comboBoxEdit2.Location = new System.Drawing.Point(99, 185);
             comboBoxEdit2.Name = "comboBoxEdit2";
             comboBoxEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
+            comboBoxEdit2.Properties.Items.AddRange(new object[] { "Ca 1 (7h00 - 9h00)", "Ca 2 (9h00 - 12h00)", "Ca 3 (13h00 - 15h00)", "Ca 4 (15h00 - 18h00)" });
             comboBoxEdit2.Size = new System.Drawing.Size(103, 22);
             comboBoxEdit2.TabIndex = 13;
             // 
@@ -224,8 +212,10 @@
             comboBoxEdit3.Location = new System.Drawing.Point(314, 186);
             comboBoxEdit3.Name = "comboBoxEdit3";
             comboBoxEdit3.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
+            comboBoxEdit3.Properties.Items.AddRange(new object[] { "Điểm hs1-1", "Điểm hs1-2", "Điểm hs1-3", "Điểm hs1-4", "Điểm hs2-1", "Điểm hs2-2", "Điểm hs2-3", "Điểm hs2-4" });
             comboBoxEdit3.Size = new System.Drawing.Size(143, 22);
             comboBoxEdit3.TabIndex = 18;
+            comboBoxEdit3.SelectedIndexChanged += comboBoxEdit3_SelectedIndexChanged;
             // 
             // spinEdit2
             // 
@@ -282,7 +272,7 @@
             // 
             radioButton1.AutoSize = true;
             radioButton1.Checked = true;
-            radioButton1.Location = new System.Drawing.Point(102, 161);
+            radioButton1.Location = new System.Drawing.Point(102, 159);
             radioButton1.Name = "radioButton1";
             radioButton1.Size = new System.Drawing.Size(76, 20);
             radioButton1.TabIndex = 25;
@@ -294,7 +284,7 @@
             // radioButton2
             // 
             radioButton2.AutoSize = true;
-            radioButton2.Location = new System.Drawing.Point(314, 160);
+            radioButton2.Location = new System.Drawing.Point(314, 159);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new System.Drawing.Size(113, 20);
             radioButton2.TabIndex = 26;
@@ -310,11 +300,30 @@
             memoEdit2.Size = new System.Drawing.Size(185, 20);
             memoEdit2.TabIndex = 27;
             // 
+            // txtEmail
+            // 
+            txtEmail.Location = new System.Drawing.Point(171, 124);
+            txtEmail.Name = "txtEmail";
+            txtEmail.Size = new System.Drawing.Size(231, 22);
+            txtEmail.TabIndex = 28;
+            // 
+            // labelControl2
+            // 
+            labelControl2.Appearance.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            labelControl2.Appearance.Options.UseFont = true;
+            labelControl2.Location = new System.Drawing.Point(102, 126);
+            labelControl2.Name = "labelControl2";
+            labelControl2.Size = new System.Drawing.Size(46, 17);
+            labelControl2.TabIndex = 29;
+            labelControl2.Text = "Email: ";
+            // 
             // FormPK
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             ClientSize = new System.Drawing.Size(860, 336);
+            Controls.Add(labelControl2);
+            Controls.Add(txtEmail);
             Controls.Add(memoEdit2);
             Controls.Add(radioButton2);
             Controls.Add(radioButton1);
@@ -333,24 +342,21 @@
             Controls.Add(labelControl7);
             Controls.Add(labelControl6);
             Controls.Add(labelControl5);
-            Controls.Add(textEdit2);
-            Controls.Add(textEdit1);
             Controls.Add(comboBoxEdit1);
             Controls.Add(labelControl4);
-            Controls.Add(labelControl3);
-            Controls.Add(labelControl2);
+            Controls.Add(labelHT);
+            Controls.Add(labelMaSV);
             Controls.Add(labelControl1);
             Name = "FormPK";
             Text = "Phiếu điền thông tin yêu cầu phúc khảo";
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit1.Properties).EndInit();
-            ((System.ComponentModel.ISupportInitialize)textEdit1.Properties).EndInit();
-            ((System.ComponentModel.ISupportInitialize)textEdit2.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)memoEdit1.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)spinEdit1.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit2.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)comboBoxEdit3.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)spinEdit2.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)memoEdit2.Properties).EndInit();
+            ((System.ComponentModel.ISupportInitialize)txtEmail.Properties).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -358,12 +364,10 @@
         #endregion
 
         private DevExpress.XtraEditors.LabelControl labelControl1;
-        private DevExpress.XtraEditors.LabelControl labelControl2;
-        private DevExpress.XtraEditors.LabelControl labelControl3;
+        private DevExpress.XtraEditors.LabelControl labelMaSV;
+        private DevExpress.XtraEditors.LabelControl labelHT;
         private DevExpress.XtraEditors.LabelControl labelControl4;
         private DevExpress.XtraEditors.ComboBoxEdit comboBoxEdit1;
-        private DevExpress.XtraEditors.TextEdit textEdit1;
-        private DevExpress.XtraEditors.TextEdit textEdit2;
         private DevExpress.XtraEditors.LabelControl labelControl5;
         private DevExpress.XtraEditors.LabelControl labelControl6;
         private DevExpress.XtraEditors.LabelControl labelControl7;
@@ -382,5 +386,7 @@
         private System.Windows.Forms.RadioButton radioButton1;
         private System.Windows.Forms.RadioButton radioButton2;
         private DevExpress.XtraEditors.MemoEdit memoEdit2;
+        private DevExpress.XtraEditors.TextEdit txtEmail;
+        private DevExpress.XtraEditors.LabelControl labelControl2;
     }
 }
